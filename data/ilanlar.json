@@ -1,7 +1,66 @@
 {
- "sonGuncelleme": "2026-11-30T10:16:25.230Z",
+ "sonGuncelleme": "2026-11-30T23:31:32.909Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
+  {
+   "id": "2308507",
+   "ilanNo": "DPB845624",
+   "baslik": "TÜRASAŞ Genel Müdürlüğünden Daimi İşçi Alım İlanı",
+   "kurum": "TÜRASAŞ GENEL MÜDÜRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Sürekli İşçi Alımı",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2308507/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turasas-genel-mudurlugunden-daimi-isci-alim-ilani",
+   "ilkGorulme": "2026-11-30T23:31:32.909Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-04"
+  },
+  {
+   "id": "2308476",
+   "ilanNo": "DPB845623",
+   "baslik": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "A Grubu Kadro Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
+   "ilkGorulme": "2026-11-30T23:31:32.909Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P17",
+    "P18",
+    "P22",
+    "P23",
+    "P47",
+    "P48"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye"
+   ],
+   "alintilar": {
+    "hukuk": "- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak,",
+    "iktisat": "- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak,",
+    "isletme": "- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak,",
+    "maliye": "MALİYE GRUBU"
+   },
+   "sonBasvuru": null
+  },
   {
    "id": "2308111",
    "ilanNo": "YOK853742",
@@ -953,27 +1012,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2307831",
-   "ilanNo": "YOK853723",
-   "baslik": "İptal İlanı (Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü)",
-   "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "GAZİANTEP",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-27T21:00:01Z",
-   "resmiGazete": "28.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307831/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2307824",
    "ilanNo": "YOK853722",
    "baslik": "Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -1022,6 +1060,28 @@
     "psikoloji": "2547 sayılı Yüksek Öğretim Kanununun 24. maddesi, 12 Haziran 2018 tarih ve 30449 sayılı Resmî Gazete'de yayınlanmış olan “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin Doçent Kadrolarına Atanma koşullarını düzenleyen 8-11. maddeleri hükümlerinde a…"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2307831",
+   "ilanNo": "YOK853723",
+   "baslik": "İptal İlanı (Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü)",
+   "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "GAZİANTEP",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-27T21:00:01Z",
+   "resmiGazete": "28.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307831/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2305888",
@@ -3647,7 +3707,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2293884/kamu-akademik-personel-akademik-personel-alimlari-suleyman-demirel-universitesi-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3683,7 +3743,8 @@
     "sosyoloji": "Sosyoloji lisans mezunu olmak. Sosyal Hizmet, Sosyoloji ya da Din Sosyolojisi alanında doktora derecesine sahip olmak. Yaşlılık döneminde down sendromu ve sosyal yalnızlık alanlarında çalışmalar yapmış olmak.",
     "sosyal-hizmet": "Sosyal Hizmet ve Danışmanlık"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2293869",
@@ -3696,7 +3757,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2293869/kamu-akademik-personel-akademik-personel-alimlari-recep-tayyip-erdogan-universitesi-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3710,7 +3771,8 @@
     "bilgisayar": "BİLGİSAYAR MÜHENDİSLİĞİ",
     "mimarlik": "MÜHENDİSLİK VE MİMARLIK FAKÜLTESİ"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2293833",
@@ -3723,7 +3785,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2293833/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3741,7 +3803,8 @@
     "eczacilik": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…",
     "uluslararasi-iliskiler": "(4) Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981…"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2293815",
@@ -3754,7 +3817,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2293815/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3768,7 +3831,8 @@
     "bilgisayar": "Bilgisayar Mühendisliği",
     "hemsirelik": "Hemşirelik"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292715",
@@ -3781,7 +3845,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292715/kamu-akademik-personel-akademik-personel-alimlari-erzurum-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3797,7 +3861,8 @@
     "bilgisayar": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans mezunu olup aynı bölümlerin birinde yüksek lisans yapmış olmak, belgelemek kaydıyla üniversitelerin bilgi işlem birimlerinde sistem yönetimi, ağ (network) yönetimi veya siber güvenlik alan…",
     "mimarlik": "Mühendislik ve Mimarlık Fakültesi"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292392",
@@ -3810,7 +3875,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292392/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3822,7 +3887,8 @@
    "alintilar": {
     "biyoloji": "Tıbbi Biyoloji"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292344",
@@ -3835,7 +3901,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292344/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -3879,7 +3945,8 @@
     "maliye": "Maliye Bilim alanında Doçent ünvanı almış olmak.",
     "sosyoloji": "Yönetim ve Çalışma Sosyolojisi"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292309",
@@ -3892,7 +3959,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-anadolu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3"
@@ -3906,7 +3973,8 @@
    "alintilar": {
     "cevre": "Çevre Mühendisi (Erkek)"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292280",
@@ -3919,7 +3987,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292280/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-denetci-yardimcisi-giris-sinavi-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -3952,7 +4020,8 @@
     "maliye": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri",
     "uluslararasi-iliskiler": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2292235",
@@ -3965,7 +4034,7 @@
    "resmiGazete": "16.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292235/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-uzman-yardimcisi-giris-sinavi-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P4",
@@ -3994,7 +4063,8 @@
     "maliye": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri",
     "uluslararasi-iliskiler": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri"
    },
-   "sonBasvuru": "2026-11-30"
+   "sonBasvuru": "2026-11-30",
+   "kaldirilma": "2026-11-30T23:31:32.909Z"
   },
   {
    "id": "2290254",
@@ -10689,100 +10759,6 @@
    "kaldirilma": "2026-11-01T23:46:36.219Z"
   },
   {
-   "id": "2261184",
-   "ilanNo": "YOK853513",
-   "baslik": "İstanbul Esenyurt Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
-   "kurum": "İSTANBUL ESENYURT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-10-16T21:00:01Z",
-   "resmiGazete": "17.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2261184/kamu-akademik-personel-akademik-personel-alimlari-istanbul esenyurt universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-10-19T11:04:22.711Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "insaat",
-    "hemsirelik",
-    "iktisat"
-   ],
-   "alintilar": {
-    "insaat": "İnşaat Mühendisliği Bölümünden lisans mezunu olup, bu alanda tezli yüksek lisans yapmış olmak.",
-    "hemsirelik": "Ebelik veya Hemşirelik Bölümlerinden birinden lisans mezunu olmak ve Ebelik, Doğum ve Kadın Hastalıkları Hemşireliği, Çocuk Sağlığı ve Hastalıkları Hemşireliği alanlarından birinde tezli yüksek lisans yapmış olmak.",
-    "iktisat": "Bankacılık, Bankacılık ve Sigortacılık, Sigortacılık, Finans ve Bankacılık, Uluslararası Finans ve Bankacılık, Ekonomi ve Finans veya İktisat bölümlerinin birinden lisans mezunu olup, ilgili alanda tezli yüksek lisans yapmış olmak."
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
-  },
-  {
-   "id": "2261176",
-   "ilanNo": "YOK853512",
-   "baslik": "İstanbul Esenyurt Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL ESENYURT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-16T21:00:01Z",
-   "resmiGazete": "17.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2261176/kamu-akademik-personel-akademik-personel-alimlari-istanbul esenyurt universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-19T11:04:22.711Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "bilgisayar",
-    "yazilim",
-    "mimarlik",
-    "hemsirelik",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Doktorasını Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği, Yönetim Bilişim Sistemleri, Bilgisayar Bilimleri, Bilgisayar ve Öğretim Teknolojileri, Bilgi Teknolojileri…",
-    "bilgisayar": "Doktorasını Yazılım Mühendisliği, Yazılım ve Bilgisayar Mühendisliği, Yapay Zekâ Mühendisliği, Yapay Zekâ ve Veri Mühendisliği veya Bilgisayar Mühendisliği alanlarından birinde yapmış olmak.",
-    "yazilim": "Yazılım Mühendisliği (İngilizce)",
-    "mimarlik": "Mühendislik ve Mimarlık Fakültesi",
-    "hemsirelik": "Hemşirelik",
-    "iktisat": "Doktorasını İktisat alanında yapmış olmak. Bankacılık, İktisat Politikaları alanlarında akademik çalışmalar yapmış olmak. Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
-    "isletme": "İşletme ve Yönetim Bilimleri Fakültesi"
-   },
-   "sonBasvuru": "2026-10-31",
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
-  },
-  {
-   "id": "2260891",
-   "ilanNo": "YOK853503",
-   "baslik": "Bursa Uludağ Üniversitesi (Düzeltme İlanı)",
-   "kurum": "BURSA ULUDAĞ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "BURSA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-16T21:00:01Z",
-   "resmiGazete": "17.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2260891/kamu-akademik-personel-akademik-personel-alimlari-bursa-uludag-universitesi-duzeltme-ilani-",
-   "ilkGorulme": "2026-10-19T11:04:22.711Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "hemsirelik"
-   ],
-   "alintilar": {
-    "hemsirelik": "HEMŞİRELİK"
-   },
-   "sonBasvuru": "2026-10-30",
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
-  },
-  {
    "id": "2256657",
    "ilanNo": "ILN02570715",
    "baslik": "Personel Alımı Duyurusu",
@@ -10884,28 +10860,6 @@
    "alintilar": {},
    "sonBasvuru": "2026-11-06",
    "kaldirilma": "2026-11-06T23:23:59.007Z"
-  },
-  {
-   "id": "2255032",
-   "ilanNo": "ILN02569875",
-   "baslik": "2027 yılı İstanbul İli Tercüman Listesine başvuru ilanı",
-   "kurum": "İSTANBUL CUMHURİYET BAŞSAVCILIĞI",
-   "sehir": "İSTANBUL",
-   "kategori": "Adli ve İdari Bilirkişi Başvuruları",
-   "yayin": "2026-10-13T21:00:00Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2255032/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-2027-yili-istanbul-ili-tercuman-listesine-basvuru-ilani",
-   "ilkGorulme": "2026-10-13T21:00:00Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
   },
   {
    "id": "2254568",
@@ -11055,28 +11009,6 @@
    "kaldirilma": "2026-11-02T22:24:37.442Z"
   },
   {
-   "id": "2246674",
-   "ilanNo": "ILN02564119",
-   "baslik": "Tercümanlık yapacakların listesi ile ilgili duyuru",
-   "kurum": "ANTALYA ADLİ YARGI İLK DERECE MAHKEMESİ ADALET KOMİSYONU BAŞKANLIĞI",
-   "sehir": "ANTALYA",
-   "kategori": "Adli ve İdari Bilirkişi Başvuruları",
-   "yayin": "2026-10-06T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2246674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tercumanlik-yapacaklarin-listesi-ile-ilgili-duyuru",
-   "ilkGorulme": "2026-10-06T21:00:00Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
-  },
-  {
    "id": "2246165",
    "ilanNo": "DPB845497",
    "baslik": "Düzeltme İlanı (Malazgirt Belediye Başkanlığı)",
@@ -11097,28 +11029,6 @@
    "alintilar": {},
    "sonBasvuru": "2026-11-04",
    "kaldirilma": "2026-11-04T21:25:07.960Z"
-  },
-  {
-   "id": "2243231",
-   "ilanNo": "ILN02562356",
-   "baslik": "Tercümanlık Bilirkişi Listelerine Başvuru Duyurusu",
-   "kurum": "TEKİRDAĞ ADLİ YARGI İLK DERECE MAHKEMESİ ADALET KOMİSYONU BAŞKANLIĞI",
-   "sehir": "TEKİRDAĞ",
-   "kategori": "Adli ve İdari Bilirkişi Başvuruları",
-   "yayin": "2026-10-04T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2243231/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tercumanlik-bilirkisi-listelerine-basvuru-duyurusu",
-   "ilkGorulme": "2026-10-04T21:00:01Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
   },
   {
    "id": "2244741",
@@ -11337,28 +11247,6 @@
    "kaldirilma": "2026-11-04T21:25:07.960Z"
   },
   {
-   "id": "2230483",
-   "ilanNo": "DPB845465",
-   "baslik": "Düzeltme İlanı (Batı Akdeniz Kalkınma Ajansı)",
-   "kurum": "BATI AKDENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ",
-   "sehir": "ISPARTA",
-   "kategori": "Kalkınma Ajansları Personel Alımları",
-   "yayin": "2026-09-21T21:00:01Z",
-   "resmiGazete": "22.09.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2230483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-bati-akdeniz-kalkinma-ajansi-",
-   "ilkGorulme": "2026-09-21T21:00:01Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-10-31",
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
-  },
-  {
    "id": "2229184",
    "ilanNo": "DPB845464",
    "baslik": "Malazgirt Belediye Başkanlığı Memur Alım İlanı",
@@ -11439,56 +11327,6 @@
    },
    "sonBasvuru": "2026-11-02",
    "kaldirilma": "2026-11-02T22:24:37.442Z"
-  },
-  {
-   "id": "2222188",
-   "ilanNo": "DPB845425",
-   "baslik": "Batı Akdeniz Kalkınma Ajansı Personel Alım İlanı",
-   "kurum": "BATI AKDENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ",
-   "sehir": "ISPARTA",
-   "kategori": "Kalkınma Ajansları Personel Alımları",
-   "yayin": "2026-09-13T21:00:01Z",
-   "resmiGazete": "14.09.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2222188/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bati-akdeniz-kalkinma-ajansi-personel-alim-ilani",
-   "ilkGorulme": "2026-09-13T21:00:01Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "elektronik-haberlesme",
-    "bilgisayar",
-    "makine",
-    "kimya-muh",
-    "endustri",
-    "cevre",
-    "istatistik",
-    "iktisat",
-    "isletme",
-    "kamu-yonetimi",
-    "maliye"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "elektrik": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "elektronik-haberlesme": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "bilgisayar": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "makine": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "kimya-muh": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "endustri": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "cevre": "Makine Mühendisliği, Endüstri Mühendisliği, Bilgisayar Mühendisliği, Çevre Mühendisliği, Kimya Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği",
-    "istatistik": "İktisat, Ekonomi, Maliye, İstatistik, Ekonometri, İşletme, Finans ve Bankacılık, Muhasebe ve Finans Yönetimi, Kamu Yönetimi",
-    "iktisat": "Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA",
-    "isletme": "İktisat, Ekonomi, Maliye, İstatistik, Ekonometri, İşletme, Finans ve Bankacılık, Muhasebe ve Finans Yönetimi, Kamu Yönetimi",
-    "kamu-yonetimi": "İktisat, Ekonomi, Maliye, İstatistik, Ekonometri, İşletme, Finans ve Bankacılık, Muhasebe ve Finans Yönetimi, Kamu Yönetimi",
-    "maliye": "İktisat, Ekonomi, Maliye, İstatistik, Ekonometri, İşletme, Finans ve Bankacılık, Muhasebe ve Finans Yönetimi, Kamu Yönetimi"
-   },
-   "sonBasvuru": "2026-10-23",
-   "kaldirilma": "2026-10-31T22:43:29.066Z"
   },
   {
    "id": "2188158",
