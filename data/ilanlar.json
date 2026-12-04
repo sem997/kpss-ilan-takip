@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-04T08:51:54.092Z",
+ "sonGuncelleme": "2026-12-04T17:43:52.538Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -1379,31 +1379,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2307838",
-   "ilanNo": "ILN02607779",
-   "baslik": "Bireysel Danışmanlık Hizmeti Alım İlanı",
-   "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "AB Uzman Kadro ve AB Sözleşmeli Personel Alımı",
-   "yayin": "2026-11-30T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
-   "ilkGorulme": "2026-12-01T14:31:37.408Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik"
-   ],
-   "alintilar": {
-    "elektrik": "SIE-C2-CS-INDV-53 / Elektrik Mühendisi"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2309357",
    "ilanNo": "DPB845627",
    "baslik": "Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alım İlanı",
@@ -1570,6 +1545,31 @@
     "endustri": "5531 sayılı “Orman Mühendisliği, Orman Endüstri Mühendisliği ve Ağaç İşleri Endüstri Mühendisliği Hakkında Kanun” un 6’ncı maddesi uyarınca hazırlanıp, 6/5/2009 tarihli ve 27220 sayılı Resmî Gazete’de yayımlanan “Orman Mühendisleri Odası Mesleki Deneyim Kaz…",
     "orman": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından",
     "mimarlik": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından"
+   },
+   "sonBasvuru": null
+  },
+  {
+   "id": "2307838",
+   "ilanNo": "ILN02607779",
+   "baslik": "Bireysel Danışmanlık Hizmeti Alım İlanı",
+   "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "AB Uzman Kadro ve AB Sözleşmeli Personel Alımı",
+   "yayin": "2026-11-30T21:00:00Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+   "ilkGorulme": "2026-12-01T14:31:37.408Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "elektrik"
+   ],
+   "alintilar": {
+    "elektrik": "SIE-C2-CS-INDV-53 / Elektrik Mühendisi"
    },
    "sonBasvuru": null
   },
