@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-06T15:31:32.202Z",
+ "sonGuncelleme": "2026-12-06T22:38:45.862Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -4120,7 +4120,7 @@
    "resmiGazete": "20.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2298310/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-adli-tip-kurumu-baskanligi-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-11-20T12:35:46.944Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -4162,7 +4162,8 @@
     "kamu-yonetimi": "BÜRO PERSONELİ (İŞLETME-İKTİSAT-KAMU YÖNETİMİ)",
     "maliye": "Ekonomi, İktisat, İktisat, Ekonomi ve İdari Bilimler, Ekonomi-Yönetim Bilimleri, Ekonomi Politik ve Toplum Felsefesi, Uluslararası Ekonomi, İşletme-Ekonomi, Ekonomi ve Finans, İşletme, İşletmecilik, İşletme-Maliye, Yönetim ve Organizasyon, Yönetim Bilimleri…"
    },
-   "sonBasvuru": "2026-12-06"
+   "sonBasvuru": "2026-12-06",
+   "kaldirilma": "2026-12-06T22:38:45.862Z"
   },
   {
    "id": "2298125",
@@ -8678,7 +8679,7 @@
    "resmiGazete": "02.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2274511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dogu karadeniz kalkinma ajansindan -doka-personel-alim-ilani",
    "ilkGorulme": "2026-11-02T13:08:00.305Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P12"
@@ -8700,7 +8701,8 @@
     "kamu-yonetimi": "İktisat, Ekonomi, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, İstatistik, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler",
     "uluslararasi-iliskiler": "İktisat, Ekonomi, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, İstatistik, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler"
    },
-   "sonBasvuru": "2026-12-06"
+   "sonBasvuru": "2026-12-06",
+   "kaldirilma": "2026-12-06T22:38:45.862Z"
   },
   {
    "id": "2274524",
