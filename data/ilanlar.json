@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-05T23:51:23.155Z",
+ "sonGuncelleme": "2026-12-06T05:59:11.496Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -11177,28 +11177,6 @@
    "alintilar": {},
    "sonBasvuru": "2026-11-09",
    "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2256657",
-   "ilanNo": "ILN02570715",
-   "baslik": "Personel Alımı Duyurusu",
-   "kurum": "HİZMET İHRACATÇILARI BİRLİĞİ",
-   "sehir": "İSTANBUL",
-   "kategori": "A Grubu Kadro Alımları",
-   "yayin": "2026-10-15T21:00:00Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2256657/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-personel-alimi-duyurusu",
-   "ilkGorulme": "2026-10-15T21:00:00Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-06T03:12:50.833Z"
   },
   {
    "id": "2257554",
