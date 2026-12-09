@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-08T16:14:26.504Z",
+ "sonGuncelleme": "2026-12-09T01:59:47.797Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -2385,27 +2385,6 @@
    "sonBasvuru": "2026-12-30"
   },
   {
-   "id": "2309335",
-   "ilanNo": "YOK853743",
-   "baslik": "Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
-   "kurum": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-30T21:00:01Z",
-   "resmiGazete": "01.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-01T14:31:37.408Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2309323",
    "ilanNo": "DPB845625",
    "baslik": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
@@ -2433,6 +2412,28 @@
     "mimarlik": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2309335",
+   "ilanNo": "YOK853743",
+   "baslik": "Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
+   "kurum": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-30T21:00:01Z",
+   "resmiGazete": "01.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-01T14:31:37.408Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
   },
   {
    "id": "2309334",
@@ -4347,130 +4348,6 @@
    "kaldirilma": "2026-11-28T03:05:56.862Z"
   },
   {
-   "id": "2301281",
-   "ilanNo": "YOK853700",
-   "baslik": "Marmara Üniversitesi Öğretim Üyesi Alım İlanı",
-   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-23T21:00:01Z",
-   "resmiGazete": "24.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2301281/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-24T14:35:21.183Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "iktisat",
-    "maliye"
-   ],
-   "alintilar": {
-    "iktisat": "Mali İktisat alanında doktorasını yapmış olmak, maliye bilim alanında doçent ünvanı almış olmak. Yurtdışı araştırma tecrübesi olup İngilizce ders verebilecek yeterliliğe sahip olmak. Turizm ekonomisi ve sağlık ekonomisi konularında çalışması bulunmak.",
-    "maliye": "Mali İktisat alanında doktorasını yapmış olmak, maliye bilim alanında doçent ünvanı almış olmak. Yurtdışı araştırma tecrübesi olup İngilizce ders verebilecek yeterliliğe sahip olmak. Turizm ekonomisi ve sağlık ekonomisi konularında çalışması bulunmak."
-   },
-   "sonBasvuru": "2026-12-08"
-  },
-  {
-   "id": "2301240",
-   "ilanNo": "YOK853699",
-   "baslik": "Marmara Üniversitesi Öğretim Elemanı Alım İlanı",
-   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-23T21:00:01Z",
-   "resmiGazete": "24.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2301240/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-11-24T14:35:21.183Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-08"
-  },
-  {
-   "id": "2301174",
-   "ilanNo": "YOK853698",
-   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ÇANAKKALE",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-23T21:00:01Z",
-   "resmiGazete": "24.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2301174/kamu-akademik-personel-akademik-personel-alimlari-canakkale onsekiz mart universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-11-24T14:35:21.183Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "ziraat",
-    "veteriner",
-    "eczacilik",
-    "iktisat",
-    "uluslararasi-iliskiler",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "ziraat": "Tarım Makinaları ve Teknolojileri Mühendisliği veya Bahçe Bitkileri alanında lisans mezunu olup aynı alanda yüksek lisans yapmış olmak. Belgelendirmek kaydıyla Dijital Tarım üzerine E-öğrenme ve Hassas Tarım Uzmanlığı sertifikasına sahip olmak.",
-    "veteriner": "1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
-    "eczacilik": "1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
-    "iktisat": "İKTİSAT",
-    "uluslararasi-iliskiler": "dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 …",
-    "psikoloji": "b) ALES’ten en az 70 Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin …"
-   },
-   "sonBasvuru": "2026-12-08"
-  },
-  {
-   "id": "2301171",
-   "ilanNo": "YOK853697",
-   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ÇANAKKALE",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-23T21:00:01Z",
-   "resmiGazete": "24.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale onsekiz mart universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-24T14:35:21.183Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "bilgisayar",
-    "jeoloji",
-    "biyomuhendislik",
-    "ziraat",
-    "kimya",
-    "biyoloji",
-    "fizik",
-    "matematik",
-    "hemsirelik"
-   ],
-   "alintilar": {
-    "bilgisayar": "Bilgisayar Mühendisliği alanında lisans, yüksek lisans ve doktora yapmış olmak. Üç boyutlu hareketlilik modelleri, büyük dil modelleri, görüntü işleme ve optimizasyon algoritmaları konularında çalışmalar yapmış olmak.",
-    "jeoloji": "JEOLOJİ MÜHENDİSLİĞİ",
-    "biyomuhendislik": "TARIMSAL BİYOTEKNOLOJİ",
-    "ziraat": "PARK VE BAHÇE BİTKİLERİ",
-    "kimya": "Doçentlik ünvanını Kimya Eğitimi alanından almış olmak. Kimya eğitimi, nanoteknoloji, gıda teknolojileri, disipliner ve bilimsel okuryazarlık ile kimya öğretiminde dijital hikâye kullanımı konularında çalışmalar yapmış olmak.",
-    "biyoloji": "BİYOLOJİ",
-    "fizik": "FİZİK",
-    "matematik": "MATEMATİK",
-    "hemsirelik": "HEMŞİRELİK"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2301151",
    "ilanNo": "DPB845602",
    "baslik": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
@@ -4521,6 +4398,134 @@
    "sonBasvuru": "2026-12-23"
   },
   {
+   "id": "2301281",
+   "ilanNo": "YOK853700",
+   "baslik": "Marmara Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-23T21:00:01Z",
+   "resmiGazete": "24.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2301281/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-24T14:35:21.183Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "iktisat",
+    "maliye"
+   ],
+   "alintilar": {
+    "iktisat": "Mali İktisat alanında doktorasını yapmış olmak, maliye bilim alanında doçent ünvanı almış olmak. Yurtdışı araştırma tecrübesi olup İngilizce ders verebilecek yeterliliğe sahip olmak. Turizm ekonomisi ve sağlık ekonomisi konularında çalışması bulunmak.",
+    "maliye": "Mali İktisat alanında doktorasını yapmış olmak, maliye bilim alanında doçent ünvanı almış olmak. Yurtdışı araştırma tecrübesi olup İngilizce ders verebilecek yeterliliğe sahip olmak. Turizm ekonomisi ve sağlık ekonomisi konularında çalışması bulunmak."
+   },
+   "sonBasvuru": "2026-12-08",
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
+  },
+  {
+   "id": "2301240",
+   "ilanNo": "YOK853699",
+   "baslik": "Marmara Üniversitesi Öğretim Elemanı Alım İlanı",
+   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-11-23T21:00:01Z",
+   "resmiGazete": "24.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2301240/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-11-24T14:35:21.183Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-08",
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
+  },
+  {
+   "id": "2301174",
+   "ilanNo": "YOK853698",
+   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ÇANAKKALE",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-11-23T21:00:01Z",
+   "resmiGazete": "24.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2301174/kamu-akademik-personel-akademik-personel-alimlari-canakkale onsekiz mart universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-11-24T14:35:21.183Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "ziraat",
+    "veteriner",
+    "eczacilik",
+    "iktisat",
+    "uluslararasi-iliskiler",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "ziraat": "Tarım Makinaları ve Teknolojileri Mühendisliği veya Bahçe Bitkileri alanında lisans mezunu olup aynı alanda yüksek lisans yapmış olmak. Belgelendirmek kaydıyla Dijital Tarım üzerine E-öğrenme ve Hassas Tarım Uzmanlığı sertifikasına sahip olmak.",
+    "veteriner": "1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "eczacilik": "1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "iktisat": "İKTİSAT",
+    "uluslararasi-iliskiler": "dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 …",
+    "psikoloji": "b) ALES’ten en az 70 Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin …"
+   },
+   "sonBasvuru": "2026-12-08",
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
+  },
+  {
+   "id": "2301171",
+   "ilanNo": "YOK853697",
+   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ÇANAKKALE",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-23T21:00:01Z",
+   "resmiGazete": "24.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale onsekiz mart universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-24T14:35:21.183Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar",
+    "jeoloji",
+    "biyomuhendislik",
+    "ziraat",
+    "kimya",
+    "biyoloji",
+    "fizik",
+    "matematik",
+    "hemsirelik"
+   ],
+   "alintilar": {
+    "bilgisayar": "Bilgisayar Mühendisliği alanında lisans, yüksek lisans ve doktora yapmış olmak. Üç boyutlu hareketlilik modelleri, büyük dil modelleri, görüntü işleme ve optimizasyon algoritmaları konularında çalışmalar yapmış olmak.",
+    "jeoloji": "JEOLOJİ MÜHENDİSLİĞİ",
+    "biyomuhendislik": "TARIMSAL BİYOTEKNOLOJİ",
+    "ziraat": "PARK VE BAHÇE BİTKİLERİ",
+    "kimya": "Doçentlik ünvanını Kimya Eğitimi alanından almış olmak. Kimya eğitimi, nanoteknoloji, gıda teknolojileri, disipliner ve bilimsel okuryazarlık ile kimya öğretiminde dijital hikâye kullanımı konularında çalışmalar yapmış olmak.",
+    "biyoloji": "BİYOLOJİ",
+    "fizik": "FİZİK",
+    "matematik": "MATEMATİK",
+    "hemsirelik": "HEMŞİRELİK"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
+  },
+  {
    "id": "2301150",
    "ilanNo": "YOK853696",
    "baslik": "İstanbul Nişantaşı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
@@ -4531,7 +4536,7 @@
    "resmiGazete": "24.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2301150/kamu-akademik-personel-akademik-personel-alimlari-istanbul-nisantasi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-11-24T14:35:21.183Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4565,7 +4570,8 @@
     "fizik": "Matematiksel Fizik doktorası olup kütleçekim teorileri üzerine bilimsel çalışmalar yapmış olmak. Web of Science (WoS) veya Scopus veri tabanlarında taranan dergilerde en az yirmi bilimsel yayınının bulunması.",
     "psikoloji": "Psikoloji"
    },
-   "sonBasvuru": "2026-12-08"
+   "sonBasvuru": "2026-12-08",
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
   },
   {
    "id": "2299814",
@@ -4643,66 +4649,6 @@
    "sonBasvuru": "2026-12-11"
   },
   {
-   "id": "2299720",
-   "ilanNo": "YOK853694",
-   "baslik": "Özyeğin Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
-   "kurum": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-22T21:00:01Z",
-   "resmiGazete": "23.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2299720/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-11-23T17:47:35.471Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "veteriner",
-    "eczacilik",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "veteriner": "5. ALES Belgesinin Fotokopisi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir.): Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmelik'…",
-    "eczacilik": "5. ALES Belgesinin Fotokopisi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir.): Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmelik'…",
-    "psikoloji": "Psikoloji veya Psikolojik Danışmanlık alanında Yüksek Lisans derecesine sahip olmak, İngilizce Eğitim veren Öğrenme Bilimleri alanında doktora derecesine sahip olmak."
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2299718",
-   "ilanNo": "YOK853693",
-   "baslik": "Özyeğin Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-22T21:00:01Z",
-   "resmiGazete": "23.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2299718/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-23T17:47:35.471Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "bilgisayar",
-    "fizik",
-    "hukuk",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "fizik": "Uygulamalı fizik veya ilgili mühendislik alanlarından doktora derecesine sahip olmak. Mikrosistemler, yarıiletken aygıtlar ve fotonik alanlarında disiplinlerarası araştırma deneyimine sahip olmak. İlgili alanlarda uluslararası hakemli dergilerde yayımlanmış…",
-    "hukuk": "Hukuk Fakültesi",
-    "psikoloji": "Psikoloji"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2299680",
    "ilanNo": "YOK853690",
    "baslik": "Yozgat Bozok Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -4730,6 +4676,68 @@
     "hukuk": "HUKUK FAKÜLTESİ"
    },
    "sonBasvuru": "2026-12-11"
+  },
+  {
+   "id": "2299720",
+   "ilanNo": "YOK853694",
+   "baslik": "Özyeğin Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "kurum": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-11-22T21:00:01Z",
+   "resmiGazete": "23.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2299720/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-11-23T17:47:35.471Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "veteriner",
+    "eczacilik",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "veteriner": "5. ALES Belgesinin Fotokopisi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir.): Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmelik'…",
+    "eczacilik": "5. ALES Belgesinin Fotokopisi (Belgenin kontrol kodlu ve barkodlu olması gerekmektedir.): Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmelik'…",
+    "psikoloji": "Psikoloji veya Psikolojik Danışmanlık alanında Yüksek Lisans derecesine sahip olmak, İngilizce Eğitim veren Öğrenme Bilimleri alanında doktora derecesine sahip olmak."
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
+  },
+  {
+   "id": "2299718",
+   "ilanNo": "YOK853693",
+   "baslik": "Özyeğin Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-22T21:00:01Z",
+   "resmiGazete": "23.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2299718/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-23T17:47:35.471Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar",
+    "fizik",
+    "hukuk",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "fizik": "Uygulamalı fizik veya ilgili mühendislik alanlarından doktora derecesine sahip olmak. Mikrosistemler, yarıiletken aygıtlar ve fotonik alanlarında disiplinlerarası araştırma deneyimine sahip olmak. İlgili alanlarda uluslararası hakemli dergilerde yayımlanmış…",
+    "hukuk": "Hukuk Fakültesi",
+    "psikoloji": "Psikoloji"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-09T01:59:47.797Z"
   },
   {
    "id": "2299827",
@@ -11272,32 +11280,6 @@
    "kaldirilma": "2026-11-10T03:19:09.188Z"
   },
   {
-   "id": "2268404",
-   "ilanNo": "YOK853554",
-   "baslik": "İzmir Büyükşehir Belediye Başkanlığı Zabıta Memur Alım İlanı",
-   "kurum": "İZMİR BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
-   "sehir": "İZMİR",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-10-24T21:00:01Z",
-   "resmiGazete": "25.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268404/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-buyuksehir-belediye-baskanligi-zabita-memur-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "kamu-yonetimi"
-   ],
-   "alintilar": {
-    "kamu-yonetimi": "Lisans düzeyinde eğitim veren kurumların yerel yönetimler, kamu yönetimi, siyaset bilimi ve kamu yönetimi programlarının birinden mezun olmak,"
-   },
-   "sonBasvuru": "2026-12-04",
-   "kaldirilma": "2026-11-08T22:43:05.398Z"
-  },
-  {
    "id": "2266555",
    "ilanNo": "DPB845537",
    "baslik": "Manisa İli Akhisar Belediye Başkanlığından Memur Alım İlanı",
@@ -11530,48 +11512,6 @@
    },
    "sonBasvuru": "2026-12-03",
    "kaldirilma": "2026-12-04T08:51:54.092Z"
-  },
-  {
-   "id": "2261370",
-   "ilanNo": "DPB845523",
-   "baslik": "Türkiye İş Kurumu Genel Müdürlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
-   "kurum": "TÜRKİYE İŞ KURUMU GENEL MÜDÜRLÜĞÜ (İŞKUR)",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Bilişim Personeli İstihdamı",
-   "yayin": "2026-10-18T21:00:01Z",
-   "resmiGazete": "18.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2261370/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-is-kurumu-genel-mudurlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
-   "ilkGorulme": "2026-10-19T11:04:22.711Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "yazilim",
-    "endustri",
-    "fizik",
-    "matematik",
-    "istatistik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "b. Fakültelerin dört yıllık Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği ve Endüstri Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "elektrik": "b. Fakültelerin dört yıllık Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği ve Endüstri Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "bilgisayar": "b. Fakültelerin dört yıllık Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği ve Endüstri Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "yazilim": "b. Fakültelerin dört yıllık Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği ve Endüstri Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "endustri": "b. Fakültelerin dört yıllık Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği ve Endüstri Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "fizik": "c. (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin Mühendislik bölümlerinden, Fen-Edebiyat, Eğitim ve Eğitim Bilimleri Fakültelerinin, Bilgisayar ve Teknoloji üzerine eğitim veren bölümleri ile İstatistik, Matematik ve Fizik b…",
-    "matematik": "c. (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin Mühendislik bölümlerinden, Fen-Edebiyat, Eğitim ve Eğitim Bilimleri Fakültelerinin, Bilgisayar ve Teknoloji üzerine eğitim veren bölümleri ile İstatistik, Matematik ve Fizik b…",
-    "istatistik": "c. (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin Mühendislik bölümlerinden, Fen-Edebiyat, Eğitim ve Eğitim Bilimleri Fakültelerinin, Bilgisayar ve Teknoloji üzerine eğitim veren bölümleri ile İstatistik, Matematik ve Fizik b…"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-08T22:43:05.398Z"
   },
   {
    "id": "2259136",
