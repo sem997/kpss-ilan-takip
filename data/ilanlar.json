@@ -1,7 +1,236 @@
 {
- "sonGuncelleme": "2026-12-09T01:59:47.797Z",
+ "sonGuncelleme": "2026-12-09T14:39:10.951Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
+  {
+   "id": "2319341",
+   "ilanNo": "DPB845649",
+   "baslik": "Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "kurum": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "TUNCELİ",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P3",
+    "P93",
+    "P94"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "bilgisayar",
+    "yazilim"
+   ],
+   "alintilar": {
+    "bilgisayar": "MÜ-1- MÜHENDİS (Bilgisayar Mühendisliği) - (Erkek/Kadın) - (1 Kişi)",
+    "yazilim": "a-Yükseköğretim Kurumlarının Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kon…"
+   },
+   "sonBasvuru": "2026-12-23"
+  },
+  {
+   "id": "2319340",
+   "ilanNo": "YOK853798",
+   "baslik": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "elektronik-haberlesme",
+    "bilgisayar",
+    "yazilim",
+    "kimya",
+    "matematik",
+    "hemsirelik",
+    "eczacilik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
+    "elektrik": "Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği,",
+    "elektronik-haberlesme": "Kontrol ve Otomasyon Mühendisliği, Mekatronik Mühendisliği veya Haberleşme Mühendisliği alanlarından birinde doktorasını yapmış olmak.",
+    "bilgisayar": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği veya Yapay Zeka ve Veri Mühendisliği alanlarından birinde doktorasını yapmış olmak.",
+    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği, Bilgisayar Bilimleri, Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği veya Yapay Zeka ve Veri Mühendisliği alanlarından birinde doktorasını yapmış olmak.",
+    "kimya": "Farmasötik Kimya",
+    "matematik": "Matematik ve Fen Bilimleri Eğitimi",
+    "hemsirelik": "Hemşirelik alanında doktorasını yapmış olmak veya Tıp Fakültesi mezunu olup tıp alanlarından birinde uzmanlık eğitimini tamamlamış olmak.",
+    "eczacilik": "ECZACILIK FAKÜLTESİ"
+   },
+   "sonBasvuru": null
+  },
+  {
+   "id": "2319323",
+   "ilanNo": "YOK853797",
+   "baslik": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara haci bayram veli universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "fizik",
+    "hukuk",
+    "iktisat",
+    "kamu-yonetimi",
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "fizik": "Fizik",
+    "hukuk": "Hukuk Fakültesi",
+    "iktisat": "Makro İktisat alanında Doçent ünvanına sahip olmak; BIST Sigorta Endeksi ve CAT bonoları konularında çalışmaları bulunmak ve Kalite konularında uluslararası projelerde görev almış olmak.",
+    "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi",
+    "sosyoloji": "Din Sosyolojisi"
+   },
+   "sonBasvuru": null
+  },
+  {
+   "id": "2319321",
+   "ilanNo": "DPB845648",
+   "baslik": "İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+   "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+   "sehir": "İSTANBUL",
+   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul ili zeytinburnu belediye baskanligindan-zabita-memuru-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2027-01-13"
+  },
+  {
+   "id": "2319318",
+   "ilanNo": "YOK853796",
+   "baslik": "İnönü Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "kurum": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MALATYA",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "makine",
+    "veteriner",
+    "eczacilik",
+    "hukuk",
+    "uluslararasi-iliskiler"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik-elektronik mühendisliği lisans ve tezli yüksek lisans mezunu olmak. Yükseköğretim kurumlarında en az dört yıl ders verme deneyimine sahip olup elektrik makinaları alanında çalışmaları olmak.",
+    "makine": "Makine Mühendisliği lisans mezunu olmak. Enerji alanında tezli yüksek lisans yapmış olup alanında en az üç yıl mesleki deneyime sahip olmak.",
+    "veteriner": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "eczacilik": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "hukuk": "Hukuk",
+    "uluslararasi-iliskiler": "4- Yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve …"
+   },
+   "sonBasvuru": "2026-12-23"
+  },
+  {
+   "id": "2319316",
+   "ilanNo": "YOK853795",
+   "baslik": "İnönü Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MALATYA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-08T21:00:01Z",
+   "resmiGazete": "09.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "yazilim",
+    "peyzaj",
+    "fizik",
+    "beslenme",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "yazilim": "Yazılım Mühendisliği",
+    "peyzaj": "Peyzaj Mimarlığı",
+    "fizik": "Fizik",
+    "beslenme": "Beslenme ve Diyetetik",
+    "psikoloji": "Rehberlik ve Psikolojik Danışmanlık"
+   },
+   "sonBasvuru": "2026-12-23"
+  },
+  {
+   "id": "2318538",
+   "ilanNo": "ILN02615697",
+   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+   "kurum": "T.C. DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ KURUMSAL İLETİŞİM DAİRE BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "A Grubu Kadro Alımları",
+   "yayin": "2026-12-08T21:00:00Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "ilkGorulme": "2026-12-09T14:39:10.951Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P48"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "kamu-yonetimi",
+    "maliye"
+   ],
+   "alintilar": {
+    "hukuk": "3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak,",
+    "iktisat": "3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak,",
+    "isletme": "3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak,",
+    "kamu-yonetimi": "Sözlü sınavda; adayların genel olarak Hukuk, İktisat, Maliye ve Kamu Yönetimi bilgileri ile zeka, intikal sürati, ifade kabiliyeti, tavır ve hareket gibi şahsi vasıflarının yanı sıra sözlü sınav öncesi Teftiş Kurulu Başkanlığınca aday hakkında yapılacak ara…",
+    "maliye": "3) Maliye : a) Maliye Politikası b) Kamu Gelir ve Giderleri c) Bütçe ç) Türk Vergi Mevzuatının Genel Esasları,"
+   },
+   "sonBasvuru": null
+  },
   {
    "id": "2317830",
    "ilanNo": "YOK853794",
@@ -146,35 +375,6 @@
    "bolumler": [],
    "alintilar": {},
    "sonBasvuru": null
-  },
-  {
-   "id": "2315317",
-   "ilanNo": "ILN02610890",
-   "baslik": "İlk Defa Atanmak Üzere Memur Alım İlanı",
-   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
-   "sehir": "KIRŞEHİR",
-   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
-   "yayin": "2026-12-07T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
-   "ilkGorulme": "2026-12-08T16:14:26.504Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "istatistik",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "istatistik": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
-    "iktisat": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
-    "isletme": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak."
-   },
-   "sonBasvuru": "2027-01-20"
   },
   {
    "id": "2317750",
@@ -427,6 +627,35 @@
    "bolumler": [],
    "alintilar": {},
    "sonBasvuru": null
+  },
+  {
+   "id": "2315317",
+   "ilanNo": "ILN02610890",
+   "baslik": "İlk Defa Atanmak Üzere Memur Alım İlanı",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "sehir": "KIRŞEHİR",
+   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
+   "yayin": "2026-12-07T21:00:00Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+   "ilkGorulme": "2026-12-08T16:14:26.504Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "istatistik",
+    "iktisat",
+    "isletme"
+   ],
+   "alintilar": {
+    "istatistik": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "iktisat": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "isletme": "Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak."
+   },
+   "sonBasvuru": "2027-01-20"
   },
   {
    "id": "2316216",
