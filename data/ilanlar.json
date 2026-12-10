@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-09T14:39:10.951Z",
+ "sonGuncelleme": "2026-12-10T05:29:34.505Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -3369,29 +3369,6 @@
    "sonBasvuru": "2026-12-14"
   },
   {
-   "id": "2307873",
-   "ilanNo": "DPB845618",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2307872",
    "ilanNo": "YOK853727",
    "baslik": "Bartın Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -3418,52 +3395,6 @@
     "mimarlik": "Mühendislik, Mimarlık ve Tasarım Fakültesi",
     "sosyoloji": "Din Sosyolojisi"
    },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2307847",
-   "ilanNo": "DPB845617",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P94"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
-   "id": "2307846",
-   "ilanNo": "DPB845616",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alım İlanı",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
    "sonBasvuru": null
   },
   {
@@ -3508,29 +3439,6 @@
    "sonBasvuru": "2026-12-15"
   },
   {
-   "id": "2307843",
-   "ilanNo": "DPB845614",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2307840",
    "ilanNo": "YOK853725",
    "baslik": "Haliç Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -3556,35 +3464,6 @@
     "isletme": "İşletme Fakültesi"
    },
    "sonBasvuru": "2026-12-15"
-  },
-  {
-   "id": "2307839",
-   "ilanNo": "DPB845613",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alım İlanı",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "hukuk",
-    "isletme"
-   ],
-   "alintilar": {
-    "hukuk": "- En az dört yıllık lisans eğitimi veren bir hukuk fakültesini bitirmiş olmak,",
-    "isletme": "7) Ticaret Hukuku (Ticari İşletme-Şirketler-Kıymetli Evrak),"
-   },
-   "sonBasvuru": null
   },
   {
    "id": "2307835",
@@ -3643,6 +3522,132 @@
     "insaat": "- Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği bölümünden mezun olmak."
    },
    "sonBasvuru": "2027-01-08"
+  },
+  {
+   "id": "2307873",
+   "ilanNo": "DPB845618",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
+  },
+  {
+   "id": "2307847",
+   "ilanNo": "DPB845617",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P94"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
+  },
+  {
+   "id": "2307846",
+   "ilanNo": "DPB845616",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
+  },
+  {
+   "id": "2307843",
+   "ilanNo": "DPB845614",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
+  },
+  {
+   "id": "2307839",
+   "ilanNo": "DPB845613",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alım İlanı",
+   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hukuk",
+    "isletme"
+   ],
+   "alintilar": {
+    "hukuk": "- En az dört yıllık lisans eğitimi veren bir hukuk fakültesini bitirmiş olmak,",
+    "isletme": "7) Ticaret Hukuku (Ticari İşletme-Şirketler-Kıymetli Evrak),"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
   },
   {
    "id": "2308507",
@@ -4493,7 +4498,7 @@
    "resmiGazete": "25.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2302666/kamu-akademik-personel-akademik-personel-alimlari-cag universitesi rektorlugunden-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-11-25T07:10:53.453Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4507,7 +4512,8 @@
     "endustri": "yönetimi, endüstri mühendisliği alanlarının birinde tezli yüksek lisans mezunu veya öğrencisi olmak.",
     "iktisat": "Finans, Bankacılık, Finans ve Bankacılık, Finansal Ekonomi, Finansal"
    },
-   "sonBasvuru": "2026-12-09"
+   "sonBasvuru": "2026-12-09",
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
   },
   {
    "id": "2302665",
@@ -4520,7 +4526,7 @@
    "resmiGazete": "25.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2302665/kamu-akademik-personel-akademik-personel-alimlari-manisa-celal-bayar-universitesi-rektorlugu-akademik-personel-alim-ilani",
    "ilkGorulme": "2026-11-25T07:10:53.453Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4552,7 +4558,8 @@
     "psikoloji": "Doçentliğini Spor Bilimleri alanında almış olmak. Sporcularda psikolojik ve psikofizyolojik yanıtlar üzerine çalışmaları bulunmak.",
     "sosyoloji": "Üniversitemiz Bilimsel Araştırma Projeleri (BAP) Koordinatörlüğünde görevlendirilmek üzere. Sosyoloji, Felsefe, Tarih veya Coğrafya alanlarının birinden lisans mezunu olup, lisans mezuniyeti alanında tezli yüksek lisans ve doktora yapmış olmak. Fikri ve Sın…"
    },
-   "sonBasvuru": "2026-12-09"
+   "sonBasvuru": "2026-12-09",
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
   },
   {
    "id": "2302677",
@@ -10744,7 +10751,7 @@
    "resmiGazete": "28.10.2026",
    "link": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -10756,7 +10763,8 @@
    "alintilar": {
     "psikoloji": "Psikolog"
    },
-   "sonBasvuru": "2026-12-09"
+   "sonBasvuru": "2026-12-09",
+   "kaldirilma": "2026-12-10T05:29:34.505Z"
   },
   {
    "id": "2271453",
@@ -11190,28 +11198,6 @@
    "kaldirilma": "2026-11-11T00:10:51.506Z"
   },
   {
-   "id": "2269837",
-   "ilanNo": "YOK853559",
-   "baslik": "Düzeltme İlanı (Fırat Üniversitesi Rektörlüğü)",
-   "kurum": "FIRAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ELAZIĞ",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-26T21:00:01Z",
-   "resmiGazete": "27.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2269837/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-firat-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-10-27T08:13:13.767Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
    "id": "2268403",
    "ilanNo": "YOK853553",
    "baslik": "Fırat Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
@@ -11294,221 +11280,6 @@
    "kaldirilma": "2026-11-11T00:10:51.506Z"
   },
   {
-   "id": "2268397",
-   "ilanNo": "YOK853552",
-   "baslik": "Fırat Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "FIRAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ELAZIĞ",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268397/kamu-akademik-personel-akademik-personel-alimlari-firat-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "yazilim",
-    "makine",
-    "insaat",
-    "metalurji",
-    "su-urunleri",
-    "mimarlik",
-    "biyoloji",
-    "fizik",
-    "matematik",
-    "istatistik",
-    "veteriner",
-    "hemsirelik",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Doçentlik unvanını Elektrik-Elektronik Mühendisliği alanında almış olmak. Görünür ışık haberleşmesi konusunda bilimsel çalışmaları bulunmak.",
-    "yazilim": "Yazılım Mühendisliği Anabilim Dalı",
-    "makine": "Doçentlik ünvanını Makine Mühendisliği Bilim alanında almış olmak. Takviyeli kompozit panellerin darbe performansı üzerine çalışmalar yapmış olmak.",
-    "insaat": "Doçentlik ünvanını İnşaat Mühendisliği Bilim alanında almış olmak. Kazıklı temellerde zemin-yapı etkileşimi konusunda bilimsel çalışmaları yapmış olmak.",
-    "metalurji": "Doçentlik ünvanını Malzeme ve Metalurji Mühendisliği alanında almış olmak. Polimer kompozitlerin elektromanyetik kalkanlama özellikleri üzerine çalışmaları bulunmak.",
-    "su-urunleri": "Su Ürünleri Fakültesi",
-    "mimarlik": "Mimarlık Fakültesi",
-    "biyoloji": "Doçentlik ünvanını Biyoloji alanında almış olmak. Sınıf Eğitiminde kaynaştırma uygulamaları konusunda bilimsel çalışmaları bulunmak.",
-    "fizik": "Doktorasını Fizik alanında yapmış olmak. Kompozit malzemelerin radyasyon zırhlama, optik ve biyolojik özellikleri üzerine çalışmaları olmak.",
-    "matematik": "Uygulamalı Matematik Anabilim Dalı",
-    "istatistik": "Uygulamalı İstatistik Anabilim Dalı",
-    "veteriner": "Veteriner Fakültesi",
-    "hemsirelik": "Halk Sağlığı Hemşireliği Anabilim Dalı",
-    "iktisat": "İktisat Teorisi Anabilim Dalı",
-    "isletme": "İşletme alanında lisans ve doktora derecelerine sahip olmak. Akıllı ulaşım simtemleri konusunda bilimsel çalışmaları bulunmak."
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2268396",
-   "ilanNo": "DPB845540",
-   "baslik": "Düzeltme İlanı (Marmara Üniversitesi Rektörlüğü)",
-   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268396/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-marmara-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P94"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-11-09",
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2268383",
-   "ilanNo": "YOK853549",
-   "baslik": "Dokuz Eylül Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "DOKUZ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İZMİR",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268383/kamu-akademik-personel-akademik-personel-alimlari-dokuz-eylul-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2268380",
-   "ilanNo": "YOK853548",
-   "baslik": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268380/kamu-akademik-personel-akademik-personel-alimlari-turkiye uluslararasi islam- bilim ve teknoloji universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "hukuk",
-    "kamu-yonetimi",
-    "uluslararasi-iliskiler",
-    "sosyoloji"
-   ],
-   "alintilar": {
-    "hukuk": "-Hukuk sosyolojisi ve tarihsel sosyoloji alanları üzerine çalışmaları bulunmak.",
-    "kamu-yonetimi": "Siyaset Bilimi ve Uluslararası İlişkiler",
-    "uluslararasi-iliskiler": "Siyaset Bilimi ve Uluslararası İlişkiler",
-    "sosyoloji": "Sosyoloji"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2268379",
-   "ilanNo": "YOK853547",
-   "baslik": "Nevşehir Hacı Bektaş Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "NEVŞEHİR",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268379/kamu-akademik-personel-akademik-personel-alimlari-nevsehir haci bektas veli universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "bilgisayar",
-    "yazilim",
-    "insaat",
-    "cevre",
-    "mimarlik",
-    "kimya",
-    "matematik",
-    "hemsirelik",
-    "hukuk",
-    "kamu-yonetimi",
-    "uluslararasi-iliskiler",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "bilgisayar": "BİLGİSAYAR MÜHENDİSLİĞİ",
-    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Bilimleri veya Yapay Zeka ve Makine Öğrenmesi bölümlerinin birinden lisans mezunu olup bu alanlardan birinde doktora yapmış olmak. SC…",
-    "insaat": "Doçentlik ünvanını İnşaat Mühendisliği bilim alanında almış olmak. Yüksek dayanımlı harçlar, reaktif pudra betonu ve atık malzeme esaslı geopolimerler üzerine çalışma yapmış olmak. TR Dizin kapsamındaki dergilerde yayınlanmış makalesi olmak. SCI/SCIE/SSCI i…",
-    "cevre": "ÇEVRE MÜHENDİSLİĞİ",
-    "mimarlik": "MÜHENDİSLİK MİMARLIK FAKÜLTESİ",
-    "kimya": "KİMYA",
-    "matematik": "MATEMATİK",
-    "hemsirelik": "HEMŞİRELİK",
-    "hukuk": "Doçentlik ünvanını Alan Çalışmaları bilim alanında almış olmak. Afrika’da ve Orta Doğu’da bölgesel sorunlar, uluslararası hukuk ve çevresel güvenlik üzerine çalışmalar yapmış olmak. TR Dizin kapsamındaki dergilerde yayımlanmış makalesi olmak.",
-    "kamu-yonetimi": "Doktorasını Güvenlik Stratejileri ve Yönetimi alanında yapmış olmak. Doçentlik ünvanını Kamu Yönetimi bilim alanında almış olmak. Özel Güvenlik, Turizm Güvenliği, Terörizm konularında çalışmalar yapmış olmak. TR Dizin kapsamındaki dergilerde yayımlanmış mak…",
-    "psikoloji": "PSİKOLOJİ"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
-   "id": "2268378",
-   "ilanNo": "YOK853546",
-   "baslik": "Hacı Bayram Veli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-10-25T21:00:01Z",
-   "resmiGazete": "26.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2268378/kamu-akademik-personel-akademik-personel-alimlari-haci-bayram-veli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-10-26T12:19:57.091Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "matematik",
-    "veteriner",
-    "eczacilik",
-    "hukuk",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "matematik": "Sermaye Piyasası, Finans ve Bankacılık, Bankacılık ve Finans, İktisat veya İşletme programlarından birinden Lisans mezunu olup; Sermaye Piyasası, Sermaye Piyasaları, Sermaye Piyasası ve Borsa, Bankacılık ve Finans, Finansman, Finansal Matematik, İktisat vey…",
-    "veteriner": "1.Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG- 3/3/2022- 31767) 7. maddenin dördüncü ve beşinci fıkraları kapsamındaki “öğretim görevlisi kadrola…",
-    "eczacilik": "1.Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG- 3/3/2022- 31767) 7. maddenin dördüncü ve beşinci fıkraları kapsamındaki “öğretim görevlisi kadrola…",
-    "hukuk": "Hukuk Fakültesi",
-    "iktisat": "Sermaye Piyasası, Finans ve Bankacılık, Bankacılık ve Finans, İktisat veya İşletme programlarından birinden Lisans mezunu olup; Sermaye Piyasası, Sermaye Piyasaları, Sermaye Piyasası ve Borsa, Bankacılık ve Finans, Finansman, Finansal Matematik, İktisat vey…",
-    "isletme": "Sermaye Piyasası, Finans ve Bankacılık, Bankacılık ve Finans, İktisat veya İşletme programlarından birinden Lisans mezunu olup; Sermaye Piyasası, Sermaye Piyasaları, Sermaye Piyasası ve Borsa, Bankacılık ve Finans, Finansman, Finansal Matematik, İktisat vey…"
-   },
-   "sonBasvuru": "2026-11-09",
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
-  },
-  {
    "id": "2266555",
    "ilanNo": "DPB845537",
    "baslik": "Manisa İli Akhisar Belediye Başkanlığından Memur Alım İlanı",
@@ -11556,46 +11327,6 @@
    "alintilar": {},
    "sonBasvuru": "2026-11-16",
    "kaldirilma": "2026-11-17T00:57:14.703Z"
-  },
-  {
-   "id": "2266585",
-   "ilanNo": "DPB845538",
-   "baslik": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Müfettiş Yardımcısı Alım İlanı",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
-   "sehir": "ANKARA",
-   "kategori": "A Grubu Kadro Alımları",
-   "yayin": "2026-10-22T21:00:01Z",
-   "resmiGazete": "23.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2266585/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-mufettis-yardimcisi-alim-ilani",
-   "ilkGorulme": "2026-10-23T11:55:55.371Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P3",
-    "P4",
-    "P48"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "endustri",
-    "orman",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "maliye"
-   ],
-   "alintilar": {
-    "endustri": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…",
-    "orman": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…",
-    "hukuk": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…",
-    "iktisat": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…",
-    "isletme": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…",
-    "maliye": "2) Orman Fakültelerinin Orman Mühendisliği, Orman Endüstri Mühendisliği bölümü, Hukuk Fakültesi ve İktisadi ve İdari Bilimler, İktisat, İşletme veya Siyasal Bilgiler Fakültelerinin İktisat, İşletme, Maliye bölümlerinden birinden mezun olması veya bunlara de…"
-   },
-   "sonBasvuru": "2026-11-09",
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
   },
   {
    "id": "2265112",
@@ -11741,28 +11472,6 @@
    },
    "sonBasvuru": "2026-12-03",
    "kaldirilma": "2026-12-04T08:51:54.092Z"
-  },
-  {
-   "id": "2259136",
-   "ilanNo": "ILN02572431",
-   "baslik": "Sondör Belgesi Sınav İlanı",
-   "kurum": "DSİ GENEL MÜDÜRLÜĞÜ YERALTISULARI DAİRESİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sertifikasyon, Resertifikasyon, Lisanslama Sınavları",
-   "yayin": "2026-10-18T21:00:00Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2259136/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sondor-belgesi-sinav-ilani",
-   "ilkGorulme": "2026-10-19T11:04:22.711Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-11-09",
-   "kaldirilma": "2026-11-10T03:19:09.188Z"
   },
   {
    "id": "2257554",
