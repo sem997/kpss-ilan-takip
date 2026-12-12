@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-11T11:01:29.927Z",
+ "sonGuncelleme": "2026-12-12T04:25:38.874Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -4604,52 +4604,6 @@
    "sonBasvuru": "2026-12-14"
   },
   {
-   "id": "2305880",
-   "ilanNo": "YOK853718",
-   "baslik": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-26T21:00:01Z",
-   "resmiGazete": "27.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye uluslararasi islam- bilim ve teknoloji universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-27T11:47:37.079Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "sosyoloji"
-   ],
-   "alintilar": {
-    "sosyoloji": "Sosyoloji"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2305879",
-   "ilanNo": "YOK853717",
-   "baslik": "İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-26T21:00:01Z",
-   "resmiGazete": "27.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-27T11:47:37.079Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2305859",
    "ilanNo": "DPB845609",
    "baslik": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -4761,6 +4715,54 @@
    "sonBasvuru": "2026-12-11"
   },
   {
+   "id": "2305880",
+   "ilanNo": "YOK853718",
+   "baslik": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-26T21:00:01Z",
+   "resmiGazete": "27.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye uluslararasi islam- bilim ve teknoloji universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-27T11:47:37.079Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "sosyoloji": "Sosyoloji"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
+  },
+  {
+   "id": "2305879",
+   "ilanNo": "YOK853717",
+   "baslik": "İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-26T21:00:01Z",
+   "resmiGazete": "27.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-27T11:47:37.079Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
+  },
+  {
    "id": "2304234",
    "ilanNo": "DPB845606",
    "baslik": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
@@ -4800,7 +4802,7 @@
    "resmiGazete": "26.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
    "ilkGorulme": "2026-11-26T10:29:40.331Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": false,
@@ -4808,7 +4810,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": "2026-12-04"
+   "sonBasvuru": "2026-12-04",
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
   },
   {
    "id": "2304216",
@@ -5549,7 +5552,7 @@
    "resmiGazete": "23.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-11-23T17:47:35.471Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -5611,7 +5614,8 @@
     "psikoloji": "6-PSİKOLOG:",
     "sosyoloji": "Hukuk, Kamu Yönetimi, Maliye, İktisat, İşletme, Ekonomi, Çalışma Ekonomisi ve Endüstri İlişkileri, Ekonometri, Yerel Yönetimler, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Sosyoloji, Psikoloji, Davranı…"
    },
-   "sonBasvuru": "2026-12-11"
+   "sonBasvuru": "2026-12-11",
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
   },
   {
    "id": "2299680",
@@ -5624,7 +5628,7 @@
    "resmiGazete": "23.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat bozok universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-11-23T17:47:35.471Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5640,7 +5644,8 @@
     "biyomuhendislik": "Doktorasını biyoteknoloji alanında yapmış olup, doçentliğini tarımsal biyoteknoloji alanında almış olmak. Kenevir alanında moleküler markırlar üzerine çalışmalar yapmış ve Yükseköğretim Kurumlarında en az 3 (üç) yıl ders verme tecrübesine sahip olmak.",
     "hukuk": "HUKUK FAKÜLTESİ"
    },
-   "sonBasvuru": "2026-12-11"
+   "sonBasvuru": "2026-12-11",
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
   },
   {
    "id": "2299720",
@@ -10034,7 +10039,7 @@
    "resmiGazete": "05.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
    "ilkGorulme": "2026-11-05T08:59:51.369Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -10042,7 +10047,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
   },
   {
    "id": "2279180",
@@ -11530,163 +11536,6 @@
    "kaldirilma": "2026-11-12T23:58:15.314Z"
   },
   {
-   "id": "2271555",
-   "ilanNo": "DPB845545",
-   "baslik": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "kurum": "CUMHURBAŞKANLIĞI MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI",
-   "sehir": "İSTANBUL",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-10-27T21:00:01Z",
-   "resmiGazete": "28.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2271555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-milli-saraylar-idaresi-baskanligi-sozlesmeli-personel-alim-ilani",
-   "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-11T21:49:19.882Z"
-  },
-  {
-   "id": "2271489",
-   "ilanNo": "DPB845544",
-   "baslik": "Burdur Mehmet Akif Ersoy Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
-   "kurum": "BURDUR M.AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "BURDUR",
-   "kategori": "Sözleşmeli Bilişim Personeli İstihdamı",
-   "yayin": "2026-10-27T21:00:01Z",
-   "resmiGazete": "28.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2271489/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-burdur-mehmet-akif-ersoy-universitesi-sozlesmeli-bilisim-personeli-alim-ilani",
-   "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "yazilim",
-    "endustri",
-    "isletme"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "elektrik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "bilgisayar": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "yazilim": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "endustri": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "isletme": "p) Merkezi kimlik doğrulama sistemleri (FreeRADIUS) kurulum ve işletme konularında bilgi sahibi olmak,"
-   },
-   "sonBasvuru": "2026-11-11",
-   "kaldirilma": "2026-11-11T21:49:19.882Z"
-  },
-  {
-   "id": "2271454",
-   "ilanNo": "YOK853563",
-   "baslik": "İptal İlanı (Alanya Alaaddin Keykubat Üniversitesi Rektörlüğünden)",
-   "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANTALYA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-27T21:00:01Z",
-   "resmiGazete": "28.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2271454/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-alanya alaaddin keykubat universitesi rektorlugunden-",
-   "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "endustri"
-   ],
-   "alintilar": {
-    "endustri": "Endüstri Mühendisliği"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-11T21:49:19.882Z"
-  },
-  {
-   "id": "2271452",
-   "ilanNo": "YOK853561",
-   "baslik": "İstinye Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "kurum": "İSTİNYE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-10-27T21:00:01Z",
-   "resmiGazete": "28.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2271452/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": true,
-   "akademik": true,
-   "bolumler": [
-    "endustri",
-    "iktisat",
-    "isletme",
-    "kamu-yonetimi",
-    "uluslararasi-iliskiler"
-   ],
-   "alintilar": {
-    "endustri": "İşletme, İktisat (Ekonomi),Uluslararası Ticaret (Uluslararası Ticaret ve Finansman), İşletme Mühendisliği, Endüstri Mühendisliği, Yönetim Bilişim Sistemleri, Finans (Uluslararası Finans, Bankacılık ve Finans) bölümlerinin herhangi birinden lisans düzeyinde …",
-    "iktisat": "Ekonomi Bölümü",
-    "isletme": "İşletme Bölümü",
-    "kamu-yonetimi": "Siyaset Bilimi ve",
-    "uluslararasi-iliskiler": "Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler ile ilgili bir alandan tezli yüksek lisans veya doktora yapıyor olmak."
-   },
-   "sonBasvuru": "2026-11-11",
-   "kaldirilma": "2026-11-11T21:49:19.882Z"
-  },
-  {
-   "id": "2271445",
-   "ilanNo": "YOK853560",
-   "baslik": "İstinye Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTİNYE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-10-27T21:00:01Z",
-   "resmiGazete": "28.10.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2271445/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-10-28T10:44:05.524Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "bilgisayar",
-    "yazilim",
-    "mimarlik",
-    "fizik",
-    "iktisat",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "yazilim": "Bilgisayar Bilimleri, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Mühendisliği veya Yapay Zeka Mühendisliği alanında Doktora derecesine sahip olmak ve ilgili konularda akademik çalışmalar yapmış olmak.",
-    "mimarlik": "Mimarlık Anabilim Dalı",
-    "fizik": "Fizik alanında Doktora ve Doçentlik derecesine sahip olmak. Metal yüzeylerin yapısal ve titreşimsel özellikleri alanında akademik çalışmalar yapmış olmak.",
-    "iktisat": "Ekonomi (İngilizce)*",
-    "psikoloji": "Psikoloji Bölümü"
-   },
-   "sonBasvuru": "2026-11-11",
-   "kaldirilma": "2026-11-11T21:49:19.882Z"
-  },
-  {
    "id": "2269836",
    "ilanNo": "DPB845541",
    "baslik": "İptal İlanı (Doğanyol Belediye Başkanlığı)",
@@ -11775,7 +11624,7 @@
    "resmiGazete": "23.10.2026",
    "link": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa ili akhisar belediye baskanligindan-memur-alim-ilani",
    "ilkGorulme": "2026-10-23T11:55:55.371Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -11787,7 +11636,8 @@
    "alintilar": {
     "makine": "Lisans düzeyinde eğitim veren kurumların makine mühendisliği programından mezun olmak."
    },
-   "sonBasvuru": "2026-12-11"
+   "sonBasvuru": "2026-12-11",
+   "kaldirilma": "2026-12-12T04:25:38.874Z"
   },
   {
    "id": "2266544",
