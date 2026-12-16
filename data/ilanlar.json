@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-15T11:50:59.732Z",
+ "sonGuncelleme": "2026-12-16T05:36:41.780Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -989,7 +989,7 @@
    "resmiGazete": "14.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2324479/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-adnan-menderes-universitesi-rektorlugu-",
    "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -1001,7 +1001,8 @@
    "alintilar": {
     "iktisat": "İKTİSAT"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-16T05:36:41.780Z"
   },
   {
    "id": "2322615",
@@ -4476,29 +4477,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2308098",
-   "ilanNo": "DPB845622",
-   "baslik": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "BALIKESİR",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "30.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma onyedi eylul universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P94"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2308078",
    "ilanNo": "DPB845621",
    "baslik": "Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -4600,74 +4578,6 @@
    "sonBasvuru": "2026-12-18"
   },
   {
-   "id": "2307845",
-   "ilanNo": "YOK853726",
-   "baslik": "Haliç Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "30.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307845/kamu-akademik-personel-akademik-personel-alimlari-halic universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": true,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "elektronik-haberlesme",
-    "bilgisayar",
-    "yazilim",
-    "makine",
-    "endustri",
-    "metalurji",
-    "mimarlik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme",
-    "elektrik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektrik Öğretmenliği lisans programlarından birinden mezun olmak. Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektrik Eğitimi alanlarından birinde tezli yüksek lisansını tamamlamış",
-    "elektronik-haberlesme": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans programlarının birinden mezun olmak ve Siber Güvenlik, Bilgi Güvenliği veya Ağ Güvenliği alanlarından birinde tezli yüksek lisans",
-    "bilgisayar": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Öğretmenliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya Bilişim Sistemleri lisans programlarının birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
-    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Öğretmenliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya Bilişim Sistemleri lisans programlarının birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
-    "makine": "Endüstri Mühendisliği, İmalat Mühendisliği, Makine Mühendisliği, Mekatronik Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans programlarından birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
-    "endustri": "Endüstri Mühendisliği, İmalat Mühendisliği, Makine Mühendisliği, Mekatronik Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans programlarından birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
-    "metalurji": "Mekatronik Mühendisliği, Mekatronik Sistemler Mühendisliği, Mekatronik Öğretmenliği, Otomotiv Öğretmenliği, Metal Öğretmenliği, Makine Resmi ve Konstrüksiyonu Öğretmenliği, Endüstriyel Teknoloji Öğretmenliği, Metalurji ve Malzeme Mühendisliği, Otomotiv Mühe…",
-    "mimarlik": "Dijital Oyun Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yazılım Geliştirme, Matematik Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Eğitimi, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Yönetim Bilişim Sistemleri, Görsel İletişim Tasarımı…"
-   },
-   "sonBasvuru": "2026-12-15"
-  },
-  {
-   "id": "2307840",
-   "ilanNo": "YOK853725",
-   "baslik": "Haliç Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "30.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307840/kamu-akademik-personel-akademik-personel-alimlari-halic universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "mimarlik",
-    "isletme"
-   ],
-   "alintilar": {
-    "mimarlik": "Mimarlık Fakültesi",
-    "isletme": "İşletme Fakültesi"
-   },
-   "sonBasvuru": "2026-12-15"
-  },
-  {
    "id": "2307835",
    "ilanNo": "DPB845612",
    "baslik": "Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı",
@@ -4724,6 +4634,100 @@
     "insaat": "- Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği bölümünden mezun olmak."
    },
    "sonBasvuru": "2027-01-08"
+  },
+  {
+   "id": "2308098",
+   "ilanNo": "DPB845622",
+   "baslik": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "BALIKESİR",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "30.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma onyedi eylul universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P94"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-16T05:36:41.780Z"
+  },
+  {
+   "id": "2307845",
+   "ilanNo": "YOK853726",
+   "baslik": "Haliç Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "30.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307845/kamu-akademik-personel-akademik-personel-alimlari-halic universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": true,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "elektronik-haberlesme",
+    "bilgisayar",
+    "yazilim",
+    "makine",
+    "endustri",
+    "metalurji",
+    "mimarlik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme",
+    "elektrik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektrik Öğretmenliği lisans programlarından birinden mezun olmak. Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği veya Elektrik Eğitimi alanlarından birinde tezli yüksek lisansını tamamlamış",
+    "elektronik-haberlesme": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans programlarının birinden mezun olmak ve Siber Güvenlik, Bilgi Güvenliği veya Ağ Güvenliği alanlarından birinde tezli yüksek lisans",
+    "bilgisayar": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Öğretmenliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya Bilişim Sistemleri lisans programlarının birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
+    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar Öğretmenliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya Bilişim Sistemleri lisans programlarının birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
+    "makine": "Endüstri Mühendisliği, İmalat Mühendisliği, Makine Mühendisliği, Mekatronik Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans programlarından birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
+    "endustri": "Endüstri Mühendisliği, İmalat Mühendisliği, Makine Mühendisliği, Mekatronik Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans programlarından birinden mezun olmak ve bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
+    "metalurji": "Mekatronik Mühendisliği, Mekatronik Sistemler Mühendisliği, Mekatronik Öğretmenliği, Otomotiv Öğretmenliği, Metal Öğretmenliği, Makine Resmi ve Konstrüksiyonu Öğretmenliği, Endüstriyel Teknoloji Öğretmenliği, Metalurji ve Malzeme Mühendisliği, Otomotiv Mühe…",
+    "mimarlik": "Dijital Oyun Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yazılım Geliştirme, Matematik Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Eğitimi, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Yönetim Bilişim Sistemleri, Görsel İletişim Tasarımı…"
+   },
+   "sonBasvuru": "2026-12-15",
+   "kaldirilma": "2026-12-16T05:36:41.780Z"
+  },
+  {
+   "id": "2307840",
+   "ilanNo": "YOK853725",
+   "baslik": "Haliç Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "30.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307840/kamu-akademik-personel-akademik-personel-alimlari-halic universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "mimarlik",
+    "isletme"
+   ],
+   "alintilar": {
+    "mimarlik": "Mimarlık Fakültesi",
+    "isletme": "İşletme Fakültesi"
+   },
+   "sonBasvuru": "2026-12-15",
+   "kaldirilma": "2026-12-16T05:36:41.780Z"
   },
   {
    "id": "2308111",
