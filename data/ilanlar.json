@@ -1,7 +1,472 @@
 {
- "sonGuncelleme": "2026-12-16T05:36:41.780Z",
+ "sonGuncelleme": "2026-12-16T16:44:48.678Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
+  {
+   "id": "2327734",
+   "ilanNo": "DPB845674",
+   "baslik": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "bilgisayar",
+    "makine",
+    "insaat",
+    "kimya-muh",
+    "endustri",
+    "cevre",
+    "harita",
+    "jeoloji",
+    "jeofizik",
+    "ziraat",
+    "beslenme",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "kamu-yonetimi",
+    "maliye"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik/Elektrik-Elektronik Mühendisi (Kod.105M)",
+    "elektrik": "Üniversitelerin Elektrik-Elektronik Mühendisliği ya da Elektrik Mühendisliği Lisans programından mezun olmak",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "makine": "Makine Mühendisliği",
+    "insaat": "İnşaat Mühendisliği",
+    "kimya-muh": "Kimya Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "cevre": "Çevre Mühendisliği",
+    "harita": "Harita Mühendisliği",
+    "jeoloji": "Jeoloji Mühendisliği",
+    "jeofizik": "Jeofizik Mühendisliği",
+    "ziraat": "Ziraat Mühendisliği",
+    "beslenme": "Diyetisyenlik",
+    "hukuk": "Üniversitelerin Hukuk Fakültesi Lisans programından mezun olmak",
+    "iktisat": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "isletme": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "kamu-yonetimi": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "maliye": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327733",
+   "ilanNo": "DPB845673",
+   "baslik": "TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "kimya",
+    "isletme"
+   ],
+   "alintilar": {
+    "kimya": "Üniversitelerin Kimya, Kimya Teknolojisi, Bilgi Yönetimi, Bilişim-Yönetim, Bilişim Yönetimi, Makine, İş Makineleri, Makine Metep, Makine Teknisyenliği, Makine Yağları ve Yağlama Teknolojisi, Talaşlı Üretim, Talaşsız Şekillendirme, Termik Santral Makineleri,…",
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327724",
+   "ilanNo": "DPB845672",
+   "baslik": "TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "BATMAN",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "isletme"
+   ],
+   "alintilar": {
+    "isletme": "Kaynakları, Personel Yönetimi, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme, Endüstriyel Yönetim, Girişimcilik ve Proje Yönetim, Girişimcilik ve Proje Yönetim Asistanlığı, İş İdaresi, Sevk ve İdare, Ticaret ve Yönetim, Yöneticilik, Yönetim, Yöneti…"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327674",
+   "ilanNo": "DPB845671",
+   "baslik": "TPAO Batman Bölge Müdürlüğünden 5 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "BATMAN",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "kimya"
+   ],
+   "alintilar": {
+    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327666",
+   "ilanNo": "DPB845670",
+   "baslik": "TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ŞIRNAK",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "metalurji",
+    "kimya",
+    "isletme"
+   ],
+   "alintilar": {
+    "metalurji": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel…",
+    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,",
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327558",
+   "ilanNo": "DPB845669",
+   "baslik": "TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "KIRKLARELİ",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "isletme"
+   ],
+   "alintilar": {
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21"
+  },
+  {
+   "id": "2327530",
+   "ilanNo": "YOK853844",
+   "baslik": "Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
+   "kurum": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KOCAELİ",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli saglik ve teknoloji universitesi rektorlugunden-",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null
+  },
+  {
+   "id": "2327505",
+   "ilanNo": "YOK853843",
+   "baslik": "İptal İlanı (Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden)",
+   "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "BALIKESİR",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327505/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bandirma onyedi eylul universitesi rektorlugunden-",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null
+  },
+  {
+   "id": "2327501",
+   "ilanNo": "YOK853842",
+   "baslik": "İstanbul Rumeli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "İSTANBUL RUMELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327501/kamu-akademik-personel-akademik-personel-alimlari-istanbul rumeli universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar"
+   ],
+   "alintilar": {
+    "bilgisayar": "BİLGİSAYAR MÜHENDİSLİĞİ"
+   },
+   "sonBasvuru": "2026-12-30"
+  },
+  {
+   "id": "2327500",
+   "ilanNo": "YOK853841",
+   "baslik": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "kurum": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327500/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "istatistik",
+    "iktisat"
+   ],
+   "alintilar": {
+    "istatistik": "ÖZEL KOŞULLAR : İktisat alanında doktora derecesine sahip olmak. Yükseköğretim kurumlarında lisans düzeyinde ekonometri, istatistik veya iktisatta kullanılan nicel yöntemler alanlarında İngilizce ders verme deneyimine sahip olmak. Uygulamalı iktisat ve ekon…",
+    "iktisat": "2547 sayılı Yüksek Öğretim Kanununun 31. maddesine, 09 Kasım 2018 tarih ve 30590 sayılı Resmî Gazete’de yayınlanmış olan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul v…"
+   },
+   "sonBasvuru": "2026-12-30"
+  },
+  {
+   "id": "2327468",
+   "ilanNo": "YOK853840",
+   "baslik": "İptal İlanı ( Ondokuz Mayıs Üniversitesi Rektörlüğü)",
+   "kurum": "ONDOKUZ MAYIS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "SAMSUN",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327468/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ondokuz-mayis-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null
+  },
+  {
+   "id": "2327467",
+   "ilanNo": "YOK853839",
+   "baslik": "İptal İlanı ( Niğde Ömer Halisdemir Üniversitesi Rektörlüğü )",
+   "kurum": "ÖMER HALİS DEMİR ÜN.DÖNER SERMAYE İŞLETME MÜDÜRLÜĞÜ",
+   "sehir": "NİĞDE",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327467/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "hemsirelik"
+   ],
+   "alintilar": {
+    "hemsirelik": "Ebelik veya Doğum ve Kadın Hastalıkları Hemşireliği alanında Doktora yapmış olmak. Gebelik, Doğum ve Doğum Sonu Dönemde Kadın Sağlığı ile Bu Alanlara Yönelik Ölçme Aracı Geliştirme veya Uyarlama konularında çalışmalar yapmış olmak."
+   },
+   "sonBasvuru": null
+  },
+  {
+   "id": "2327465",
+   "ilanNo": "YOK853838",
+   "baslik": "Bolu Abant İzzet Baysal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "BOLU",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327465/kamu-akademik-personel-akademik-personel-alimlari-bolu-abant-izzet-baysal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektronik-haberlesme",
+    "bilgisayar",
+    "endustri",
+    "ziraat",
+    "mimarlik",
+    "sehir-planlama",
+    "kimya",
+    "fizik",
+    "matematik",
+    "istatistik",
+    "beslenme",
+    "hemsirelik",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "psikoloji",
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
+    "elektronik-haberlesme": "Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği alanında almış olmak. Akıllı şebekelerde makine öğrenmesi ve yarıiletken ince filmler üzerine çalışmaları olmak.",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "ziraat": "Doçentliğini Bahçe Bitkileri Yetiştirme ve Islahı alanında almış olmak. Farklı ekolojik koşullarda fide üretimi ve meyvelerde biyokimyasal karakterizasyon üzerine çalışmaları olmak.",
+    "mimarlik": "Mimarlık Fakültesi",
+    "sehir-planlama": "Şehir ve Bölge Planlama",
+    "kimya": "Kimya",
+    "fizik": "Fizik",
+    "matematik": "Matematik",
+    "istatistik": "Doçentliğini Eğitimde Ölçme ve Değerlendirme alanında almış olmak. Psikometri, ölçek geliştirme ve uygulamalı istatistik üzerine çalışmaları olmak.",
+    "beslenme": "Beslenme ve Diyetetik",
+    "hemsirelik": "Hemşirelik",
+    "hukuk": "Hukuk Fakültesi",
+    "iktisat": "İktisat",
+    "isletme": "İşletme Yönetimi",
+    "maliye": "Maliye",
+    "psikoloji": "Rehberlik ve Psikolojik Danışmanlık",
+    "sosyoloji": "Doçentliğini Müzik Eğitimi alanında almış olmak. Öğrenme-öğretme yaklaşımları ve müzik sosyolojisi üzerine çalışmaları olmak."
+   },
+   "sonBasvuru": "2026-12-30"
+  },
+  {
+   "id": "2327459",
+   "ilanNo": "YOK853837",
+   "baslik": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327459/kamu-akademik-personel-akademik-personel-alimlari-turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar",
+    "veteriner",
+    "eczacilik"
+   ],
+   "alintilar": {
+    "bilgisayar": "-Bilgisayar Mühendisliği Lisans mezunu olmak. Tezli Yüksek Lisans yapmış olmak.",
+    "veteriner": "Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğret…",
+    "eczacilik": "Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğret…"
+   },
+   "sonBasvuru": "2026-12-30"
+  },
+  {
+   "id": "2327458",
+   "ilanNo": "YOK853836",
+   "baslik": "Boğaziçi Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": "16.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2327458/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "kimya",
+    "biyoloji",
+    "molekuler-biyoloji",
+    "fizik",
+    "uluslararasi-iliskiler"
+   ],
+   "alintilar": {
+    "kimya": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya …",
+    "biyoloji": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya …",
+    "molekuler-biyoloji": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya …",
+    "fizik": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya …",
+    "uluslararasi-iliskiler": "En az tezli yüksek lisans mezunu olmak; belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak ve belgelendirmek şartıyla, ikinci yabancı dil olarak Fransızca, Almanca v…"
+   },
+   "sonBasvuru": "2026-12-30"
+  },
   {
    "id": "2326246",
    "ilanNo": "YOK853835",
