@@ -1,7 +1,32 @@
 {
- "sonGuncelleme": "2026-12-17T10:19:16.167Z",
+ "sonGuncelleme": "2026-12-17T16:47:47.703Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
+  {
+   "id": "2329463",
+   "ilanNo": "YOK853849",
+   "baslik": "Samsun Üniversitesi Öğretim Elemanı Alım İlanı",
+   "kurum": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "SAMSUN",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-16T21:00:01Z",
+   "resmiGazete": "17.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-17T16:47:47.703Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "mimarlik"
+   ],
+   "alintilar": {
+    "mimarlik": "Mimarlık ve Tasarım"
+   },
+   "sonBasvuru": "2026-12-31"
+  },
   {
    "id": "2329458",
    "ilanNo": "YOK853848",
