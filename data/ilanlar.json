@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-17T20:57:45.198Z",
+ "sonGuncelleme": "2026-12-18T00:21:08.632Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -2352,48 +2352,6 @@
    "sonBasvuru": "2027-01-27"
   },
   {
-   "id": "2320909",
-   "ilanNo": "YOK853804",
-   "baslik": "Düzeltme İlanı ( Mersin Üniversitesi Rektörlüğü )",
-   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "MERSİN",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-09T21:00:01Z",
-   "resmiGazete": "10.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2320909/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-mersin-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-10T21:15:07.783Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-17"
-  },
-  {
-   "id": "2320904",
-   "ilanNo": "YOK853803",
-   "baslik": "İptal İlanı ( Mersin Üniversitesi Rektörlüğü )",
-   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "MERSİN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-09T21:00:01Z",
-   "resmiGazete": "10.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-10T21:15:07.783Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2320903",
    "ilanNo": "YOK853802",
    "baslik": "İstanbul Sağlık ve Sosyal Bilimler MYO Müdürlüğü Öğretim Görevlisi Alım İlanı",
@@ -2539,6 +2497,50 @@
     "hemsirelik": "Hemşirelik"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2320909",
+   "ilanNo": "YOK853804",
+   "baslik": "Düzeltme İlanı ( Mersin Üniversitesi Rektörlüğü )",
+   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MERSİN",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-09T21:00:01Z",
+   "resmiGazete": "10.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2320909/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-mersin-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-10T21:15:07.783Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
+  },
+  {
+   "id": "2320904",
+   "ilanNo": "YOK853803",
+   "baslik": "İptal İlanı ( Mersin Üniversitesi Rektörlüğü )",
+   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MERSİN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-09T21:00:01Z",
+   "resmiGazete": "10.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-10T21:15:07.783Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2319341",
@@ -3131,7 +3133,7 @@
    "resmiGazete": "08.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2317707/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-mersin universitesi rektorlugunden-",
    "ilkGorulme": "2026-12-08T16:14:26.504Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": false,
@@ -3139,7 +3141,8 @@
    "akademik": true,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2317744",
@@ -4098,6 +4101,74 @@
    "kaldirilma": "2026-12-14T00:02:00.987Z"
   },
   {
+   "id": "2312496",
+   "ilanNo": "YOK853763",
+   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-02T21:00:01Z",
+   "resmiGazete": "03.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-03T15:37:34.720Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "bilgisayar",
+    "endustri",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
+    "elektrik": "Lisans ve lisansüstü derecelerini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak. Terahertz/milimetre dalga teknolojileri, optik ve akustik sensörler ve haberleşme sistemleri konularında bilimsel çalışmalar yapmış olmak.",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "hukuk": "HUKUK FAKÜLTESİ",
+    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden:",
+    "isletme": "Doktora derecesini ve Doçentlik ünvanını Endüstri Mühendisliği veya 'Endüstri Mühendisliği ve İşletme Yönetimi' alanında almış olmak. Yöneylem araştırması ve optimizasyon alanlarında matematiksel programlama ve sezgisel/meta-sezgisel yöntemler üzerine bilim…",
+    "psikoloji": "Psikoloji"
+   },
+   "sonBasvuru": "2026-12-18"
+  },
+  {
+   "id": "2312483",
+   "ilanNo": "DPB845632",
+   "baslik": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "sehir": "KIRŞEHİR",
+   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
+   "yayin": "2026-12-02T21:00:01Z",
+   "resmiGazete": "03.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
+   "ilkGorulme": "2026-12-03T15:37:34.720Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "istatistik",
+    "iktisat",
+    "isletme"
+   ],
+   "alintilar": {
+    "istatistik": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak.",
+    "iktisat": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak.",
+    "isletme": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak."
+   },
+   "sonBasvuru": "2027-01-20"
+  },
+  {
    "id": "2312531",
    "ilanNo": "YOK853767",
    "baslik": "Düzeltme İlanı (Uşak Üniversitesi Rektörlüğü)",
@@ -4108,7 +4179,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312531/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": false,
@@ -4120,7 +4191,8 @@
    "alintilar": {
     "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi alanında doktora yapmış olmak."
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312525",
@@ -4133,7 +4205,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312525/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4145,7 +4217,8 @@
    "alintilar": {
     "ziraat": "ZOOTEKNİ BÖLÜMÜ"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312517",
@@ -4158,7 +4231,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -4199,7 +4272,8 @@
     "maliye": "Ekonomi, İktisat, İş İdaresi ve İktisat, Ekonomi ve İdari Bilimler, Ekonomi-Yönetim Bilimleri, Ekonomi Politik ve Toplum Felsefesi, Uluslararası Ekonomi, Çalışma Ekonomisi ve Endüstri İlişkileri veya Çalışma Ekonomisi, İşletme, İşletmecilik, İşletme-Maliye,…",
     "uluslararasi-iliskiler": "Ekonomi, İktisat, İş İdaresi ve İktisat, Ekonomi ve İdari Bilimler, Ekonomi-Yönetim Bilimleri, Ekonomi Politik ve Toplum Felsefesi, Uluslararası Ekonomi, Çalışma Ekonomisi ve Endüstri İlişkileri veya Çalışma Ekonomisi, İşletme, İşletmecilik, İşletme-Maliye,…"
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312500",
@@ -4212,7 +4286,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312500/kamu-akademik-personel-akademik-personel-alimlari-mersin universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4260,46 +4334,8 @@
     "maliye": "Maliye",
     "uluslararasi-iliskiler": "Uluslararası İlişkiler"
    },
-   "sonBasvuru": "2026-12-03"
-  },
-  {
-   "id": "2312496",
-   "ilanNo": "YOK853763",
-   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-02T21:00:01Z",
-   "resmiGazete": "03.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "endustri",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
-    "elektrik": "Lisans ve lisansüstü derecelerini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak. Terahertz/milimetre dalga teknolojileri, optik ve akustik sensörler ve haberleşme sistemleri konularında bilimsel çalışmalar yapmış olmak.",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "endustri": "Endüstri Mühendisliği",
-    "hukuk": "HUKUK FAKÜLTESİ",
-    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden:",
-    "isletme": "Doktora derecesini ve Doçentlik ünvanını Endüstri Mühendisliği veya 'Endüstri Mühendisliği ve İşletme Yönetimi' alanında almış olmak. Yöneylem araştırması ve optimizasyon alanlarında matematiksel programlama ve sezgisel/meta-sezgisel yöntemler üzerine bilim…",
-    "psikoloji": "Psikoloji"
-   },
-   "sonBasvuru": "2026-12-18"
+   "sonBasvuru": "2026-12-03",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312495",
@@ -4312,7 +4348,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312495/kamu-akademik-personel-akademik-personel-alimlari-mersin universitesi rektorlugunden-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4338,7 +4374,8 @@
     "isletme": "Deniz Ulaştırma İşletme Mühendisliği",
     "kamu-yonetimi": "Kamu Yönetimi alanında en az tezli yüksek lisans yapmış olmak. Tezli yüksek lisanstan sonra Yükseköğretim Kurumlarında en az 2 yıl deneyimi bulunmak."
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312494",
@@ -4351,7 +4388,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312494/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4367,7 +4404,8 @@
     "yazilim": "Bilgisayar Mühendisliği, Yazılım ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zekâ Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Bilişim Sistemleri Mühendisliği bölümlerinden birinden lisans mezunu olmak ve bu alanlardan birinde tezli yüksek lis…",
     "isletme": "Bankacılık ve Sigortacılık, Finans ve Bankacılık veya İşletme lisans mezunu olmak. Bankacılık ve Sigortacılık, Finans ve Bankacılık, Muhasebe ve Finans veya Muhasebe ve İşletme alanında tezli yüksek lisans yapmış olmak. Tezli yüksek lisans mezuniyetinden yü…"
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312491",
@@ -4380,7 +4418,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312491/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4402,7 +4440,8 @@
     "sosyoloji": "Doçentliğini Sosyoloji alanında almış olmak. Aile Sorunları ve Ebeveynliğin Dönüşümü, Kent Sosyolojisi ve Demografik Değişim alanında çalışmaları bulunmak. “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esasl…",
     "sosyal-hizmet": "Sağlık Bilimleri Fakültesi Sosyal Hizmet Bölümü Sosyal Hizmet ABD"
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312490",
@@ -4415,7 +4454,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312490/kamu-akademik-personel-akademik-personel-alimlari-istanbul medeniyet universitesi rektorlugunden-akademik-personel-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4433,7 +4472,8 @@
     "psikoloji": "Psikolojisi",
     "sosyoloji": "Sosyoloji"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312484",
@@ -4446,7 +4486,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-izmir-ili-bergama-belediye-baskanligi-",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": false,
@@ -4454,36 +4494,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
-   "id": "2312483",
-   "ilanNo": "DPB845632",
-   "baslik": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
-   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
-   "sehir": "KIRŞEHİR",
-   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
-   "yayin": "2026-12-02T21:00:01Z",
-   "resmiGazete": "03.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
-   "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "istatistik",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "istatistik": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak.",
-    "iktisat": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak.",
-    "isletme": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak."
-   },
-   "sonBasvuru": "2027-01-20"
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312479",
@@ -4496,7 +4508,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312479/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4514,7 +4526,8 @@
     "eczacilik": "1. Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022- 31767) 7. maddenin dördüncü ve beşinci fıkraları kapsamındaki “öğretim görevlisi kadrola…",
     "hukuk": "Hukuk Fakültesi"
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312475",
@@ -4527,7 +4540,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312475/kamu-akademik-personel-akademik-personel-alimlari-istanbul gedik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4545,7 +4558,8 @@
     "beslenme": "Beslenme ve Diyetetik alanında Lisans, Yüksek Lisans ve Doktora eğitimini tamamlamış olmak.",
     "hemsirelik": "Hemşirelik lisans mezunu olup alanında yüksek lisans ve doktora yapmış olmak. Belgelendirmek kaydıyla yükseköğretim kurumlarında en az 5 yıl ders verme deneyimine sahip olmak. Hastane öncesi acil sağlık hizmetleri alanında bilimsel çalışmalar yapmış olmak."
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312464",
@@ -4558,7 +4572,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312464/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-universitesi-rektorlugu-",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4566,7 +4580,8 @@
    "akademik": true,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312463",
@@ -4579,7 +4594,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul gedik universitesi rektorlugunden-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4591,7 +4606,8 @@
    "alintilar": {
     "hemsirelik": "Hemşirelik alanında lisans ve yüksek lisans mezunu olup, en az 3 yıl ameliyathane hemşiresi olarak çalışmış olmak."
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312461",
@@ -4604,7 +4620,7 @@
    "resmiGazete": "03.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
    "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4628,7 +4644,8 @@
     "hukuk": "Hukuk Fakültesi",
     "isletme": "Yönetim Bilişim Sistemleri, İşletme, Endüstri mühendisliği, bilgisayarlı öğretim teknolojileri ya da ilgili alanlardan birinden lisans mezunu olmak ya da bu alanlardan birinde yüksek lisans/doktora yapıyor olmak."
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2312480",
@@ -4709,7 +4726,7 @@
    "resmiGazete": "02.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2310970/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-02T12:53:00.777Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4743,7 +4760,8 @@
     "isletme": "Lojistik, Lojistik Yönetimi, Ulaştırma ve Lojistik, Uluslararası Lojistik, Uluslararası Ticaret ve Lojistik, Endüstri Mühendisliği ve İşletme programlarının birinden lisans mezunu olmak. Bu alanların birinde tezli yüksek lisans yapıyor olmak.",
     "uluslararasi-iliskiler": "4- Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 …"
    },
-   "sonBasvuru": "2026-12-17"
+   "sonBasvuru": "2026-12-17",
+   "kaldirilma": "2026-12-18T00:21:08.632Z"
   },
   {
    "id": "2311090",
