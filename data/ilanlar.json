@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-18T17:47:49.115Z",
+ "sonGuncelleme": "2026-12-18T21:38:22.723Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -1597,33 +1597,6 @@
    "sonBasvuru": "2026-12-29"
   },
   {
-   "id": "2324612",
-   "ilanNo": "DPB845664",
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
-   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Engelli İşçi Alımı",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [
-    "metalurji",
-    "isletme"
-   ],
-   "alintilar": {
-    "metalurji": "Metal İşleri (Metalurji)",
-    "isletme": "Raylı Sistemler İşletme"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2324575",
    "ilanNo": "DPB845663",
    "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
@@ -1964,27 +1937,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2324499",
-   "ilanNo": "DPB845660",
-   "baslik": "Süre Uzatımı İlanı ( İçişleri Bakanlığı )",
-   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "12.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2324500",
    "ilanNo": "DPB845661",
    "baslik": "Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
@@ -2090,6 +2042,56 @@
     "hukuk": "HUKUK FAKÜLTESİ"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2324612",
+   "ilanNo": "DPB845664",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
+   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Engelli İşçi Alımı",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [
+    "metalurji",
+    "isletme"
+   ],
+   "alintilar": {
+    "metalurji": "Metal İşleri (Metalurji)",
+    "isletme": "Raylı Sistemler İşletme"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2324499",
+   "ilanNo": "DPB845660",
+   "baslik": "Süre Uzatımı İlanı ( İçişleri Bakanlığı )",
+   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "12.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2324479",
@@ -3315,27 +3317,6 @@
    "sonBasvuru": "2026-12-22"
   },
   {
-   "id": "2317743",
-   "ilanNo": "YOK853788",
-   "baslik": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
-   "kurum": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "GİRESUN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-07T21:00:01Z",
-   "resmiGazete": "08.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-08T16:14:26.504Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-18"
-  },
-  {
    "id": "2317722",
    "ilanNo": "YOK853787",
    "baslik": "Bursa Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -3420,6 +3401,28 @@
     "psikoloji": "Psikolog"
    },
    "sonBasvuru": "2026-12-22"
+  },
+  {
+   "id": "2317743",
+   "ilanNo": "YOK853788",
+   "baslik": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
+   "kurum": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "GİRESUN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-07T21:00:01Z",
+   "resmiGazete": "08.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-08T16:14:26.504Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2317707",
@@ -3842,7 +3845,7 @@
    "resmiGazete": "07.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2316143/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari genel mudurlugunden-mufettis-yardimcisi-alim-ilani",
    "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P2",
@@ -3863,7 +3866,8 @@
     "iktisat": "Karayolları Genel Müdürlüğü Teftiş Kurulu Başkanlığında istihdam edilmek üzere Genel İdare Hizmetleri sınıfında 9’uncu derecede boş bulunan Müfettiş Yardımcısı kadrosuna, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından yapılan Kamu Personeli Seçme…",
     "isletme": "Karayolları Genel Müdürlüğü Teftiş Kurulu Başkanlığında istihdam edilmek üzere Genel İdare Hizmetleri sınıfında 9’uncu derecede boş bulunan Müfettiş Yardımcısı kadrosuna, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından yapılan Kamu Personeli Seçme…"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2316219",
@@ -4007,205 +4011,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2314232",
-   "ilanNo": "YOK853776",
-   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi (Düzeltme İlanı)",
-   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314232/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-duzeltme-ilani-",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "iktisat"
-   ],
-   "alintilar": {
-    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2314231",
-   "ilanNo": "YOK853775",
-   "baslik": "Mersin Üniversitesi (Düzeltme İlanı)",
-   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "MERSİN",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314231/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-duzeltme-ilani-",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
-   "id": "2314224",
-   "ilanNo": "YOK853774",
-   "baslik": "Haliç Üniversitesi Öğretim Üyesi Alım İlanı",
-   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "biyoloji",
-    "molekuler-biyoloji",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "biyoloji": "Moleküler Biyoloji ve Genetik Bölümü",
-    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik Bölümü",
-    "psikoloji": "Psikoloji"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2314203",
-   "ilanNo": "YOK853773",
-   "baslik": "Alanya Üniversitesi Öğretim Üyesi Alım İlanı",
-   "kurum": "T.C. ALANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANTALYA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314203/kamu-akademik-personel-akademik-personel-alimlari-alanya-universitesi-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "gida",
-    "bilgisayar",
-    "insaat",
-    "endustri",
-    "mimarlik",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "gida": "Gıda Mühendisliği bölümünden Lisans ve Yüksek Lisans mezunu olmak. Gastronomi ve Mutfak Sanatları bölümünde Doktora",
-    "bilgisayar": "Bilgisayar Mühendisliği (İngilizce)",
-    "insaat": "Doçentliğini İnşaat Mühendisliği alanında almış olmak. YDS’den en az 85 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. SCI-Expanded kapsamında t…",
-    "endustri": "Endüstri Mühendisliği alanında lisans mezunu olmak. Kentleşme ve Çevre Sorunları alanında Doçentlik unvanına sahip olmak.",
-    "mimarlik": "Mimarlık alanında Doçentlik unvanına sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
-    "iktisat": "İşletme veya iktisat alanında doçentlik unvanını almış olmak.",
-    "isletme": "İşletme"
-   },
-   "sonBasvuru": "2026-12-18"
-  },
-  {
-   "id": "2314191",
-   "ilanNo": "YOK853772",
-   "baslik": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KARAMAN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu mehmetbey universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
-   "id": "2314178",
-   "ilanNo": "YOK853771",
-   "baslik": "Giresun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "GİRESUN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314178/kamu-akademik-personel-akademik-personel-alimlari-giresun universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "insaat",
-    "endustri",
-    "harita",
-    "fizik"
-   ],
-   "alintilar": {
-    "insaat": "İnşaat Mühendisliği Bölümü",
-    "endustri": "Endüstri Mühendisliği Bölümü",
-    "harita": "Harita Mühendisliği Bölümü",
-    "fizik": "Fizik bilim alanında Doçent unvanı almış olup; doktora sonrası açık bulunan doçentlik kadrosu ile ilgili bilim alanında çalışmış olmak. Doğal ve yapay radyoaktivite, bina içi ve içme sularındaki radon seviyelerinin ölçümü ve değerlendirilmesi konularında bi…"
-   },
-   "sonBasvuru": "2026-12-18"
-  },
-  {
-   "id": "2314172",
-   "ilanNo": "YOK853770",
-   "baslik": "Batman Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "BATMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "BATMAN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314172/kamu-akademik-personel-akademik-personel-alimlari-batman universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "makine",
-    "kimya",
-    "fizik",
-    "matematik",
-    "iktisat",
-    "sosyoloji"
-   ],
-   "alintilar": {
-    "makine": "Tekstil Bilimleri ve Mühendisliği veya Makine Mühendisliği alanında doçent ünvanı almış olup malzeme tasarım ve davranışları ile kompozit malzemeler konularında çalışmalar yapmış olmak.",
-    "kimya": "KİMYA VE KİMYASAL İŞLEME TEKNOLOJİLERİ",
-    "fizik": "MATEMATİK MATEMATİKSEL FİZİK",
-    "matematik": "MATEMATİK MATEMATİKSEL FİZİK",
-    "iktisat": "İKTİSAT",
-    "sosyoloji": "SOSYOLOJİ SOSYOMETRİ"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2314171",
    "ilanNo": "DPB845635",
    "baslik": "Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
@@ -4260,6 +4065,212 @@
    "sonBasvuru": "2027-01-14"
   },
   {
+   "id": "2314232",
+   "ilanNo": "YOK853776",
+   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi (Düzeltme İlanı)",
+   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314232/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-duzeltme-ilani-",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "iktisat"
+   ],
+   "alintilar": {
+    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314231",
+   "ilanNo": "YOK853775",
+   "baslik": "Mersin Üniversitesi (Düzeltme İlanı)",
+   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MERSİN",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314231/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-duzeltme-ilani-",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314224",
+   "ilanNo": "YOK853774",
+   "baslik": "Haliç Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "HALİÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "biyoloji",
+    "molekuler-biyoloji",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "biyoloji": "Moleküler Biyoloji ve Genetik Bölümü",
+    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik Bölümü",
+    "psikoloji": "Psikoloji"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314203",
+   "ilanNo": "YOK853773",
+   "baslik": "Alanya Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "T.C. ALANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANTALYA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314203/kamu-akademik-personel-akademik-personel-alimlari-alanya-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "gida",
+    "bilgisayar",
+    "insaat",
+    "endustri",
+    "mimarlik",
+    "iktisat",
+    "isletme"
+   ],
+   "alintilar": {
+    "gida": "Gıda Mühendisliği bölümünden Lisans ve Yüksek Lisans mezunu olmak. Gastronomi ve Mutfak Sanatları bölümünde Doktora",
+    "bilgisayar": "Bilgisayar Mühendisliği (İngilizce)",
+    "insaat": "Doçentliğini İnşaat Mühendisliği alanında almış olmak. YDS’den en az 85 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. SCI-Expanded kapsamında t…",
+    "endustri": "Endüstri Mühendisliği alanında lisans mezunu olmak. Kentleşme ve Çevre Sorunları alanında Doçentlik unvanına sahip olmak.",
+    "mimarlik": "Mimarlık alanında Doçentlik unvanına sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.",
+    "iktisat": "İşletme veya iktisat alanında doçentlik unvanını almış olmak.",
+    "isletme": "İşletme"
+   },
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314191",
+   "ilanNo": "YOK853772",
+   "baslik": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KARAMAN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu mehmetbey universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314178",
+   "ilanNo": "YOK853771",
+   "baslik": "Giresun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "GİRESUN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314178/kamu-akademik-personel-akademik-personel-alimlari-giresun universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "insaat",
+    "endustri",
+    "harita",
+    "fizik"
+   ],
+   "alintilar": {
+    "insaat": "İnşaat Mühendisliği Bölümü",
+    "endustri": "Endüstri Mühendisliği Bölümü",
+    "harita": "Harita Mühendisliği Bölümü",
+    "fizik": "Fizik bilim alanında Doçent unvanı almış olup; doktora sonrası açık bulunan doçentlik kadrosu ile ilgili bilim alanında çalışmış olmak. Doğal ve yapay radyoaktivite, bina içi ve içme sularındaki radon seviyelerinin ölçümü ve değerlendirilmesi konularında bi…"
+   },
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2314172",
+   "ilanNo": "YOK853770",
+   "baslik": "Batman Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "BATMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "BATMAN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314172/kamu-akademik-personel-akademik-personel-alimlari-batman universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "makine",
+    "kimya",
+    "fizik",
+    "matematik",
+    "iktisat",
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "makine": "Tekstil Bilimleri ve Mühendisliği veya Makine Mühendisliği alanında doçent ünvanı almış olup malzeme tasarım ve davranışları ile kompozit malzemeler konularında çalışmalar yapmış olmak.",
+    "kimya": "KİMYA VE KİMYASAL İŞLEME TEKNOLOJİLERİ",
+    "fizik": "MATEMATİK MATEMATİKSEL FİZİK",
+    "matematik": "MATEMATİK MATEMATİKSEL FİZİK",
+    "iktisat": "İKTİSAT",
+    "sosyoloji": "SOSYOLOJİ SOSYOMETRİ"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
    "id": "2314170",
    "ilanNo": "YOK853769",
    "baslik": "Bahçeşehir Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
@@ -4270,7 +4281,7 @@
    "resmiGazete": "04.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2314170/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4282,7 +4293,8 @@
    "alintilar": {
     "hukuk": "HUKUK FAKÜLTESİ"
    },
-   "sonBasvuru": "2026-12-18"
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2314151",
@@ -4295,7 +4307,7 @@
    "resmiGazete": "04.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2314151/kamu-akademik-personel-akademik-personel-alimlari-karadeniz-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4335,7 +4347,8 @@
     "isletme": "Deniz Ulaştırma İşletme Mühendisliği Bölümü",
     "psikoloji": "Psikoloji Bölümü"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2314360",
@@ -4400,45 +4413,6 @@
    "kaldirilma": "2026-12-14T00:02:00.987Z"
   },
   {
-   "id": "2312496",
-   "ilanNo": "YOK853763",
-   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-02T21:00:01Z",
-   "resmiGazete": "03.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-03T15:37:34.720Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "endustri",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
-    "elektrik": "Lisans ve lisansüstü derecelerini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak. Terahertz/milimetre dalga teknolojileri, optik ve akustik sensörler ve haberleşme sistemleri konularında bilimsel çalışmalar yapmış olmak.",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "endustri": "Endüstri Mühendisliği",
-    "hukuk": "HUKUK FAKÜLTESİ",
-    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden:",
-    "isletme": "Doktora derecesini ve Doçentlik ünvanını Endüstri Mühendisliği veya 'Endüstri Mühendisliği ve İşletme Yönetimi' alanında almış olmak. Yöneylem araştırması ve optimizasyon alanlarında matematiksel programlama ve sezgisel/meta-sezgisel yöntemler üzerine bilim…",
-    "psikoloji": "Psikoloji"
-   },
-   "sonBasvuru": "2026-12-18"
-  },
-  {
    "id": "2312483",
    "ilanNo": "DPB845632",
    "baslik": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
@@ -4466,6 +4440,46 @@
     "isletme": "-Lisans düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak."
    },
    "sonBasvuru": "2027-01-20"
+  },
+  {
+   "id": "2312496",
+   "ilanNo": "YOK853763",
+   "baslik": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-02T21:00:01Z",
+   "resmiGazete": "03.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-03T15:37:34.720Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "bilgisayar",
+    "endustri",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği",
+    "elektrik": "Lisans ve lisansüstü derecelerini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak. Terahertz/milimetre dalga teknolojileri, optik ve akustik sensörler ve haberleşme sistemleri konularında bilimsel çalışmalar yapmış olmak.",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "hukuk": "HUKUK FAKÜLTESİ",
+    "iktisat": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğünden:",
+    "isletme": "Doktora derecesini ve Doçentlik ünvanını Endüstri Mühendisliği veya 'Endüstri Mühendisliği ve İşletme Yönetimi' alanında almış olmak. Yöneylem araştırması ve optimizasyon alanlarında matematiksel programlama ve sezgisel/meta-sezgisel yöntemler üzerine bilim…",
+    "psikoloji": "Psikoloji"
+   },
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2312531",
@@ -5615,47 +5629,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2308078",
-   "ilanNo": "DPB845621",
-   "baslik": "Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
-   "kurum": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Sözleşmeli Bilişim Personeli İstihdamı",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "30.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman universitesi rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "yazilim",
-    "endustri",
-    "fizik",
-    "matematik",
-    "istatistik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "elektrik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "bilgisayar": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "yazilim": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "endustri": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "fizik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
-    "matematik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
-    "istatistik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…"
-   },
-   "sonBasvuru": "2026-12-14"
-  },
-  {
    "id": "2307880",
    "ilanNo": "DPB845620",
    "baslik": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
@@ -5689,31 +5662,6 @@
     "uluslararasi-iliskiler": "e) Uluslararası İlişkiler ve Kuruluşlar,"
    },
    "sonBasvuru": null
-  },
-  {
-   "id": "2307876",
-   "ilanNo": "DPB845619",
-   "baslik": "Hakimler ve Savcılar Kurulu Personel Alım İlanı",
-   "kurum": "HAKİMLER VE SAVCILAR KURULU",
-   "sehir": "ANKARA",
-   "kategori": "A Grubu Kadro Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307876/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakimler-ve-savcilar-kurulu-personel-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3",
-    "P93",
-    "P94"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-18"
   },
   {
    "id": "2307835",
@@ -5772,6 +5720,74 @@
     "insaat": "- Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği bölümünden mezun olmak."
    },
    "sonBasvuru": "2027-01-08"
+  },
+  {
+   "id": "2308078",
+   "ilanNo": "DPB845621",
+   "baslik": "Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
+   "kurum": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Sözleşmeli Bilişim Personeli İstihdamı",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "30.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman universitesi rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "bilgisayar",
+    "yazilim",
+    "endustri",
+    "fizik",
+    "matematik",
+    "istatistik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
+    "elektrik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
+    "bilgisayar": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
+    "yazilim": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
+    "endustri": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
+    "fizik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
+    "matematik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
+    "istatistik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…"
+   },
+   "sonBasvuru": "2026-12-14",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
+  },
+  {
+   "id": "2307876",
+   "ilanNo": "DPB845619",
+   "baslik": "Hakimler ve Savcılar Kurulu Personel Alım İlanı",
+   "kurum": "HAKİMLER VE SAVCILAR KURULU",
+   "sehir": "ANKARA",
+   "kategori": "A Grubu Kadro Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307876/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakimler-ve-savcilar-kurulu-personel-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3",
+    "P93",
+    "P94"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2308098",
@@ -9777,7 +9793,7 @@
    "resmiGazete": "14.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
    "ilkGorulme": "2026-11-16T17:16:37.348Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -9823,7 +9839,8 @@
     "uluslararasi-iliskiler": "Uluslararası İlişkiler",
     "sosyoloji": "• Kalkınma kuramları, bölgesel ve yerel kalkınma, kent sosyolojisi ve sosyal kalkınma, kırsal kalkınma,"
    },
-   "sonBasvuru": "2026-12-18"
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2293768",
@@ -10874,27 +10891,6 @@
    "kaldirilma": "2026-11-21T02:00:23.636Z"
   },
   {
-   "id": "2283099",
-   "ilanNo": "DPB845572",
-   "baslik": "Tanoba Belediye Başkanlığı Personel Alım İlanı",
-   "kurum": "TANOBA BELEDİYE BAŞKANLIĞI",
-   "sehir": "TOKAT",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-11-08T21:00:01Z",
-   "resmiGazete": "08.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2283099/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tanoba-belediye-baskanligi-personel-alim-ilani",
-   "ilkGorulme": "2026-11-09T10:05:35.001Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-18"
-  },
-  {
    "id": "2283096",
    "ilanNo": "DPB845571",
    "baslik": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
@@ -10939,6 +10935,28 @@
     "harita": "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği programlarının birinden mezun olmak."
    },
    "sonBasvuru": "2026-12-25"
+  },
+  {
+   "id": "2283099",
+   "ilanNo": "DPB845572",
+   "baslik": "Tanoba Belediye Başkanlığı Personel Alım İlanı",
+   "kurum": "TANOBA BELEDİYE BAŞKANLIĞI",
+   "sehir": "TOKAT",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-11-08T21:00:01Z",
+   "resmiGazete": "08.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2283099/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tanoba-belediye-baskanligi-personel-alim-ilani",
+   "ilkGorulme": "2026-11-09T10:05:35.001Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-18",
+   "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
    "id": "2283277",
