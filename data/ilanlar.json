@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-20T19:27:47.606Z",
+ "sonGuncelleme": "2026-12-20T22:41:47.110Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -3655,56 +3655,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2316169",
-   "ilanNo": "YOK853781",
-   "baslik": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
-   "kurum": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "06.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "bilgisayar",
-    "yazilim",
-    "mimarlik"
-   ],
-   "alintilar": {
-    "bilgisayar": "Bilgisayar Mühendisliği,",
-    "yazilim": "Yazılım Mühendisliği,",
-    "mimarlik": "Mimarlık"
-   },
-   "sonBasvuru": "2026-12-20"
-  },
-  {
-   "id": "2316165",
-   "ilanNo": "YOK853779",
-   "baslik": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "06.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-20"
-  },
-  {
    "id": "2316155",
    "ilanNo": "YOK853778",
    "baslik": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
@@ -3740,47 +3690,6 @@
     "eczacilik": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…"
    },
    "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2316154",
-   "ilanNo": "YOK853777",
-   "baslik": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ADANA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "06.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektronik-haberlesme",
-    "bilgisayar",
-    "yazilim",
-    "makine",
-    "insaat",
-    "endustri",
-    "cevre",
-    "mimarlik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Lisans, yüksek lisans ve doktorasını Elektrik-Elektronik Mühendisliği alanında yapmış olmak. Güç elektroniği, sürdürülebilir enerji, eklemeli imalat ve korozyon konularında çalışmalar yapmış olmak.",
-    "elektronik-haberlesme": "Elektronik ve Haberleşme Mühendisliği lisans mezunu olup, Elektronik alanında doktora yapmış olmak. Elektromanyetik ekranlama, dielektrik rezonatör antenler ve yapay zeka konularında çalışmalar yapmış olmak.",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "yazilim": "Yazılım Mühendisliği veya Bilgisayar Mühendisliği lisans mezunu olup, bu alanlardan birinde doktorasını yapmış olmak. Biyolojik sinyaller, kişi ve aktivite tanıma konularında çalışmalar yapmış olmak.",
-    "makine": "Makine Mühendisliği",
-    "insaat": "İnşaat Mühendisliği",
-    "endustri": "Endüstri Mühendisliği",
-    "cevre": "İklim Bilimi ve Meteoroloji Mühendisliği, Meteoroloji Mühendisliği veya Çevre Mühendisliği alanlarından birinde doktora yapmış olmak. İklim değişikliği, ekstrem meteorolojik olaylar ve su ayak izi konularında çalışmalar yapmış olmak.",
-    "mimarlik": "Mimarlık ve Tasarım Fakültesi"
-   },
-   "sonBasvuru": null
   },
   {
    "id": "2316149",
@@ -3833,6 +3742,100 @@
     "maliye": "Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2316169",
+   "ilanNo": "YOK853781",
+   "baslik": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "kurum": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "06.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar",
+    "yazilim",
+    "mimarlik"
+   ],
+   "alintilar": {
+    "bilgisayar": "Bilgisayar Mühendisliği,",
+    "yazilim": "Yazılım Mühendisliği,",
+    "mimarlik": "Mimarlık"
+   },
+   "sonBasvuru": "2026-12-20",
+   "kaldirilma": "2026-12-20T22:41:47.110Z"
+  },
+  {
+   "id": "2316165",
+   "ilanNo": "YOK853779",
+   "baslik": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "06.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-20",
+   "kaldirilma": "2026-12-20T22:41:47.110Z"
+  },
+  {
+   "id": "2316154",
+   "ilanNo": "YOK853777",
+   "baslik": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ADANA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "06.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektronik-haberlesme",
+    "bilgisayar",
+    "yazilim",
+    "makine",
+    "insaat",
+    "endustri",
+    "cevre",
+    "mimarlik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Lisans, yüksek lisans ve doktorasını Elektrik-Elektronik Mühendisliği alanında yapmış olmak. Güç elektroniği, sürdürülebilir enerji, eklemeli imalat ve korozyon konularında çalışmalar yapmış olmak.",
+    "elektronik-haberlesme": "Elektronik ve Haberleşme Mühendisliği lisans mezunu olup, Elektronik alanında doktora yapmış olmak. Elektromanyetik ekranlama, dielektrik rezonatör antenler ve yapay zeka konularında çalışmalar yapmış olmak.",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "yazilim": "Yazılım Mühendisliği veya Bilgisayar Mühendisliği lisans mezunu olup, bu alanlardan birinde doktorasını yapmış olmak. Biyolojik sinyaller, kişi ve aktivite tanıma konularında çalışmalar yapmış olmak.",
+    "makine": "Makine Mühendisliği",
+    "insaat": "İnşaat Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "cevre": "İklim Bilimi ve Meteoroloji Mühendisliği, Meteoroloji Mühendisliği veya Çevre Mühendisliği alanlarından birinde doktora yapmış olmak. İklim değişikliği, ekstrem meteorolojik olaylar ve su ayak izi konularında çalışmalar yapmış olmak.",
+    "mimarlik": "Mimarlık ve Tasarım Fakültesi"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-20T22:41:47.110Z"
   },
   {
    "id": "2316143",
