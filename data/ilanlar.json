@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-21T08:27:05.405Z",
+ "sonGuncelleme": "2026-12-21T18:07:18.760Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -409,6 +409,39 @@
     "uluslararasi-iliskiler": "4- En az dört yıllık lisans eğitimi veren İşletme, İktisat, Maliye Muhasebe, Uluslararası İlişkiler fakültesi mezunu olmak,"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2332389",
+   "ilanNo": "DPB845693",
+   "baslik": "Kadıköy Belediye Başkanlığı Zabıta Memur Alım İlanı",
+   "kurum": "KADIKÖY BELEDİYESİ",
+   "sehir": "İSTANBUL",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-12-19T21:00:01Z",
+   "resmiGazete": "20.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2332389/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kadikoy-belediye-baskanligi-zabita-memur-alim-ilani",
+   "ilkGorulme": "2026-12-21T18:07:18.760Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "iktisat",
+    "isletme",
+    "kamu-yonetimi",
+    "maliye",
+    "uluslararasi-iliskiler"
+   ],
+   "alintilar": {
+    "iktisat": "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+    "isletme": "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+    "kamu-yonetimi": "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+    "maliye": "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+    "uluslararasi-iliskiler": "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak."
+   },
+   "sonBasvuru": "2027-03-19"
   },
   {
    "id": "2332353",
