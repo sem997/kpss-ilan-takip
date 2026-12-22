@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-21T18:07:18.760Z",
+ "sonGuncelleme": "2026-12-22T00:56:59.213Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -1320,208 +1320,6 @@
    "sonBasvuru": "2026-12-31"
   },
   {
-   "id": "2327734",
-   "ilanNo": "DPB845674",
-   "baslik": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "makine",
-    "insaat",
-    "kimya-muh",
-    "endustri",
-    "cevre",
-    "harita",
-    "jeoloji",
-    "jeofizik",
-    "ziraat",
-    "beslenme",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "kamu-yonetimi",
-    "maliye"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik/Elektrik-Elektronik Mühendisi (Kod.105M)",
-    "elektrik": "Üniversitelerin Elektrik-Elektronik Mühendisliği ya da Elektrik Mühendisliği Lisans programından mezun olmak",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "makine": "Makine Mühendisliği",
-    "insaat": "İnşaat Mühendisliği",
-    "kimya-muh": "Kimya Mühendisliği",
-    "endustri": "Endüstri Mühendisliği",
-    "cevre": "Çevre Mühendisliği",
-    "harita": "Harita Mühendisliği",
-    "jeoloji": "Jeoloji Mühendisliği",
-    "jeofizik": "Jeofizik Mühendisliği",
-    "ziraat": "Ziraat Mühendisliği",
-    "beslenme": "Diyetisyenlik",
-    "hukuk": "Üniversitelerin Hukuk Fakültesi Lisans programından mezun olmak",
-    "iktisat": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
-    "isletme": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
-    "kamu-yonetimi": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
-    "maliye": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2327733",
-   "ilanNo": "DPB845673",
-   "baslik": "TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "kimya",
-    "isletme"
-   ],
-   "alintilar": {
-    "kimya": "Üniversitelerin Kimya, Kimya Teknolojisi, Bilgi Yönetimi, Bilişim-Yönetim, Bilişim Yönetimi, Makine, İş Makineleri, Makine Metep, Makine Teknisyenliği, Makine Yağları ve Yağlama Teknolojisi, Talaşlı Üretim, Talaşsız Şekillendirme, Termik Santral Makineleri,…",
-    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2327724",
-   "ilanNo": "DPB845672",
-   "baslik": "TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "BATMAN",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "isletme"
-   ],
-   "alintilar": {
-    "isletme": "Kaynakları, Personel Yönetimi, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme, Endüstriyel Yönetim, Girişimcilik ve Proje Yönetim, Girişimcilik ve Proje Yönetim Asistanlığı, İş İdaresi, Sevk ve İdare, Ticaret ve Yönetim, Yöneticilik, Yönetim, Yöneti…"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2327674",
-   "ilanNo": "DPB845671",
-   "baslik": "TPAO Batman Bölge Müdürlüğünden 5 Personel Alım İlanı",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "BATMAN",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "kimya"
-   ],
-   "alintilar": {
-    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2327666",
-   "ilanNo": "DPB845670",
-   "baslik": "TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "ŞIRNAK",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "metalurji",
-    "kimya",
-    "isletme"
-   ],
-   "alintilar": {
-    "metalurji": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel…",
-    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,",
-    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2327558",
-   "ilanNo": "DPB845669",
-   "baslik": "TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
-   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
-   "sehir": "KIRKLARELİ",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-15T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
-   "ilkGorulme": "2026-12-16T16:44:48.678Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P93"
-   ],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "isletme"
-   ],
-   "alintilar": {
-    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
    "id": "2327530",
    "ilanNo": "YOK853844",
    "baslik": "Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
@@ -1783,6 +1581,214 @@
     "uluslararasi-iliskiler": "En az tezli yüksek lisans mezunu olmak; belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak ve belgelendirmek şartıyla, ikinci yabancı dil olarak Fransızca, Almanca v…"
    },
    "sonBasvuru": "2026-12-30"
+  },
+  {
+   "id": "2327734",
+   "ilanNo": "DPB845674",
+   "baslik": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "bilgisayar",
+    "makine",
+    "insaat",
+    "kimya-muh",
+    "endustri",
+    "cevre",
+    "harita",
+    "jeoloji",
+    "jeofizik",
+    "ziraat",
+    "beslenme",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "kamu-yonetimi",
+    "maliye"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik/Elektrik-Elektronik Mühendisi (Kod.105M)",
+    "elektrik": "Üniversitelerin Elektrik-Elektronik Mühendisliği ya da Elektrik Mühendisliği Lisans programından mezun olmak",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "makine": "Makine Mühendisliği",
+    "insaat": "İnşaat Mühendisliği",
+    "kimya-muh": "Kimya Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "cevre": "Çevre Mühendisliği",
+    "harita": "Harita Mühendisliği",
+    "jeoloji": "Jeoloji Mühendisliği",
+    "jeofizik": "Jeofizik Mühendisliği",
+    "ziraat": "Ziraat Mühendisliği",
+    "beslenme": "Diyetisyenlik",
+    "hukuk": "Üniversitelerin Hukuk Fakültesi Lisans programından mezun olmak",
+    "iktisat": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "isletme": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "kamu-yonetimi": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak",
+    "maliye": "Üniversitelerin İşletme, İktisat, Maliye, Kamu Yönetimi ya da Siyaset Bilimi ve Kamu Yönetimi Lisans programından mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2327733",
+   "ilanNo": "DPB845673",
+   "baslik": "TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "kimya",
+    "isletme"
+   ],
+   "alintilar": {
+    "kimya": "Üniversitelerin Kimya, Kimya Teknolojisi, Bilgi Yönetimi, Bilişim-Yönetim, Bilişim Yönetimi, Makine, İş Makineleri, Makine Metep, Makine Teknisyenliği, Makine Yağları ve Yağlama Teknolojisi, Talaşlı Üretim, Talaşsız Şekillendirme, Termik Santral Makineleri,…",
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2327724",
+   "ilanNo": "DPB845672",
+   "baslik": "TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "BATMAN",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "isletme"
+   ],
+   "alintilar": {
+    "isletme": "Kaynakları, Personel Yönetimi, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme, Endüstriyel Yönetim, Girişimcilik ve Proje Yönetim, Girişimcilik ve Proje Yönetim Asistanlığı, İş İdaresi, Sevk ve İdare, Ticaret ve Yönetim, Yöneticilik, Yönetim, Yöneti…"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2327674",
+   "ilanNo": "DPB845671",
+   "baslik": "TPAO Batman Bölge Müdürlüğünden 5 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "BATMAN",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "kimya"
+   ],
+   "alintilar": {
+    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2327666",
+   "ilanNo": "DPB845670",
+   "baslik": "TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "ŞIRNAK",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "metalurji",
+    "kimya",
+    "isletme"
+   ],
+   "alintilar": {
+    "metalurji": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel…",
+    "kimya": "Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı,",
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2327558",
+   "ilanNo": "DPB845669",
+   "baslik": "TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "sehir": "KIRKLARELİ",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-15T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "ilkGorulme": "2026-12-16T16:44:48.678Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P93"
+   ],
+   "lisans": false,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "isletme"
+   ],
+   "alintilar": {
+    "isletme": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2326246",
@@ -3742,31 +3748,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2317830",
-   "ilanNo": "YOK853794",
-   "baslik": "Düzeltme İlanı ( Yeditepe Üniversitesi Rektörlüğü )",
-   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-07T21:00:01Z",
-   "resmiGazete": "08.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2317830/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-yeditepe-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-08T16:14:26.504Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "psikoloji"
-   ],
-   "alintilar": {
-    "psikoloji": "07.12.2026 tarihli 33453 sayılı Resmî Gazete'de aslına uygun olarak yayımlanan Üniversitemiz Araştırma Görevlisi alım ilanımızda, aşağıda belirtilen İnsan ve Toplum Bilimleri Fakültesi Psikoloji Bölümü Araştırma Görevlisi ilanı aşağıdaki şekliyle yeniden dü…"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
    "id": "2317794",
    "ilanNo": "DPB845647",
    "baslik": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
@@ -4072,6 +4053,32 @@
    "sonBasvuru": "2026-12-22"
   },
   {
+   "id": "2317830",
+   "ilanNo": "YOK853794",
+   "baslik": "Düzeltme İlanı ( Yeditepe Üniversitesi Rektörlüğü )",
+   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-07T21:00:01Z",
+   "resmiGazete": "08.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2317830/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-yeditepe-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-08T16:14:26.504Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "psikoloji"
+   ],
+   "alintilar": {
+    "psikoloji": "07.12.2026 tarihli 33453 sayılı Resmî Gazete'de aslına uygun olarak yayımlanan Üniversitemiz Araştırma Görevlisi alım ilanımızda, aşağıda belirtilen İnsan ve Toplum Bilimleri Fakültesi Psikoloji Bölümü Araştırma Görevlisi ilanı aşağıdaki şekliyle yeniden dü…"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
    "id": "2317743",
    "ilanNo": "YOK853788",
    "baslik": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
@@ -4171,196 +4178,6 @@
    "sonBasvuru": "2027-01-20"
   },
   {
-   "id": "2316216",
-   "ilanNo": "YOK853785",
-   "baslik": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "fizik",
-    "beslenme",
-    "hukuk",
-    "psikoloji",
-    "sosyoloji"
-   ],
-   "alintilar": {
-    "fizik": "Fizik Bölümü",
-    "beslenme": "Beslenme ve Diyetetik alanında doçent unvanı almış olmak, Eğitim dili İngilizce olan bir programda en az 10 yıl ders verme tecrübesine sahip olmak.",
-    "hukuk": "Hukuk Fakültesi",
-    "psikoloji": "Psikoloji Bölümü",
-    "sosyoloji": "Hukuk Felsefesi ve Sosyolojisi Ana Bilim Dalı"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2316209",
-   "ilanNo": "YOK853784",
-   "baslik": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "veteriner",
-    "eczacilik",
-    "hukuk",
-    "uluslararasi-iliskiler",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "veteriner": "a) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
-    "eczacilik": "a) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
-    "hukuk": "Ön Değerlendirme Tarihi:22.12.2026 Yazılı Sınav Giriş Tarih ve Yeri: 23.12.2026 saat 11:00 Hukuk Binası 101 Sonuç Açıklama Tarihi:24.12.2026",
-    "uluslararasi-iliskiler": "d) Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 …",
-    "psikoloji": "Psikoloji Bölümü"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2316208",
-   "ilanNo": "YOK853783",
-   "baslik": "Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
-   "kurum": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "NEVŞEHİR",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2316203",
-   "ilanNo": "YOK853782",
-   "baslik": "Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANTALYA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "gida",
-    "ziraat",
-    "biyoloji",
-    "matematik",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "gida": "Gıda Mühendisliği lisans mezunu olmak. Gıda Mühendisliği alanında tezli yüksek lisans ve doktora yapmış olmak. Kolostrum orijinli enterokokların ürettiği antimikrobiyal peptitler ve Legionella bakterisi üzerine bilimsel çalışmalar yapmış olmak.",
-    "ziraat": "Bitki Koruma Bölümü lisans mezunu olmak. Biyoloji alanında doktora yapmış olmak. Tarımsal zararlılar, halk sağlığı zararlıları, kuraklık ve iklim değişikliği konularında bilimsel çalışmalar yapmış olmak. Tropikal meyve türlerinin adaptasyonu konusunda bilim…",
-    "biyoloji": "Bitki Koruma Bölümü lisans mezunu olmak. Biyoloji alanında doktora yapmış olmak. Tarımsal zararlılar, halk sağlığı zararlıları, kuraklık ve iklim değişikliği konularında bilimsel çalışmalar yapmış olmak. Tropikal meyve türlerinin adaptasyonu konusunda bilim…",
-    "matematik": "MATEMATİK",
-    "psikoloji": "PSİKOLOJİ"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
-   "id": "2316166",
-   "ilanNo": "YOK853780",
-   "baslik": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "kimya-muh",
-    "harita",
-    "metalurji",
-    "biyomuhendislik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "-Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak",
-    "kimya-muh": "Kimya Mühendisliği",
-    "harita": "Harita Mühendisliği",
-    "metalurji": "-Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak",
-    "biyomuhendislik": "Biyomühendislik"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2316155",
-   "ilanNo": "YOK853778",
-   "baslik": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KOCAELİ",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-06T21:00:01Z",
-   "resmiGazete": "07.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-07T15:58:07.578Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "makine",
-    "maden",
-    "kimya",
-    "biyoloji",
-    "molekuler-biyoloji",
-    "veteriner",
-    "eczacilik"
-   ],
-   "alintilar": {
-    "makine": "Makine Mühendisliği",
-    "maden": "-Maden Mühendisliği Bölümü lisans mezunu olmak",
-    "kimya": "Kimya",
-    "biyoloji": "Moleküler Biyoloji ve Genetik",
-    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik",
-    "veteriner": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…",
-    "eczacilik": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…"
-   },
-   "sonBasvuru": "2026-12-21"
-  },
-  {
    "id": "2316149",
    "ilanNo": "DPB845640",
    "baslik": "Tarım ve Orman Bakanlığından Uzman Yardımcısı Alım İlanı",
@@ -4411,6 +4228,202 @@
     "maliye": "Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2316216",
+   "ilanNo": "YOK853785",
+   "baslik": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "fizik",
+    "beslenme",
+    "hukuk",
+    "psikoloji",
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "fizik": "Fizik Bölümü",
+    "beslenme": "Beslenme ve Diyetetik alanında doçent unvanı almış olmak, Eğitim dili İngilizce olan bir programda en az 10 yıl ders verme tecrübesine sahip olmak.",
+    "hukuk": "Hukuk Fakültesi",
+    "psikoloji": "Psikoloji Bölümü",
+    "sosyoloji": "Hukuk Felsefesi ve Sosyolojisi Ana Bilim Dalı"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2316209",
+   "ilanNo": "YOK853784",
+   "baslik": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "veteriner",
+    "eczacilik",
+    "hukuk",
+    "uluslararasi-iliskiler",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "veteriner": "a) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "eczacilik": "a) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğ…",
+    "hukuk": "Ön Değerlendirme Tarihi:22.12.2026 Yazılı Sınav Giriş Tarih ve Yeri: 23.12.2026 saat 11:00 Hukuk Binası 101 Sonuç Açıklama Tarihi:24.12.2026",
+    "uluslararasi-iliskiler": "d) Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 …",
+    "psikoloji": "Psikoloji Bölümü"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2316208",
+   "ilanNo": "YOK853783",
+   "baslik": "Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "kurum": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "NEVŞEHİR",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2316203",
+   "ilanNo": "YOK853782",
+   "baslik": "Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANTALYA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "gida",
+    "ziraat",
+    "biyoloji",
+    "matematik",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "gida": "Gıda Mühendisliği lisans mezunu olmak. Gıda Mühendisliği alanında tezli yüksek lisans ve doktora yapmış olmak. Kolostrum orijinli enterokokların ürettiği antimikrobiyal peptitler ve Legionella bakterisi üzerine bilimsel çalışmalar yapmış olmak.",
+    "ziraat": "Bitki Koruma Bölümü lisans mezunu olmak. Biyoloji alanında doktora yapmış olmak. Tarımsal zararlılar, halk sağlığı zararlıları, kuraklık ve iklim değişikliği konularında bilimsel çalışmalar yapmış olmak. Tropikal meyve türlerinin adaptasyonu konusunda bilim…",
+    "biyoloji": "Bitki Koruma Bölümü lisans mezunu olmak. Biyoloji alanında doktora yapmış olmak. Tarımsal zararlılar, halk sağlığı zararlıları, kuraklık ve iklim değişikliği konularında bilimsel çalışmalar yapmış olmak. Tropikal meyve türlerinin adaptasyonu konusunda bilim…",
+    "matematik": "MATEMATİK",
+    "psikoloji": "PSİKOLOJİ"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2316166",
+   "ilanNo": "YOK853780",
+   "baslik": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "kimya-muh",
+    "harita",
+    "metalurji",
+    "biyomuhendislik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "-Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak",
+    "kimya-muh": "Kimya Mühendisliği",
+    "harita": "Harita Mühendisliği",
+    "metalurji": "-Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak",
+    "biyomuhendislik": "Biyomühendislik"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
+  },
+  {
+   "id": "2316155",
+   "ilanNo": "YOK853778",
+   "baslik": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KOCAELİ",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-06T21:00:01Z",
+   "resmiGazete": "07.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-07T15:58:07.578Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "makine",
+    "maden",
+    "kimya",
+    "biyoloji",
+    "molekuler-biyoloji",
+    "veteriner",
+    "eczacilik"
+   ],
+   "alintilar": {
+    "makine": "Makine Mühendisliği",
+    "maden": "-Maden Mühendisliği Bölümü lisans mezunu olmak",
+    "kimya": "Kimya",
+    "biyoloji": "Moleküler Biyoloji ve Genetik",
+    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik",
+    "veteriner": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…",
+    "eczacilik": "(1) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, (Değişik ibare:RG-3/3/2022-31767) 7 nci maddenin dördüncü ve beşinci fıkraları kapsamındaki öğretim görevlisi kadro…"
+   },
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2316169",
@@ -4652,37 +4665,6 @@
    "sonBasvuru": "2027-01-11"
   },
   {
-   "id": "2314368",
-   "ilanNo": "DPB845637",
-   "baslik": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KONYA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-03T21:00:01Z",
-   "resmiGazete": "04.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2314368/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "ilkGorulme": "2026-12-04T08:51:54.092Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3",
-    "P93",
-    "P94"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "beslenme",
-    "hemsirelik"
-   ],
-   "alintilar": {
-    "beslenme": "Diyetisyen",
-    "hemsirelik": "Hemşire"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2314171",
    "ilanNo": "DPB845635",
    "baslik": "Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
@@ -4735,6 +4717,38 @@
     "uluslararasi-iliskiler": "Uluslararası İlişkiler, Çalışma"
    },
    "sonBasvuru": "2027-01-14"
+  },
+  {
+   "id": "2314368",
+   "ilanNo": "DPB845637",
+   "baslik": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KONYA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-03T21:00:01Z",
+   "resmiGazete": "04.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2314368/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "ilkGorulme": "2026-12-04T08:51:54.092Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3",
+    "P93",
+    "P94"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "beslenme",
+    "hemsirelik"
+   ],
+   "alintilar": {
+    "beslenme": "Diyetisyen",
+    "hemsirelik": "Hemşire"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2314232",
@@ -8042,7 +8056,7 @@
    "resmiGazete": "25.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
    "ilkGorulme": "2026-11-25T07:10:53.453Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P1",
@@ -8075,7 +8089,8 @@
     "iktisat": "1) (15 kişilik) Rekabet uzman yardımcılığı (genel) kadrosu için; iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden veya işletme mühendisliği ya da endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu t…",
     "isletme": "1) (15 kişilik) Rekabet uzman yardımcılığı (genel) kadrosu için; iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden veya işletme mühendisliği ya da endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu t…"
    },
-   "sonBasvuru": "2026-12-21"
+   "sonBasvuru": "2026-12-21",
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2302666",
@@ -9680,7 +9695,7 @@
    "resmiGazete": null,
    "link": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
    "ilkGorulme": "2026-11-19T15:57:55.363Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P32"
@@ -9708,7 +9723,8 @@
     "psikoloji": "Üniversitelerin mühendislik fakülteleri ile tarih, sosyoloji, halkla ilişkiler ve tanıtım, psikoloji bölümlerinden veya bu bölümlerden herhangi birinin müfredatında yer alan derslerin en az yüzde seksenine sahip olan diğer bölümlerden en az dört yıllık lisa…",
     "sosyoloji": "Üniversitelerin mühendislik fakülteleri ile tarih, sosyoloji, halkla ilişkiler ve tanıtım, psikoloji bölümlerinden veya bu bölümlerden herhangi birinin müfredatında yer alan derslerin en az yüzde seksenine sahip olan diğer bölümlerden en az dört yıllık lisa…"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2294004",
@@ -10913,7 +10929,7 @@
    "resmiGazete": "12.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-11-12T10:41:10.719Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -10921,7 +10937,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-22T00:56:59.213Z"
   },
   {
    "id": "2288469",
@@ -12018,28 +12035,6 @@
    "sonBasvuru": "2027-01-05"
   },
   {
-   "id": "2283080",
-   "ilanNo": "YOK853605",
-   "baslik": "İptal İlanı (Dicle Üniversitesi Rektörlüğü)",
-   "kurum": "DİCLE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "DİYARBAKIR",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-06T21:00:01Z",
-   "resmiGazete": "07.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2283080/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-dicle-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-11-09T10:05:35.001Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-21T22:48:48.763Z"
-  },
-  {
    "id": "2281218",
    "ilanNo": "YOK853604",
    "baslik": "Hasan Kalyoncu Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
@@ -12147,52 +12142,6 @@
    },
    "sonBasvuru": null,
    "kaldirilma": "2026-11-22T23:43:48.589Z"
-  },
-  {
-   "id": "2280929",
-   "ilanNo": "YOK853592",
-   "baslik": "Aksaray Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "AKSARAY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "AKSARAY",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-05T21:00:01Z",
-   "resmiGazete": "06.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2280929/kamu-akademik-personel-akademik-personel-alimlari-aksaray-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-06T11:20:26.482Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "jeoloji",
-    "biyomuhendislik",
-    "kimya",
-    "biyoloji",
-    "molekuler-biyoloji",
-    "matematik",
-    "istatistik",
-    "veteriner",
-    "hemsirelik",
-    "isletme",
-    "kamu-yonetimi",
-    "uluslararasi-iliskiler"
-   ],
-   "alintilar": {
-    "biyomuhendislik": "Biyoteknoloji ve Nanoteknoloji",
-    "kimya": "Doçentliğini kimya bilim alanında almış olmak; Biyopolimer tabanlı malzemeler ve",
-    "biyoloji": "Moleküler Biyoloji ve Genetik",
-    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik",
-    "matematik": "Matematik ve Fen Bilimleri Eğitimi",
-    "istatistik": "Doçentlik unvanını istatistik bilim alanında almış; makine öğrenmesi ve performans analizi konularında özgün çalışmalar yapmış bulunmak.",
-    "veteriner": "Veterinerlik",
-    "hemsirelik": "Hemşirelik",
-    "isletme": "İşletme",
-    "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi"
-   },
-   "sonBasvuru": "2026-11-21",
-   "kaldirilma": "2026-11-21T22:48:48.763Z"
   },
   {
    "id": "2279181",
