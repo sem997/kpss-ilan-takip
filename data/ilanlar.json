@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-25T16:15:55.670Z",
+ "sonGuncelleme": "2026-12-25T21:26:22.869Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -1426,33 +1426,6 @@
    "sonBasvuru": "2027-01-04"
   },
   {
-   "id": "2332292",
-   "ilanNo": "DPB845689",
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
-   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
-   "sehir": "ANKARA",
-   "kategori": "Kamu Personel Alım ve Sınavları",
-   "yayin": "2026-12-20T21:00:01Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd isletmesi genel mudurlugu-isci-alim-ilani",
-   "ilkGorulme": "2026-12-21T08:27:05.405Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [
-    "metalurji",
-    "isletme"
-   ],
-   "alintilar": {
-    "metalurji": "Otomotiv Teknolojisi Metalurji",
-    "isletme": "Raylı Sistemler İşletme Dijital Fabrika Teknolojileri"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2332293",
    "ilanNo": "DPB845690",
    "baslik": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı",
@@ -1474,34 +1447,6 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
-   "id": "2332288",
-   "ilanNo": "DPB845688",
-   "baslik": "Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı",
-   "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Sürekli İşçi Alımı",
-   "yayin": "2026-12-20T21:00:01Z",
-   "resmiGazete": "21.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi emniyeti genel mudurlugunden-daimi-isci-alim-ilani",
-   "ilkGorulme": "2026-12-21T08:27:05.405Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3",
-    "P93"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "isletme"
-   ],
-   "alintilar": {
-    "isletme": "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinin Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendisliği, Gemi Makinaları İşletme Mühendisliği, Gemi ve Deniz Teknolojisi Mühendisliği bölüml…"
-   },
    "sonBasvuru": null
   },
   {
@@ -1780,6 +1725,63 @@
     "isletme": "a) En az dört yıllık eğitim veren; İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak."
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2332292",
+   "ilanNo": "DPB845689",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
+   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Kamu Personel Alım ve Sınavları",
+   "yayin": "2026-12-20T21:00:01Z",
+   "resmiGazete": null,
+   "link": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd isletmesi genel mudurlugu-isci-alim-ilani",
+   "ilkGorulme": "2026-12-21T08:27:05.405Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": false,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [
+    "metalurji",
+    "isletme"
+   ],
+   "alintilar": {
+    "metalurji": "Otomotiv Teknolojisi Metalurji",
+    "isletme": "Raylı Sistemler İşletme Dijital Fabrika Teknolojileri"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
+  },
+  {
+   "id": "2332288",
+   "ilanNo": "DPB845688",
+   "baslik": "Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı",
+   "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Sürekli İşçi Alımı",
+   "yayin": "2026-12-20T21:00:01Z",
+   "resmiGazete": "21.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi emniyeti genel mudurlugunden-daimi-isci-alim-ilani",
+   "ilkGorulme": "2026-12-21T08:27:05.405Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3",
+    "P93"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "isletme"
+   ],
+   "alintilar": {
+    "isletme": "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinin Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendisliği, Gemi Makinaları İşletme Mühendisliği, Gemi ve Deniz Teknolojisi Mühendisliği bölüml…"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2331332",
@@ -3677,51 +3679,6 @@
    "sonBasvuru": "2026-12-29"
   },
   {
-   "id": "2324575",
-   "ilanNo": "DPB845663",
-   "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "kurum": "CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3",
-    "P93",
-    "P94"
-   ],
-   "lisans": true,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "makine",
-    "metalurji",
-    "beslenme",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "maliye"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "a) Üniversitelerin lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "elektrik": "a) Üniversitelerin lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "makine": "a) Üniversitelerin lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "metalurji": "a) Üniversitelerin lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "beslenme": "Diyetisyen",
-    "hukuk": "a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
-    "iktisat": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "isletme": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
-    "maliye": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak."
-   },
-   "sonBasvuru": "2026-12-25"
-  },
-  {
    "id": "2324522",
    "ilanNo": "DPB845662",
    "baslik": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
@@ -4097,6 +4054,52 @@
    "sonBasvuru": null
   },
   {
+   "id": "2324575",
+   "ilanNo": "DPB845663",
+   "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "kurum": "CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3",
+    "P93",
+    "P94"
+   ],
+   "lisans": true,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "makine",
+    "metalurji",
+    "beslenme",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "a) Üniversitelerin lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "elektrik": "a) Üniversitelerin lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "makine": "a) Üniversitelerin lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "metalurji": "a) Üniversitelerin lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "beslenme": "Diyetisyen",
+    "hukuk": "a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
+    "iktisat": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "isletme": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "maliye": "a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak."
+   },
+   "sonBasvuru": "2026-12-25",
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
+  },
+  {
    "id": "2324511",
    "ilanNo": "YOK853822",
    "baslik": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
@@ -4201,68 +4204,6 @@
    "kaldirilma": "2026-12-16T05:36:41.780Z"
   },
   {
-   "id": "2322545",
-   "ilanNo": "YOK853812",
-   "baslik": "Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
-   "kurum": "MUDANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "BURSA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-10T21:00:01Z",
-   "resmiGazete": "11.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani",
-   "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "bilgisayar",
-    "yazilim",
-    "mimarlik",
-    "hemsirelik",
-    "iktisat",
-    "isletme",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik Elektronik Mühendisliği",
-    "bilgisayar": "Bilgisayar Mühendisliği (İngilizce)",
-    "yazilim": "Doktora derecesini Bilgisayar Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar ve Yazılım Mühendisliği veya Bilişim Sistemleri Mühendisliği alanlarından birinde almış olmak.",
-    "mimarlik": "Mühendislik, Mimarlık ve Tasarım Fakültesi",
-    "hemsirelik": "Hemşirelik",
-    "iktisat": "Uluslararası Ekonomi Politikası alanında tezli yüksek lisans mezunu olup doktora derecesini işletme alanında almış olmak. Yükseköğretim kurumlarında çalışma deneyimine sahip olmak.",
-    "isletme": "Uluslararası Ekonomi Politikası alanında tezli yüksek lisans mezunu olup doktora derecesini işletme alanında almış olmak. Yükseköğretim kurumlarında çalışma deneyimine sahip olmak.",
-    "psikoloji": "Psikoloji (İngilizce)"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2322540",
-   "ilanNo": "DPB845656",
-   "baslik": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
-   "yayin": "2026-12-10T21:00:01Z",
-   "resmiGazete": "11.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P94"
-   ],
-   "lisans": true,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-25"
-  },
-  {
    "id": "2322486",
    "ilanNo": "DPB845654",
    "baslik": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
@@ -4296,6 +4237,70 @@
    "sonBasvuru": "2027-01-08"
   },
   {
+   "id": "2322545",
+   "ilanNo": "YOK853812",
+   "baslik": "Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "kurum": "MUDANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "BURSA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-10T21:00:01Z",
+   "resmiGazete": "11.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "ilkGorulme": "2026-12-11T11:01:29.927Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "bilgisayar",
+    "yazilim",
+    "mimarlik",
+    "hemsirelik",
+    "iktisat",
+    "isletme",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik Elektronik Mühendisliği",
+    "bilgisayar": "Bilgisayar Mühendisliği (İngilizce)",
+    "yazilim": "Doktora derecesini Bilgisayar Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilgisayar Bilimleri ve Mühendisliği, Bilgisayar ve Yazılım Mühendisliği veya Bilişim Sistemleri Mühendisliği alanlarından birinde almış olmak.",
+    "mimarlik": "Mühendislik, Mimarlık ve Tasarım Fakültesi",
+    "hemsirelik": "Hemşirelik",
+    "iktisat": "Uluslararası Ekonomi Politikası alanında tezli yüksek lisans mezunu olup doktora derecesini işletme alanında almış olmak. Yükseköğretim kurumlarında çalışma deneyimine sahip olmak.",
+    "isletme": "Uluslararası Ekonomi Politikası alanında tezli yüksek lisans mezunu olup doktora derecesini işletme alanında almış olmak. Yükseköğretim kurumlarında çalışma deneyimine sahip olmak.",
+    "psikoloji": "Psikoloji (İngilizce)"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
+  },
+  {
+   "id": "2322540",
+   "ilanNo": "DPB845656",
+   "baslik": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Sözleşmeli Personel ve 4/B Alımları",
+   "yayin": "2026-12-10T21:00:01Z",
+   "resmiGazete": "11.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "ilkGorulme": "2026-12-11T11:01:29.927Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P94"
+   ],
+   "lisans": true,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-25",
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
+  },
+  {
    "id": "2322487",
    "ilanNo": "DPB845655",
    "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
@@ -4306,7 +4311,7 @@
    "resmiGazete": "11.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale onsekiz mart universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3"
@@ -4320,7 +4325,8 @@
    "alintilar": {
     "psikoloji": "Üniversitemiz bünyesinde 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmî Gazete’de yayımlanan Sözleşmeli Persone…"
    },
-   "sonBasvuru": "2026-12-25"
+   "sonBasvuru": "2026-12-25",
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2322475",
@@ -4333,7 +4339,7 @@
    "resmiGazete": "11.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2322475/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4355,7 +4361,8 @@
     "kamu-yonetimi": "Siyaset Bilimi ve",
     "uluslararasi-iliskiler": "Uluslararası İlişkiler"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2322472",
@@ -4368,7 +4375,7 @@
    "resmiGazete": "11.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2322472/kamu-akademik-personel-akademik-personel-alimlari-antalya-belek-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4386,7 +4393,8 @@
     "yazilim": "Yazılım Mühendisliği",
     "mimarlik": "Mimarlık Fakültesi"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2322493",
@@ -7129,7 +7137,7 @@
    "resmiGazete": "02.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani",
    "ilkGorulme": "2026-12-02T12:53:00.777Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -7141,7 +7149,8 @@
    "alintilar": {
     "istatistik": "c) Medya ve iletişim, istatistik, veri analizi, stratejik yönetim ve"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2310970",
@@ -12743,7 +12752,7 @@
    "resmiGazete": "08.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
    "ilkGorulme": "2026-11-09T10:05:35.001Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -12755,7 +12764,8 @@
    "alintilar": {
     "harita": "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği programlarının birinden mezun olmak."
    },
-   "sonBasvuru": "2026-12-25"
+   "sonBasvuru": "2026-12-25",
+   "kaldirilma": "2026-12-25T21:26:22.869Z"
   },
   {
    "id": "2283096",
