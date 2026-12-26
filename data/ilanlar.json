@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-26T19:17:00.539Z",
+ "sonGuncelleme": "2026-12-26T22:56:33.546Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -3805,41 +3805,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2324509",
-   "ilanNo": "YOK853820",
-   "baslik": "Kırklareli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "kurum": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KIRKLARELİ",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "12.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324509/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "makine",
-    "kimya-muh",
-    "metalurji",
-    "kimya"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Enerji Sistemleri Mühendisliği, Elektrik Öğretmenliği, Elektrik Eğitimi lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyl…",
-    "elektrik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Enerji Sistemleri Mühendisliği, Elektrik Öğretmenliği, Elektrik Eğitimi lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyl…",
-    "makine": "Makine Mühendisliği, imalat mühendisliği, mekatronik mühendisliği, metalurji ve malzeme mühendisliği, Malzeme Bilimi ve Mühendisliği, Havacılık ve Uzay Mühendisliği, talaşlı üretim öğretmenliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans ya…",
-    "kimya-muh": "Kimya veya Kimya Mühendisliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyla ilgili alanda en az 2 (İki) yıl sektör deneyimine sahip olmak.",
-    "metalurji": "Makine Mühendisliği, imalat mühendisliği, mekatronik mühendisliği, metalurji ve malzeme mühendisliği, Malzeme Bilimi ve Mühendisliği, Havacılık ve Uzay Mühendisliği, talaşlı üretim öğretmenliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans ya…",
-    "kimya": "Kimya ve Kimyasal İşleme Teknolojileri"
-   },
-   "sonBasvuru": "2026-12-12"
-  },
-  {
    "id": "2324508",
    "ilanNo": "YOK853819",
    "baslik": "Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
@@ -3881,49 +3846,6 @@
     "sosyoloji": "Din Sosyolojisi"
    },
    "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2324504",
-   "ilanNo": "YOK853818",
-   "baslik": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KIRKLARELİ",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "12.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324504/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektronik-haberlesme",
-    "mimarlik",
-    "sehir-planlama",
-    "fizik",
-    "matematik",
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Doçent ünvanını Elektrik-Elektronik Mühendisliği bilim alanında almış olmak. Elektrik makinelerinin elektromanyetik tasarımı, tasarım optimizasyonu ve performans analizi konularında bilimsel çalışmalar yapmış olmak.",
-    "elektronik-haberlesme": "Doçent ünvanını Elektrik Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Yapay zekâ tabanlı yaklaşımlar ile optimizasyon, kestirim ve şifreleme/kriptoloji konularında bilimsel çalışmalar yapmış olmak.",
-    "mimarlik": "Mimarlık Fakültesi",
-    "sehir-planlama": "Şehir ve Bölge Planlama",
-    "fizik": "Fizik",
-    "matematik": "Matematik",
-    "hukuk": "Hukuk Fakültesi",
-    "iktisat": "İktisat",
-    "isletme": "İşletme",
-    "psikoloji": "Psikoloji"
-   },
-   "sonBasvuru": null
   },
   {
    "id": "2324501",
@@ -4052,6 +3974,86 @@
     "hukuk": "HUKUK FAKÜLTESİ"
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2324509",
+   "ilanNo": "YOK853820",
+   "baslik": "Kırklareli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "kurum": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KIRKLARELİ",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "12.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324509/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektrik",
+    "makine",
+    "kimya-muh",
+    "metalurji",
+    "kimya"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Enerji Sistemleri Mühendisliği, Elektrik Öğretmenliği, Elektrik Eğitimi lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyl…",
+    "elektrik": "Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Enerji Sistemleri Mühendisliği, Elektrik Öğretmenliği, Elektrik Eğitimi lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyl…",
+    "makine": "Makine Mühendisliği, imalat mühendisliği, mekatronik mühendisliği, metalurji ve malzeme mühendisliği, Malzeme Bilimi ve Mühendisliği, Havacılık ve Uzay Mühendisliği, talaşlı üretim öğretmenliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans ya…",
+    "kimya-muh": "Kimya veya Kimya Mühendisliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak ve lisans mezuniyeti sonrasında belgelendirmek kaydıyla ilgili alanda en az 2 (İki) yıl sektör deneyimine sahip olmak.",
+    "metalurji": "Makine Mühendisliği, imalat mühendisliği, mekatronik mühendisliği, metalurji ve malzeme mühendisliği, Malzeme Bilimi ve Mühendisliği, Havacılık ve Uzay Mühendisliği, talaşlı üretim öğretmenliği lisans mezunu olup bu alanlardan birinde tezli yüksek lisans ya…",
+    "kimya": "Kimya ve Kimyasal İşleme Teknolojileri"
+   },
+   "sonBasvuru": "2026-12-12",
+   "kaldirilma": "2026-12-26T22:56:33.546Z"
+  },
+  {
+   "id": "2324504",
+   "ilanNo": "YOK853818",
+   "baslik": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KIRKLARELİ",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "12.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324504/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "elektronik-haberlesme",
+    "mimarlik",
+    "sehir-planlama",
+    "fizik",
+    "matematik",
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Doçent ünvanını Elektrik-Elektronik Mühendisliği bilim alanında almış olmak. Elektrik makinelerinin elektromanyetik tasarımı, tasarım optimizasyonu ve performans analizi konularında bilimsel çalışmalar yapmış olmak.",
+    "elektronik-haberlesme": "Doçent ünvanını Elektrik Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak. Yapay zekâ tabanlı yaklaşımlar ile optimizasyon, kestirim ve şifreleme/kriptoloji konularında bilimsel çalışmalar yapmış olmak.",
+    "mimarlik": "Mimarlık Fakültesi",
+    "sehir-planlama": "Şehir ve Bölge Planlama",
+    "fizik": "Fizik",
+    "matematik": "Matematik",
+    "hukuk": "Hukuk Fakültesi",
+    "iktisat": "İktisat",
+    "isletme": "İşletme",
+    "psikoloji": "Psikoloji"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-26T22:56:33.546Z"
   },
   {
    "id": "2324575",
@@ -9084,7 +9086,7 @@
    "resmiGazete": "26.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-11-26T10:29:40.331Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3"
@@ -9100,7 +9102,8 @@
     "bilgisayar": "15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edil…",
     "istatistik": "• Veri analitiği (veri madenciliği, temel istatistik, veri görselleştirme)"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-26T22:56:33.546Z"
   },
   {
    "id": "2304217",
