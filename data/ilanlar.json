@@ -1,7 +1,55 @@
 {
- "sonGuncelleme": "2026-12-28T07:45:09.183Z",
+ "sonGuncelleme": "2026-12-28T18:36:44.544Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
+  {
+   "id": "2340524",
+   "ilanNo": "YOK853904",
+   "baslik": "Türk-Alman Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "kurum": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-27T21:00:01Z",
+   "resmiGazete": "28.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340524/kamu-akademik-personel-akademik-personel-alimlari-turk-alman universitesi rektorlugu-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "veteriner",
+    "eczacilik"
+   ],
+   "alintilar": {
+    "veteriner": "Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavların…",
+    "eczacilik": "Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavların…"
+   },
+   "sonBasvuru": "2027-01-11"
+  },
+  {
+   "id": "2340480",
+   "ilanNo": "YOK853903",
+   "baslik": "Mersin Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "MERSİN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-27T21:00:01Z",
+   "resmiGazete": "28.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340480/kamu-akademik-personel-akademik-personel-alimlari-mersin universitesi rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-28"
+  },
   {
    "id": "2340470",
    "ilanNo": "YOK853902",
@@ -566,6 +614,154 @@
     "psikoloji": "Psikoloji"
    },
    "sonBasvuru": "2027-01-12"
+  },
+  {
+   "id": "2340662",
+   "ilanNo": "DPB845718",
+   "baslik": "Tekirdağ Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
+   "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "sehir": "TEKİRDAĞ",
+   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340662/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tekirdag-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "elektrik",
+    "makine",
+    "insaat"
+   ],
+   "alintilar": {
+    "elektrik": "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak.",
+    "makine": "-Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak.",
+    "insaat": "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+   },
+   "sonBasvuru": "2027-02-05"
+  },
+  {
+   "id": "2340616",
+   "ilanNo": "YOK853907",
+   "baslik": "Koç Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "KOÇ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340616/kamu-akademik-personel-akademik-personel-alimlari-koc-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null
+  },
+  {
+   "id": "2340565",
+   "ilanNo": "DPB845717",
+   "baslik": "İzmir İli Dikili Belediye Başkanlığı",
+   "kurum": "DİKİLİ BELEDİYE BAŞKANLIĞI",
+   "sehir": "İZMİR",
+   "kategori": "KPSS Kamu Görevlerine İlk Defa Atanacaklar",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340565/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-ili-dikili-belediye-baskanligi",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "insaat",
+    "mimarlik"
+   ],
+   "alintilar": {
+    "insaat": "Lisans düzeyinde eğitim veren fakültelerin İnşaat Mühendisliği programından mezun olmak.",
+    "mimarlik": "Mimar"
+   },
+   "sonBasvuru": "2027-02-10"
+  },
+  {
+   "id": "2340532",
+   "ilanNo": "YOK853906",
+   "baslik": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340532/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "hukuk"
+   ],
+   "alintilar": {
+    "hukuk": "2547 sayılı Yüksek Öğretim Kanununun 24. maddesi, 12 Haziran 2018 tarih ve 30449 sayılı Resmi Gazete’de yayınlanmış olan “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin Doçent Kadrolarına Atanma koşullarını düzenleyen 8-11. maddeleri hükümlerinde a…"
+   },
+   "sonBasvuru": null
+  },
+  {
+   "id": "2340525",
+   "ilanNo": "YOK853905",
+   "baslik": "Iğdır Üniversitesi (Düzeltme İlanı)",
+   "kurum": "IĞDIR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "IĞDIR",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340525/kamu-akademik-personel-akademik-personel-alimlari-igdir-universitesi-duzeltme-ilani-",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null
+  },
+  {
+   "id": "2340523",
+   "ilanNo": "DPB845716",
+   "baslik": "Erzurum İli Pazaryolu Belediye Başkanlığı Memur Alım İlanı",
+   "kurum": "PAZARYOLU BELEDİYE BAŞKANLIĞI",
+   "sehir": "ERZURUM",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-12-25T21:00:01Z",
+   "resmiGazete": "26.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2340523/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-erzurum-ili-pazaryolu-belediye-baskanligi-memur-alim-ilani",
+   "ilkGorulme": "2026-12-28T18:36:44.544Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "sehir-planlama"
+   ],
+   "alintilar": {
+    "sehir-planlama": "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak."
+   },
+   "sonBasvuru": "2027-02-03"
   },
   {
    "id": "2338756",
