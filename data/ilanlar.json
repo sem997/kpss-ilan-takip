@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-29T17:44:11.916Z",
+ "sonGuncelleme": "2026-12-29T23:08:55.638Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -4935,167 +4935,6 @@
    "sonBasvuru": "2026-12-30"
   },
   {
-   "id": "2326242",
-   "ilanNo": "YOK853834",
-   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
-   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
-   "sehir": "ANKARA",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-14T21:00:01Z",
-   "resmiGazete": "15.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2326242/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "gida",
-    "insaat",
-    "maden",
-    "metalurji",
-    "biyomuhendislik",
-    "uluslararasi-iliskiler",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "gida": "Gıda Mühendisliği Bölümü lisans mezunu olmak. Gıda Mühendisliği Anabilim Dalı tezli yüksek lisans mezunu olmak.",
-    "insaat": "İnşaat Mühendisliği Bölümü lisans mezunu",
-    "maden": "Maden Mühendisliği veya Metalurji ve",
-    "metalurji": "Maden Mühendisliği veya Metalurji ve",
-    "biyomuhendislik": "Biyoteknoloji Alanı doktora mezunu olmak. Tezli yüksek lisans derecesini aldıktan sonra ulusal veya uluslararası fonlu projelerde yürütücü olarak en az 2 yıllık deneyime sahip olmak ve bunu",
-    "uluslararasi-iliskiler": "Uluslararası İlişkiler Bölümü lisans mezunu",
-    "psikoloji": "Psikoloji Bölümü lisans mezunu olmak. Psikoloji Anabilim Dalı tezli yüksek lisans ve doktora mezunu olmak. Lisans eğitimi sonrasında İş Sağlığı ve Güvenliği konusunda en az 1 yıl deneyim sahibi olmak ve bu deneyimini belgelendirmek. İyi derecede İngilizce b…"
-   },
-   "sonBasvuru": "2026-12-29"
-  },
-  {
-   "id": "2326223",
-   "ilanNo": "YOK853833",
-   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
-   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
-   "sehir": "ANKARA",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-14T21:00:01Z",
-   "resmiGazete": "15.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2326223/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "bilgisayar",
-    "yazilim",
-    "makine",
-    "insaat",
-    "kimya-muh",
-    "endustri",
-    "metalurji",
-    "mimarlik",
-    "kimya",
-    "biyoloji",
-    "matematik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak. Bilgisayar Mühendisliği, Robotik, Yapay Zeka Mühendisliği Anabilim Dalı tezli yüksek lisans veya Bilgisayar Mühendisliği…",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak. Bilgisayar Mühendisliği, Robotik, Yapay Zeka Mühendisliği Anabilim Dalı tezli yüksek lisans veya Bilgisayar Mühendisliği…",
-    "makine": "Makina Mühendisliği",
-    "insaat": "İnşaat Mühendisliği",
-    "kimya-muh": "Kimya Mühendisliği",
-    "endustri": "Endüstri Mühendisliği",
-    "metalurji": "Metalurji ve Malzeme Mühendisliği",
-    "mimarlik": "Mimarlık",
-    "kimya": "Kimya",
-    "biyoloji": "Biyoloji",
-    "matematik": "Matematik"
-   },
-   "sonBasvuru": "2026-12-29"
-  },
-  {
-   "id": "2326189",
-   "ilanNo": "YOK853832",
-   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
-   "sehir": "ANKARA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-14T21:00:01Z",
-   "resmiGazete": "15.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2326189/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "mimarlik",
-    "sehir-planlama",
-    "fizik",
-    "matematik"
-   ],
-   "alintilar": {
-    "mimarlik": "MİMARLIK FAKÜLTESİ",
-    "sehir-planlama": "Şehir ve Bölge Planlama Bölümü",
-    "fizik": "Matematik ve Fen Bilimleri Eğitimi Bölümü Fizik Eğitimi Anabilim Dalı",
-    "matematik": "Matematik ve Fen Bilimleri Eğitimi Bölümü Fizik Eğitimi Anabilim Dalı"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2326162",
-   "ilanNo": "YOK853831",
-   "baslik": "İbn Haldun  Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-14T21:00:01Z",
-   "resmiGazete": "15.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2326162/kamu-akademik-personel-akademik-personel-alimlari-ibn haldun  universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "psikoloji"
-   ],
-   "alintilar": {
-    "psikoloji": "Psikoloji Bölümü (Klinik Psikoloji Anabilim Dalı)"
-   },
-   "sonBasvuru": "2026-12-29"
-  },
-  {
-   "id": "2326155",
-   "ilanNo": "YOK853830",
-   "baslik": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-14T21:00:01Z",
-   "resmiGazete": "15.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2326155/kamu-akademik-personel-akademik-personel-alimlari-ibn haldun universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-29"
-  },
-  {
    "id": "2326128",
    "ilanNo": "DPB845668",
    "baslik": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -5137,6 +4976,172 @@
    "sonBasvuru": "2026-12-30"
   },
   {
+   "id": "2326242",
+   "ilanNo": "YOK853834",
+   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
+   "sehir": "ANKARA",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-14T21:00:01Z",
+   "resmiGazete": "15.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2326242/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-15T11:50:59.732Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "gida",
+    "insaat",
+    "maden",
+    "metalurji",
+    "biyomuhendislik",
+    "uluslararasi-iliskiler",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "gida": "Gıda Mühendisliği Bölümü lisans mezunu olmak. Gıda Mühendisliği Anabilim Dalı tezli yüksek lisans mezunu olmak.",
+    "insaat": "İnşaat Mühendisliği Bölümü lisans mezunu",
+    "maden": "Maden Mühendisliği veya Metalurji ve",
+    "metalurji": "Maden Mühendisliği veya Metalurji ve",
+    "biyomuhendislik": "Biyoteknoloji Alanı doktora mezunu olmak. Tezli yüksek lisans derecesini aldıktan sonra ulusal veya uluslararası fonlu projelerde yürütücü olarak en az 2 yıllık deneyime sahip olmak ve bunu",
+    "uluslararasi-iliskiler": "Uluslararası İlişkiler Bölümü lisans mezunu",
+    "psikoloji": "Psikoloji Bölümü lisans mezunu olmak. Psikoloji Anabilim Dalı tezli yüksek lisans ve doktora mezunu olmak. Lisans eğitimi sonrasında İş Sağlığı ve Güvenliği konusunda en az 1 yıl deneyim sahibi olmak ve bu deneyimini belgelendirmek. İyi derecede İngilizce b…"
+   },
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
+  },
+  {
+   "id": "2326223",
+   "ilanNo": "YOK853833",
+   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
+   "sehir": "ANKARA",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-14T21:00:01Z",
+   "resmiGazete": "15.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2326223/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani",
+   "ilkGorulme": "2026-12-15T11:50:59.732Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "elektrik-elektronik",
+    "bilgisayar",
+    "yazilim",
+    "makine",
+    "insaat",
+    "kimya-muh",
+    "endustri",
+    "metalurji",
+    "mimarlik",
+    "kimya",
+    "biyoloji",
+    "matematik"
+   ],
+   "alintilar": {
+    "elektrik-elektronik": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak. Bilgisayar Mühendisliği, Robotik, Yapay Zeka Mühendisliği Anabilim Dalı tezli yüksek lisans veya Bilgisayar Mühendisliği…",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "yazilim": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak. Bilgisayar Mühendisliği, Robotik, Yapay Zeka Mühendisliği Anabilim Dalı tezli yüksek lisans veya Bilgisayar Mühendisliği…",
+    "makine": "Makina Mühendisliği",
+    "insaat": "İnşaat Mühendisliği",
+    "kimya-muh": "Kimya Mühendisliği",
+    "endustri": "Endüstri Mühendisliği",
+    "metalurji": "Metalurji ve Malzeme Mühendisliği",
+    "mimarlik": "Mimarlık",
+    "kimya": "Kimya",
+    "biyoloji": "Biyoloji",
+    "matematik": "Matematik"
+   },
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
+  },
+  {
+   "id": "2326189",
+   "ilanNo": "YOK853832",
+   "baslik": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
+   "sehir": "ANKARA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-14T21:00:01Z",
+   "resmiGazete": "15.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2326189/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-15T11:50:59.732Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "mimarlik",
+    "sehir-planlama",
+    "fizik",
+    "matematik"
+   ],
+   "alintilar": {
+    "mimarlik": "MİMARLIK FAKÜLTESİ",
+    "sehir-planlama": "Şehir ve Bölge Planlama Bölümü",
+    "fizik": "Matematik ve Fen Bilimleri Eğitimi Bölümü Fizik Eğitimi Anabilim Dalı",
+    "matematik": "Matematik ve Fen Bilimleri Eğitimi Bölümü Fizik Eğitimi Anabilim Dalı"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
+  },
+  {
+   "id": "2326162",
+   "ilanNo": "YOK853831",
+   "baslik": "İbn Haldun  Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-14T21:00:01Z",
+   "resmiGazete": "15.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2326162/kamu-akademik-personel-akademik-personel-alimlari-ibn haldun  universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-15T11:50:59.732Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "psikoloji"
+   ],
+   "alintilar": {
+    "psikoloji": "Psikoloji Bölümü (Klinik Psikoloji Anabilim Dalı)"
+   },
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
+  },
+  {
+   "id": "2326155",
+   "ilanNo": "YOK853830",
+   "baslik": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "İBN HALDUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-14T21:00:01Z",
+   "resmiGazete": "15.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2326155/kamu-akademik-personel-akademik-personel-alimlari-ibn haldun universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-15T11:50:59.732Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
+  },
+  {
    "id": "2326099",
    "ilanNo": "YOK853829",
    "baslik": "Giresun Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
@@ -5147,7 +5152,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326099/kamu-akademik-personel-akademik-personel-alimlari-giresun-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5163,7 +5168,8 @@
     "endustri": "Endüstri Mühendisliği",
     "harita": "Harita Mühendisliği Bölümü"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326086",
@@ -5176,7 +5182,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3"
@@ -5208,7 +5214,8 @@
     "istatistik": "c) Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmeliğin 6’ncı maddesinin (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin müh…",
     "isletme": "b) Büyük ölçekli bilgi işlem birimlerinde veya millî güvenliği tehdit edebilecek ya da kamu düzeninin bozulmasına yol açabilecek kritik türdeki verilerin bulunduğu kamu kurum ve kuruluşlarında yahut en az 1.000 (bin) iç veya 10.000 (on bin) dış kullanıcısı …"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326076",
@@ -5221,7 +5228,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326076/kamu-akademik-personel-akademik-personel-alimlari-istanbul-topkapi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5239,7 +5246,8 @@
     "mimarlik": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
     "iktisat": "Ekonomi (İngilizce)"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326072",
@@ -5252,7 +5260,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326072/kamu-akademik-personel-akademik-personel-alimlari-istanbul-topkapi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5274,7 +5282,8 @@
     "isletme": "İşletme (İngilizce)",
     "psikoloji": "Psikoloji (İngilizce)"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326071",
@@ -5287,7 +5296,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326071/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5299,7 +5308,8 @@
    "alintilar": {
     "hemsirelik": "Hemşirelik"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326069",
@@ -5312,7 +5322,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326069/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -5330,7 +5340,8 @@
     "yazilim": "Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Mühendisliği, Yönetim Bilişim Sistemleri, Elektrik Elektronik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar ve Öğretim Teknolojileri, Bilgi Teknolojileri, Bilişim Sistemleri ve Teknolojileri…",
     "hemsirelik": "Hemşirelik"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326068",
@@ -5343,7 +5354,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P94"
@@ -5353,7 +5364,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2326061",
@@ -5366,7 +5378,7 @@
    "resmiGazete": "15.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
    "ilkGorulme": "2026-12-15T11:50:59.732Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3"
@@ -5392,7 +5404,8 @@
     "endustri": "a) En az dört yıllık eğitim ve öğretim veren yükseköğretim kurumlarının veya bunlara denkliği Yükseköğretim Kurulunca kabul edilen yurtdışındaki yükseköğretim kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri m…",
     "isletme": "a) En az dört yıllık eğitim ve öğretim veren yükseköğretim kurumlarının veya bunlara denkliği Yükseköğretim Kurulunca kabul edilen yurtdışındaki yükseköğretim kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri m…"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2324522",
@@ -5444,7 +5457,7 @@
    "resmiGazete": "14.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -5462,7 +5475,8 @@
     "bilgisayar": "- Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendis…",
     "yazilim": "- Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendis…"
    },
-   "sonBasvuru": "2026-12-29"
+   "sonBasvuru": "2026-12-29",
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2324521",
@@ -9429,7 +9443,7 @@
    "resmiGazete": null,
    "link": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
    "ilkGorulme": "2026-12-01T14:31:37.408Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": false,
@@ -9441,7 +9455,8 @@
    "alintilar": {
     "elektrik": "SIE-C2-CS-INDV-53 / Elektrik Mühendisi"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T23:08:55.638Z"
   },
   {
    "id": "2308476",
