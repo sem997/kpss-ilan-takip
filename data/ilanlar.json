@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-28T18:36:44.544Z",
+ "sonGuncelleme": "2026-12-29T02:11:14.707Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -1951,33 +1951,6 @@
    "sonBasvuru": "2027-01-05"
   },
   {
-   "id": "2333795",
-   "ilanNo": "DPB845696",
-   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak",
-   "kurum": "SAĞLIK BAKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Sürekli İşçi Alımı",
-   "yayin": "2026-12-21T21:00:01Z",
-   "resmiGazete": "22.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
-   "ilkGorulme": "2026-12-22T07:23:44.362Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "hemsirelik",
-    "isletme"
-   ],
-   "alintilar": {
-    "hemsirelik": "ORTAÖĞRETİM KURUMLARININ SAĞLIK HİZMETLERİ ALANI- HEMŞİRE YARDIMCILIĞI, EBE YARDIMCILIĞI, SAĞLIK BAKIM TEKNİSYENLİĞİ DALININ BİRİNDEN MEZUN OLMAK.",
-    "isletme": "10. Noter kurası sonucu asıl olarak yerleştirme işlemi yapılanlardan, istenen belgeleri süresi içerisinde teslim etmeyen adaylar/başvuru yapmayanlar; süresi içerisinde başvuru yapıp da başvuru şartlarını taşımayanlar; ataması yapılıp uygun görülen süre içer…"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2333787",
    "ilanNo": "DPB845695",
    "baslik": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı",
@@ -2034,39 +2007,6 @@
    "alintilar": {
     "makine": "10/12/2026 tarihli ve 33456 sayılı Resmî Gazete’de yayımlanan Mühendislik ve Mimarlık Fakültesi Makine Mühendisliği Bölümü Makine Teorisi ve Dinamiği Ana Bilim Dalı Doçent kadrosu ilanımız iptal edilmiştir.",
     "mimarlik": "10/12/2026 tarihli ve 33456 sayılı Resmî Gazete’de yayımlanan Mühendislik ve Mimarlık Fakültesi Makine Mühendisliği Bölümü Makine Teorisi ve Dinamiği Ana Bilim Dalı Doçent kadrosu ilanımız iptal edilmiştir."
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2333783",
-   "ilanNo": "YOK853867",
-   "baslik": "Düzeltme İlanı ( Kafkas Üniversitesi Rektörlüğü )",
-   "kurum": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KARS",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-21T21:00:01Z",
-   "resmiGazete": "22.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2333783/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kafkas-universitesi-rektorlugu-",
-   "ilkGorulme": "2026-12-22T07:23:44.362Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "biyoloji",
-    "molekuler-biyoloji",
-    "veteriner",
-    "eczacilik",
-    "kamu-yonetimi"
-   ],
-   "alintilar": {
-    "biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş d…",
-    "molekuler-biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş d…",
-    "veteriner": "Veterinerlik",
-    "eczacilik": "Eczacılık Fakültesi mezunu olup Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak. Belgelendirmek koşulu ile alanında en az 1 yıllık iş deneyimine sahip olmak.",
-    "kamu-yonetimi": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olup belgelendirmek koşulu ile lisans mezuniyet sonrasında kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında e…"
    },
    "sonBasvuru": null
   },
@@ -2164,6 +2104,68 @@
     "maliye": "3.3. Yazılı sınav, 20/03/2027 ve 21/03/2027 tarihlerinde iki gün süreyle hukuk, iktisat, maliye, muhasebe ve kompozisyon olmak üzere beş oturum halinde gerçekleştirilecektir."
    },
    "sonBasvuru": null
+  },
+  {
+   "id": "2333795",
+   "ilanNo": "DPB845696",
+   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak",
+   "kurum": "SAĞLIK BAKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Sürekli İşçi Alımı",
+   "yayin": "2026-12-21T21:00:01Z",
+   "resmiGazete": "22.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
+   "ilkGorulme": "2026-12-22T07:23:44.362Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hemsirelik",
+    "isletme"
+   ],
+   "alintilar": {
+    "hemsirelik": "ORTAÖĞRETİM KURUMLARININ SAĞLIK HİZMETLERİ ALANI- HEMŞİRE YARDIMCILIĞI, EBE YARDIMCILIĞI, SAĞLIK BAKIM TEKNİSYENLİĞİ DALININ BİRİNDEN MEZUN OLMAK.",
+    "isletme": "10. Noter kurası sonucu asıl olarak yerleştirme işlemi yapılanlardan, istenen belgeleri süresi içerisinde teslim etmeyen adaylar/başvuru yapmayanlar; süresi içerisinde başvuru yapıp da başvuru şartlarını taşımayanlar; ataması yapılıp uygun görülen süre içer…"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2333783",
+   "ilanNo": "YOK853867",
+   "baslik": "Düzeltme İlanı ( Kafkas Üniversitesi Rektörlüğü )",
+   "kurum": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KARS",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-21T21:00:01Z",
+   "resmiGazete": "22.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2333783/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kafkas-universitesi-rektorlugu-",
+   "ilkGorulme": "2026-12-22T07:23:44.362Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "biyoloji",
+    "molekuler-biyoloji",
+    "veteriner",
+    "eczacilik",
+    "kamu-yonetimi"
+   ],
+   "alintilar": {
+    "biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş d…",
+    "molekuler-biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş d…",
+    "veteriner": "Veterinerlik",
+    "eczacilik": "Eczacılık Fakültesi mezunu olup Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak. Belgelendirmek koşulu ile alanında en az 1 yıllık iş deneyimine sahip olmak.",
+    "kamu-yonetimi": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olup belgelendirmek koşulu ile lisans mezuniyet sonrasında kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında e…"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2332300",
@@ -3367,79 +3369,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2329060",
-   "ilanNo": "DPB845677",
-   "baslik": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
-   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "A Grubu Kadro Alımları",
-   "yayin": "2026-12-16T21:00:01Z",
-   "resmiGazete": "17.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
-   "ilkGorulme": "2026-12-17T10:19:16.167Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2329053",
-   "ilanNo": "DPB845676",
-   "baslik": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
-   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "A Grubu Kadro Alımları",
-   "yayin": "2026-12-16T21:00:01Z",
-   "resmiGazete": "17.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
-   "ilkGorulme": "2026-12-17T10:19:16.167Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2329050",
-   "ilanNo": "DPB845675",
-   "baslik": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
-   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-12-16T21:00:01Z",
-   "resmiGazete": "17.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
-   "ilkGorulme": "2026-12-17T10:19:16.167Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "maliye"
-   ],
-   "alintilar": {
-    "maliye": "Muhasebe ve Finans Yönetimi, Maliye"
-   },
-   "sonBasvuru": "2026-12-28"
-  },
-  {
    "id": "2329035",
    "ilanNo": "YOK853845",
    "baslik": "Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
@@ -3483,6 +3412,82 @@
     "psikoloji": "Psikoloji"
    },
    "sonBasvuru": "2026-12-31"
+  },
+  {
+   "id": "2329060",
+   "ilanNo": "DPB845677",
+   "baslik": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "A Grubu Kadro Alımları",
+   "yayin": "2026-12-16T21:00:01Z",
+   "resmiGazete": "17.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+   "ilkGorulme": "2026-12-17T10:19:16.167Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2329053",
+   "ilanNo": "DPB845676",
+   "baslik": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "A Grubu Kadro Alımları",
+   "yayin": "2026-12-16T21:00:01Z",
+   "resmiGazete": "17.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+   "ilkGorulme": "2026-12-17T10:19:16.167Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2329050",
+   "ilanNo": "DPB845675",
+   "baslik": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-12-16T21:00:01Z",
+   "resmiGazete": "17.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+   "ilkGorulme": "2026-12-17T10:19:16.167Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P3"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "maliye"
+   ],
+   "alintilar": {
+    "maliye": "Muhasebe ve Finans Yönetimi, Maliye"
+   },
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2327505",
@@ -4479,157 +4484,6 @@
    "sonBasvuru": "2027-01-20"
   },
   {
-   "id": "2324521",
-   "ilanNo": "YOK853824",
-   "baslik": "Şırnak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ŞIRNAK",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324521/kamu-akademik-personel-akademik-personel-alimlari-sirnak universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "bilgisayar",
-    "makine",
-    "fizik"
-   ],
-   "alintilar": {
-    "bilgisayar": "d) Lisans ve lisansüstü eğitimini Bilgisayar Mühendisliği alanında yapmış olmak. Uygulamalı yapay zeka konusunda bilimsel yayınlar yapmış",
-    "makine": "f) Makine Mühendisliği alanında doktora yapmış olmak. Alternatif yakıt teknolojileri ve batarya termal yönetimi konularında bilimsel çalışmalar",
-    "fizik": "b) Fizik alanında doçentlik unvanını almış olmak ve hidrojen enerjisi konusunda bilimsel çalışmalar yapmış olmak."
-   },
-   "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2324514",
-   "ilanNo": "YOK853823",
-   "baslik": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ISPARTA",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "mimarlik",
-    "fizik",
-    "veteriner",
-    "eczacilik"
-   ],
-   "alintilar": {
-    "mimarlik": "Mimarlık bölümü lisans mezunu olmak. Mimarlık alanında tezli yüksek lisans ve doktora yapmış olmak. Proje Tasarımı ve Uygulama ve Proje Yönetimi alanlarında sertifika sahibi olmak. Alanında lisans sonrası en az 3 (üç) yıl deneyim sahibi olmak.",
-    "fizik": "*** # Fizik, Fizik Mühendisliği veya Nükleer Enerji Mühendisliği lisans programlarından mezun olmak. Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziği alanlarından birinde lisansüstü eğitim yapmış olmak (yüksek lisans mezuniyeti ile ba…",
-    "veteriner": "4- ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir. (e-Devlet üzerinden alınacak belge geçerlidir.) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanl…",
-    "eczacilik": "4- ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir. (e-Devlet üzerinden alınacak belge geçerlidir.) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanl…"
-   },
-   "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2324510",
-   "ilanNo": "YOK853821",
-   "baslik": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ISPARTA",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "iktisat",
-    "uluslararasi-iliskiler"
-   ],
-   "alintilar": {
-    "iktisat": "İktisat",
-    "uluslararasi-iliskiler": "Uluslararası İlişkiler"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2324508",
-   "ilanNo": "YOK853819",
-   "baslik": "Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "kurum": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "KARS",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324508/kamu-akademik-personel-akademik-personel-alimlari-kafkas universitesi rektorlugunden-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "kimya",
-    "biyoloji",
-    "molekuler-biyoloji",
-    "veteriner",
-    "hemsirelik",
-    "eczacilik",
-    "isletme",
-    "kamu-yonetimi",
-    "uluslararasi-iliskiler",
-    "sosyoloji"
-   ],
-   "alintilar": {
-    "kimya": "Kimya bölümü lisans mezunu olup Biyokimya alanında tezli yüksek lisans yapmış olmak. 1,2,4- Triazol -5- on bileşiklerinin sentezi ve karakterizasyonu ile antioksidan aktivitelerinin değerlendirilmesi konularında akademik çalışmaları olmak.",
-    "biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı",
-    "molekuler-biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı",
-    "veteriner": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlar, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlar ve Yükseköğre…",
-    "hemsirelik": "Hemşirelik lisans mezunu olup hemşirelik alanında tezli yüksek lisans yapmış olmak. İlk ve acil yardım konulu bilimsel çalışmaların bibliyometrik analizi ile yoğun bakım ve mesleki yetkinlik konularında çalışmaları olmak.",
-    "eczacilik": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlar, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlar ve Yükseköğre…",
-    "isletme": "Turizm İşletmeciliği ve Otelcilik veya Konaklama İşletmeciliği lisans mezunu olup İşletme alanında tezli yüksek lisans yapmış olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyimine sahip",
-    "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi lisans mezunu olup tezli yüksek lisans yapmış olmak, en az birinde başlıca yazar olmak üzere TR dizin kapsamındaki dergilerde bilimsel makaleleri bulunmak. Belgelendirmek koşulu ile Yükseköğretim kurumlarında en az 1 yıl ders…",
-    "uluslararasi-iliskiler": "6. Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 …",
-    "sosyoloji": "Din Sosyolojisi"
-   },
-   "sonBasvuru": "2026-12-28"
-  },
-  {
-   "id": "2324501",
-   "ilanNo": "YOK853817",
-   "baslik": "İstanbul Atlas Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-13T21:00:01Z",
-   "resmiGazete": "14.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul atlas universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null
-  },
-  {
    "id": "2324500",
    "ilanNo": "DPB845661",
    "baslik": "Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
@@ -4661,6 +4515,162 @@
    "sonBasvuru": "2026-12-29"
   },
   {
+   "id": "2324521",
+   "ilanNo": "YOK853824",
+   "baslik": "Şırnak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ŞIRNAK",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324521/kamu-akademik-personel-akademik-personel-alimlari-sirnak universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "bilgisayar",
+    "makine",
+    "fizik"
+   ],
+   "alintilar": {
+    "bilgisayar": "d) Lisans ve lisansüstü eğitimini Bilgisayar Mühendisliği alanında yapmış olmak. Uygulamalı yapay zeka konusunda bilimsel yayınlar yapmış",
+    "makine": "f) Makine Mühendisliği alanında doktora yapmış olmak. Alternatif yakıt teknolojileri ve batarya termal yönetimi konularında bilimsel çalışmalar",
+    "fizik": "b) Fizik alanında doçentlik unvanını almış olmak ve hidrojen enerjisi konusunda bilimsel çalışmalar yapmış olmak."
+   },
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2324514",
+   "ilanNo": "YOK853823",
+   "baslik": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ISPARTA",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "mimarlik",
+    "fizik",
+    "veteriner",
+    "eczacilik"
+   ],
+   "alintilar": {
+    "mimarlik": "Mimarlık bölümü lisans mezunu olmak. Mimarlık alanında tezli yüksek lisans ve doktora yapmış olmak. Proje Tasarımı ve Uygulama ve Proje Yönetimi alanlarında sertifika sahibi olmak. Alanında lisans sonrası en az 3 (üç) yıl deneyim sahibi olmak.",
+    "fizik": "*** # Fizik, Fizik Mühendisliği veya Nükleer Enerji Mühendisliği lisans programlarından mezun olmak. Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziği alanlarından birinde lisansüstü eğitim yapmış olmak (yüksek lisans mezuniyeti ile ba…",
+    "veteriner": "4- ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir. (e-Devlet üzerinden alınacak belge geçerlidir.) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanl…",
+    "eczacilik": "4- ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir. (e-Devlet üzerinden alınacak belge geçerlidir.) Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanl…"
+   },
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2324510",
+   "ilanNo": "YOK853821",
+   "baslik": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ISPARTA",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "iktisat",
+    "uluslararasi-iliskiler"
+   ],
+   "alintilar": {
+    "iktisat": "İktisat",
+    "uluslararasi-iliskiler": "Uluslararası İlişkiler"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2324508",
+   "ilanNo": "YOK853819",
+   "baslik": "Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "kurum": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "KARS",
+   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324508/kamu-akademik-personel-akademik-personel-alimlari-kafkas universitesi rektorlugunden-ogretim-elemani-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "kimya",
+    "biyoloji",
+    "molekuler-biyoloji",
+    "veteriner",
+    "hemsirelik",
+    "eczacilik",
+    "isletme",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler",
+    "sosyoloji"
+   ],
+   "alintilar": {
+    "kimya": "Kimya bölümü lisans mezunu olup Biyokimya alanında tezli yüksek lisans yapmış olmak. 1,2,4- Triazol -5- on bileşiklerinin sentezi ve karakterizasyonu ile antioksidan aktivitelerinin değerlendirilmesi konularında akademik çalışmaları olmak.",
+    "biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı",
+    "molekuler-biyoloji": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı",
+    "veteriner": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlar, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlar ve Yükseköğre…",
+    "hemsirelik": "Hemşirelik lisans mezunu olup hemşirelik alanında tezli yüksek lisans yapmış olmak. İlk ve acil yardım konulu bilimsel çalışmaların bibliyometrik analizi ile yoğun bakım ve mesleki yetkinlik konularında çalışmaları olmak.",
+    "eczacilik": "1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlar, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlar ve Yükseköğre…",
+    "isletme": "Turizm İşletmeciliği ve Otelcilik veya Konaklama İşletmeciliği lisans mezunu olup İşletme alanında tezli yüksek lisans yapmış olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyimine sahip",
+    "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi lisans mezunu olup tezli yüksek lisans yapmış olmak, en az birinde başlıca yazar olmak üzere TR dizin kapsamındaki dergilerde bilimsel makaleleri bulunmak. Belgelendirmek koşulu ile Yükseköğretim kurumlarında en az 1 yıl ders…",
+    "uluslararasi-iliskiler": "6. Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 …",
+    "sosyoloji": "Din Sosyolojisi"
+   },
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
+   "id": "2324501",
+   "ilanNo": "YOK853817",
+   "baslik": "İstanbul Atlas Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "kurum": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-13T21:00:01Z",
+   "resmiGazete": "14.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul atlas universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-14T14:42:30.516Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
+  },
+  {
    "id": "2324484",
    "ilanNo": "DPB845659",
    "baslik": "Atatürk Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
@@ -4671,7 +4681,7 @@
    "resmiGazete": "14.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P3",
@@ -4686,7 +4696,8 @@
    "alintilar": {
     "psikoloji": "Psikolog (Kadın/Erkek)"
    },
-   "sonBasvuru": "2026-12-28"
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2324482",
@@ -4699,7 +4710,7 @@
    "resmiGazete": "14.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
    "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P94"
@@ -4709,7 +4720,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": "2026-12-28"
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2324480",
@@ -4722,7 +4734,7 @@
    "resmiGazete": "14.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2324480/kamu-akademik-personel-akademik-personel-alimlari-balikesir universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-14T14:42:30.516Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -4734,7 +4746,8 @@
    "alintilar": {
     "hukuk": "HUKUK FAKÜLTESİ"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2324509",
@@ -4977,7 +4990,7 @@
    "resmiGazete": "11.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
    "ilkGorulme": "2026-12-11T11:01:29.927Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P48"
@@ -4997,7 +5010,8 @@
     "isletme": "b) En az dört yıllık lisans eğitimi veren iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakültelerden birini bitirmiş olmak.",
     "maliye": "Maliye: Maliye Teorisi ve Maliye Politikası, Vergi Teorisi ve Türk Vergi Sisteminin Genel Esasları, Kamu Maliyesi."
    },
-   "sonBasvuru": "2027-01-08"
+   "sonBasvuru": "2027-01-08",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2322545",
@@ -5369,7 +5383,7 @@
    "resmiGazete": "10.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "ilkGorulme": "2026-12-10T21:15:07.783Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P94"
@@ -5379,7 +5393,8 @@
    "akademik": false,
    "bolumler": [],
    "alintilar": {},
-   "sonBasvuru": "2026-12-28"
+   "sonBasvuru": "2026-12-28",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2321038",
@@ -8254,7 +8269,7 @@
    "resmiGazete": null,
    "link": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
    "ilkGorulme": "2026-12-02T12:53:00.777Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [
     "P48"
@@ -8276,7 +8291,8 @@
     "maliye": "3- Maliye",
     "uluslararasi-iliskiler": "e) Uluslararası İlişkiler ve Kuruluşlar,"
    },
-   "sonBasvuru": null
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2309338",
@@ -8516,41 +8532,6 @@
    "sonBasvuru": null
   },
   {
-   "id": "2307880",
-   "ilanNo": "DPB845620",
-   "baslik": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
-   "kurum": "İSTANBUL BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
-   "sehir": "İSTANBUL",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-11-29T21:00:01Z",
-   "resmiGazete": "29.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
-   "ilkGorulme": "2026-11-30T10:16:25.230Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P48"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "maliye",
-    "uluslararasi-iliskiler"
-   ],
-   "alintilar": {
-    "hukuk": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
-    "iktisat": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
-    "isletme": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
-    "maliye": "3- Maliye",
-    "uluslararasi-iliskiler": "e) Uluslararası İlişkiler ve Kuruluşlar,"
-   },
-   "sonBasvuru": null
-  },
-  {
    "id": "2307835",
    "ilanNo": "DPB845612",
    "baslik": "Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı",
@@ -8607,6 +8588,42 @@
     "insaat": "- Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği bölümünden mezun olmak."
    },
    "sonBasvuru": "2027-01-08"
+  },
+  {
+   "id": "2307880",
+   "ilanNo": "DPB845620",
+   "baslik": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+   "kurum": "İSTANBUL BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "sehir": "İSTANBUL",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-11-29T21:00:01Z",
+   "resmiGazete": "29.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
+   "ilkGorulme": "2026-11-30T10:16:25.230Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P48"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "uluslararasi-iliskiler"
+   ],
+   "alintilar": {
+    "hukuk": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
+    "iktisat": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
+    "isletme": "1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,",
+    "maliye": "3- Maliye",
+    "uluslararasi-iliskiler": "e) Uluslararası İlişkiler ve Kuruluşlar,"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2308078",
@@ -12599,108 +12616,6 @@
    "kaldirilma": "2026-12-18T21:38:22.723Z"
   },
   {
-   "id": "2293768",
-   "ilanNo": "YOK853653",
-   "baslik": "Sağlık Bilimleri Üniversitesi İptal ve Düzeltme İlanı",
-   "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-13T21:00:01Z",
-   "resmiGazete": "14.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293768/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-iptal-ve-duzeltme-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-29T01:31:35.726Z"
-  },
-  {
-   "id": "2293761",
-   "ilanNo": "YOK853652",
-   "baslik": "Fenerbahçe Üniversitesi Öğretim Elemanı Alım İlanı",
-   "kurum": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-13T21:00:01Z",
-   "resmiGazete": "14.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293761/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-11-28",
-   "kaldirilma": "2026-11-29T01:31:35.726Z"
-  },
-  {
-   "id": "2293740",
-   "ilanNo": "YOK853651",
-   "baslik": "Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı",
-   "kurum": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-13T21:00:01Z",
-   "resmiGazete": "14.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293740/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektronik-haberlesme",
-    "bilgisayar",
-    "yazilim",
-    "matematik",
-    "hemsirelik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "Elektrik-Elektronik Mühendisliği (İngilizce)",
-    "elektronik-haberlesme": "Bilgisayar Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Yazılım Mühendisliği alanlarından birinden doktor unvanına sahip olmak.",
-    "bilgisayar": "Bilgisayar Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Yazılım Mühendisliği alanlarından birinden doktor unvanına sahip olmak.",
-    "yazilim": "Bilgisayar Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Yazılım Mühendisliği alanlarından birinden doktor unvanına sahip olmak.",
-    "matematik": "Uygulamalı Matematik alanında çalışmaları olmak.",
-    "hemsirelik": "Hemşirelik"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-29T01:31:35.726Z"
-  },
-  {
-   "id": "2293735",
-   "ilanNo": "YOK853650",
-   "baslik": "Akdeniz Üniversitesi Sürekli İşçi Alım İlanı",
-   "kurum": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ANTALYA",
-   "kategori": "Sürekli İşçi Alımı",
-   "yayin": "2026-11-13T21:00:01Z",
-   "resmiGazete": "14.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293735/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akdeniz-universitesi-surekli-isci-alim-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-11-20",
-   "kaldirilma": "2026-11-29T01:31:35.726Z"
-  },
-  {
    "id": "2290015",
    "ilanNo": "DPB845587",
    "baslik": "Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alım İlanı",
@@ -13127,6 +13042,27 @@
    "kaldirilma": "2026-12-02T12:53:00.777Z"
   },
   {
+   "id": "2274512",
+   "ilanNo": "DPB845555",
+   "baslik": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "kurum": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
+   "sehir": "ŞANLIURFA",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-10-31T21:00:01Z",
+   "resmiGazete": "01.11.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "ilkGorulme": "2026-11-02T13:08:00.305Z",
+   "aktif": true,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": true,
+   "akademik": false,
+   "bolumler": [],
+   "alintilar": {},
+   "sonBasvuru": "2026-12-10"
+  },
+  {
    "id": "2274518",
    "ilanNo": "DPB845556",
    "baslik": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
@@ -13137,7 +13073,7 @@
    "resmiGazete": "01.11.2026",
    "link": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
    "ilkGorulme": "2026-11-02T13:08:00.305Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": true,
    "puanTurleri": [],
    "lisans": true,
@@ -13159,28 +13095,8 @@
     "isletme": "- Lisans düzeyinde eğitim veren kurumların kamu yönetimi, yerel yönetimler, işletme, siyaset bilimi ve kamu yönetimi, siyaset bilimi, çalışma ekonomisi ve endüstri ilişkileri programlarının birinden mezun olmak.",
     "kamu-yonetimi": "- Lisans düzeyinde eğitim veren kurumların kamu yönetimi, yerel yönetimler, işletme, siyaset bilimi ve kamu yönetimi, siyaset bilimi, çalışma ekonomisi ve endüstri ilişkileri programlarının birinden mezun olmak."
    },
-   "sonBasvuru": "2026-12-11"
-  },
-  {
-   "id": "2274512",
-   "ilanNo": "DPB845555",
-   "baslik": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "kurum": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
-   "sehir": "ŞANLIURFA",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-10-31T21:00:01Z",
-   "resmiGazete": "01.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "ilkGorulme": "2026-11-02T13:08:00.305Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": true,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": "2026-12-10"
+   "sonBasvuru": "2026-12-11",
+   "kaldirilma": "2026-12-29T02:11:14.707Z"
   },
   {
    "id": "2272749",
