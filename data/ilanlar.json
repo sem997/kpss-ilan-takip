@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2026-12-29T23:08:55.638Z",
+ "sonGuncelleme": "2026-12-30T03:38:51.414Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -13053,32 +13053,6 @@
    "kaldirilma": "2026-12-03T15:37:34.720Z"
   },
   {
-   "id": "2295532",
-   "ilanNo": "YOK853665",
-   "baslik": "İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-17T21:00:01Z",
-   "resmiGazete": "15.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-18T08:53:41.648Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "beslenme"
-   ],
-   "alintilar": {
-    "beslenme": "Beslenme ve Diyetetik alanında lisans mezunu olup, Beslenme ve Diyetetik alanında doktora yapmış olmak. Yükseköğretim Kurumlarında en az 3 (üç) yıl ders vermiş olmak."
-   },
-   "sonBasvuru": "2026-11-29",
-   "kaldirilma": "2026-11-30T01:07:29.013Z"
-  },
-  {
    "id": "2294232",
    "ilanNo": "DPB845592",
    "baslik": "Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığı (Düzeltme İlanı)",
@@ -13745,43 +13719,6 @@
    "alintilar": {},
    "sonBasvuru": "2026-12-18",
    "kaldirilma": "2026-12-18T21:38:22.723Z"
-  },
-  {
-   "id": "2276025",
-   "ilanNo": "ILN02585195",
-   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-   "kurum": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ",
-   "sehir": "KOCAELİ",
-   "kategori": "Denetçi Alım Sınavları (İç-Bağımsız-Kamu)",
-   "yayin": "2026-11-08T21:00:00Z",
-   "resmiGazete": null,
-   "link": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-   "ilkGorulme": "2026-11-04T15:08:15.902Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P8",
-    "P9",
-    "P14",
-    "P15",
-    "P16",
-    "P17"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "hukuk",
-    "iktisat",
-    "isletme"
-   ],
-   "alintilar": {
-    "hukuk": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakültelerinden ve bunlara denkliği yetkili makamlarca kabul edilen, en az dört yıllık eğitim veren yurt içi ve yurt dışındaki fakültelerin/yükseköğretim kurumlarının bölümlerinden mezun …",
-    "iktisat": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakültelerinden ve bunlara denkliği yetkili makamlarca kabul edilen, en az dört yıllık eğitim veren yurt içi ve yurt dışındaki fakültelerin/yükseköğretim kurumlarının bölümlerinden mezun …",
-    "isletme": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakültelerinden ve bunlara denkliği yetkili makamlarca kabul edilen, en az dört yıllık eğitim veren yurt içi ve yurt dışındaki fakültelerin/yükseköğretim kurumlarının bölümlerinden mezun …"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-11-30T01:07:29.013Z"
   },
   {
    "id": "2283105",
