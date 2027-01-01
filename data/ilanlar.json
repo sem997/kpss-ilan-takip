@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2027-01-01T10:06:13.487Z",
+ "sonGuncelleme": "2027-01-01T18:25:09.518Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -23781,78 +23781,6 @@
    "kaldirilma": "2026-12-03T15:37:34.720Z"
   },
   {
-   "id": "2294232",
-   "ilanNo": "DPB845592",
-   "baslik": "Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığı (Düzeltme İlanı)",
-   "kurum": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Diğer Öğrenci Alım ve Sınavları",
-   "yayin": "2026-11-16T21:00:01Z",
-   "resmiGazete": "17.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2294232/kamu-akademik-personel-yuksek-ogretim-ve-egitim-ilanlari-hazine-ve-maliye-bakanligi-hazine kontrolorleri kurulu baskanligi-duzeltme-ilani-",
-   "ilkGorulme": "2026-11-17T18:14:31.812Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": false,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-12-02T12:53:00.777Z"
-  },
-  {
-   "id": "2293631",
-   "ilanNo": "YOK853649",
-   "baslik": "Galata Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "kurum": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Araştırma Görevlisi & Öğretim Görevlisi & Uzman",
-   "yayin": "2026-11-16T21:00:01Z",
-   "resmiGazete": "17.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293631/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "mimarlik",
-    "hemsirelik"
-   ],
-   "alintilar": {
-    "mimarlik": "İç Mimarlık ve Çevre Tasarımı Bölümü",
-    "hemsirelik": "Hemşirelik"
-   },
-   "sonBasvuru": "2026-12-01",
-   "kaldirilma": "2026-12-02T12:53:00.777Z"
-  },
-  {
-   "id": "2293626",
-   "ilanNo": "YOK853648",
-   "baslik": "Galata Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-11-16T21:00:01Z",
-   "resmiGazete": "17.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2293626/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-11-17T08:55:59.927Z",
-   "aktif": false,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [],
-   "alintilar": {},
-   "sonBasvuru": null,
-   "kaldirilma": "2026-12-02T12:53:00.777Z"
-  },
-  {
    "id": "2292490",
    "ilanNo": "DPB845591",
    "baslik": "Dicle Kalkınma Ajansı Personel Alım İlanı",
@@ -24258,48 +24186,6 @@
    },
    "sonBasvuru": "2026-12-06",
    "kaldirilma": "2026-12-06T22:38:45.862Z"
-  },
-  {
-   "id": "2274524",
-   "ilanNo": "DPB845557",
-   "baslik": "Yıldız Teknik Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
-   "kurum": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Sözleşmeli Bilişim Personeli İstihdamı",
-   "yayin": "2026-11-01T21:00:01Z",
-   "resmiGazete": "02.11.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
-   "ilkGorulme": "2026-11-02T13:08:00.305Z",
-   "aktif": false,
-   "kpss": true,
-   "puanTurleri": [
-    "P3"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "elektrik-elektronik",
-    "elektrik",
-    "bilgisayar",
-    "yazilim",
-    "endustri",
-    "fizik",
-    "matematik",
-    "istatistik"
-   ],
-   "alintilar": {
-    "elektrik-elektronik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "elektrik": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "bilgisayar": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "yazilim": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "endustri": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmi…",
-    "fizik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
-    "matematik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…",
-    "istatistik": "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik b…"
-   },
-   "sonBasvuru": null,
-   "kaldirilma": "2026-12-02T12:53:00.777Z"
   },
   {
    "id": "2274512",
