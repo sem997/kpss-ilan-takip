@@ -1,5 +1,5 @@
 {
- "sonGuncelleme": "2027-01-01T18:25:09.518Z",
+ "sonGuncelleme": "2027-01-01T23:57:33.532Z",
  "kaynak": "ilan.gov.tr - Kamu Personel İlanları",
  "ilanlar": [
   {
@@ -14518,128 +14518,6 @@
    "sonBasvuru": "2027-01-22"
   },
   {
-   "id": "2330586",
-   "ilanNo": "YOK853855",
-   "baslik": "Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı",
-   "kurum": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "İSTANBUL",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-17T21:00:01Z",
-   "resmiGazete": "18.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "iktisat"
-   ],
-   "alintilar": {
-    "iktisat": "Üniversitemiz İktisadi, İdari ve Sosyal Bilimler Fakültesi, Ekonomi Bölümü Öğretim Üyesi kadrolarına 2547 sayılı Kanun ile “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” nde öngörülen koşullara ek olarak, Üniversitemiz web sayfasında yayınlanan KHAS …"
-   },
-   "sonBasvuru": "2027-01-02"
-  },
-  {
-   "id": "2330543",
-   "ilanNo": "YOK853854",
-   "baslik": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
-   "sehir": "İZMİR",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-17T21:00:01Z",
-   "resmiGazete": "18.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "gida",
-    "elektrik",
-    "bilgisayar",
-    "yazilim",
-    "insaat",
-    "cevre",
-    "biyoloji",
-    "molekuler-biyoloji"
-   ],
-   "alintilar": {
-    "gida": "Gıda Mühendisliği",
-    "elektrik": "Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Siber güvenlik konusunda bilimsel çalışmalar yürütmüş ve ul…",
-    "bilgisayar": "Bilgisayar Mühendisliği",
-    "yazilim": "Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Siber güvenlik konusunda bilimsel çalışmalar yürütmüş ve ul…",
-    "insaat": "İnşaat Mühendisliği alanında doktora öğrenimi görmüş. Alkali ile aktive edilmiş bağlayıcılar, geopolimerler, lif takviyeli kompozitler ve sürdürülebilir yapı malzemeleri ile bu malzemelerin deneysel karakterizasyonu konularında bilimsel çalışmalar yürütmüş …",
-    "cevre": "Çevre Mühendisliği",
-    "biyoloji": "Moleküler Biyoloji ve Genetik",
-    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2330529",
-   "ilanNo": "DPB845682",
-   "baslik": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
-   "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
-   "sehir": "ANKARA",
-   "kategori": "Kamu Atama ve Görevde Yükselme Sınavları",
-   "yayin": "2026-12-17T21:00:01Z",
-   "resmiGazete": "18.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
-   "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [
-    "P48"
-   ],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "hukuk",
-    "iktisat",
-    "isletme",
-    "maliye"
-   ],
-   "alintilar": {
-    "hukuk": "Hukuk: Anayasa Hukuku (Genel Esaslar), İdare Hukukunun Genel Esasları ve İdari Yargı, Ceza Hukuku ve Ceza Muhakemeleri Usulünün Genel Esasları, Medeni Hukuk (Aile Hukuku ve Miras Hukuku hariç), Borçlar Hukuku (Genel Esaslar), Ticaret Hukuku (Deniz Ticareti …",
-    "iktisat": "b) En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birisini bitirmiş…",
-    "isletme": "b) En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birisini bitirmiş…",
-    "maliye": "HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI"
-   },
-   "sonBasvuru": null
-  },
-  {
-   "id": "2330446",
-   "ilanNo": "DPB845681",
-   "baslik": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
-   "kurum": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
-   "sehir": "ADIYAMAN",
-   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
-   "yayin": "2026-12-17T21:00:01Z",
-   "resmiGazete": "18.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
-   "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
-   "kpss": true,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": false,
-   "bolumler": [
-    "mimarlik"
-   ],
-   "alintilar": {
-    "mimarlik": "Mimar"
-   },
-   "sonBasvuru": "2027-01-27"
-  },
-  {
    "id": "2330442",
    "ilanNo": "DPB845680",
    "baslik": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
@@ -14714,6 +14592,163 @@
    "sonBasvuru": "2026-12-18"
   },
   {
+   "id": "2330431",
+   "ilanNo": "YOK853851",
+   "baslik": "Erzincan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "ERZİNCAN",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-17T21:00:01Z",
+   "resmiGazete": "18.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-18T12:01:48.662Z",
+   "aktif": true,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "gida",
+    "mimarlik",
+    "fizik",
+    "psikoloji"
+   ],
+   "alintilar": {
+    "gida": "GIDA MÜHENDİSLİĞİ",
+    "mimarlik": "MÜHENDİSLİK-MİMARLIK FAKÜLTESİ",
+    "fizik": "Fizik Bilim alanında doçent ünvanı almış olmak. Hidrojen Yakıt Hücreleri, Boya Duyarlı Güneş Pilleri ve Fotokataliz konularında çalışmalar yapmış olmak.",
+    "psikoloji": "REHBERLİK VE PSİKOLOJİK DANIŞMANLIK ANABİLİM DALI"
+   },
+   "sonBasvuru": "2027-01-04"
+  },
+  {
+   "id": "2330586",
+   "ilanNo": "YOK853855",
+   "baslik": "Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı",
+   "kurum": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "sehir": "İSTANBUL",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-17T21:00:01Z",
+   "resmiGazete": "18.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-18T12:01:48.662Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "iktisat"
+   ],
+   "alintilar": {
+    "iktisat": "Üniversitemiz İktisadi, İdari ve Sosyal Bilimler Fakültesi, Ekonomi Bölümü Öğretim Üyesi kadrolarına 2547 sayılı Kanun ile “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” nde öngörülen koşullara ek olarak, Üniversitemiz web sayfasında yayınlanan KHAS …"
+   },
+   "sonBasvuru": "2027-01-02",
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
+  },
+  {
+   "id": "2330543",
+   "ilanNo": "YOK853854",
+   "baslik": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "kurum": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ",
+   "sehir": "İZMİR",
+   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
+   "yayin": "2026-12-17T21:00:01Z",
+   "resmiGazete": "18.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
+   "ilkGorulme": "2026-12-18T12:01:48.662Z",
+   "aktif": false,
+   "kpss": false,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": true,
+   "bolumler": [
+    "gida",
+    "elektrik",
+    "bilgisayar",
+    "yazilim",
+    "insaat",
+    "cevre",
+    "biyoloji",
+    "molekuler-biyoloji"
+   ],
+   "alintilar": {
+    "gida": "Gıda Mühendisliği",
+    "elektrik": "Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Siber güvenlik konusunda bilimsel çalışmalar yürütmüş ve ul…",
+    "bilgisayar": "Bilgisayar Mühendisliği",
+    "yazilim": "Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak. Siber güvenlik konusunda bilimsel çalışmalar yürütmüş ve ul…",
+    "insaat": "İnşaat Mühendisliği alanında doktora öğrenimi görmüş. Alkali ile aktive edilmiş bağlayıcılar, geopolimerler, lif takviyeli kompozitler ve sürdürülebilir yapı malzemeleri ile bu malzemelerin deneysel karakterizasyonu konularında bilimsel çalışmalar yürütmüş …",
+    "cevre": "Çevre Mühendisliği",
+    "biyoloji": "Moleküler Biyoloji ve Genetik",
+    "molekuler-biyoloji": "Moleküler Biyoloji ve Genetik"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
+  },
+  {
+   "id": "2330529",
+   "ilanNo": "DPB845682",
+   "baslik": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+   "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+   "sehir": "ANKARA",
+   "kategori": "Kamu Atama ve Görevde Yükselme Sınavları",
+   "yayin": "2026-12-17T21:00:01Z",
+   "resmiGazete": "18.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+   "ilkGorulme": "2026-12-18T12:01:48.662Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [
+    "P48"
+   ],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye"
+   ],
+   "alintilar": {
+    "hukuk": "Hukuk: Anayasa Hukuku (Genel Esaslar), İdare Hukukunun Genel Esasları ve İdari Yargı, Ceza Hukuku ve Ceza Muhakemeleri Usulünün Genel Esasları, Medeni Hukuk (Aile Hukuku ve Miras Hukuku hariç), Borçlar Hukuku (Genel Esaslar), Ticaret Hukuku (Deniz Ticareti …",
+    "iktisat": "b) En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birisini bitirmiş…",
+    "isletme": "b) En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birisini bitirmiş…",
+    "maliye": "HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI"
+   },
+   "sonBasvuru": null,
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
+  },
+  {
+   "id": "2330446",
+   "ilanNo": "DPB845681",
+   "baslik": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+   "kurum": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+   "sehir": "ADIYAMAN",
+   "kategori": "KPSS B ve Mahalli İdareler Kadro Alımları",
+   "yayin": "2026-12-17T21:00:01Z",
+   "resmiGazete": "18.12.2026",
+   "link": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+   "ilkGorulme": "2026-12-18T12:01:48.662Z",
+   "aktif": false,
+   "kpss": true,
+   "puanTurleri": [],
+   "lisans": true,
+   "genel": false,
+   "akademik": false,
+   "bolumler": [
+    "mimarlik"
+   ],
+   "alintilar": {
+    "mimarlik": "Mimar"
+   },
+   "sonBasvuru": "2027-01-27",
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
+  },
+  {
    "id": "2330434",
    "ilanNo": "YOK853852",
    "baslik": "Atılım Üniversitesi Öğretim Üyesi Alım İlanı",
@@ -14724,7 +14759,7 @@
    "resmiGazete": "18.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2330434/kamu-akademik-personel-akademik-personel-alimlari-atilim-universitesi-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -14758,38 +14793,8 @@
     "kamu-yonetimi": "Siyaset Bilimi ve Kamu Yönetimi Bölümü",
     "psikoloji": "Psikoloji Bölümü"
    },
-   "sonBasvuru": "2027-01-04"
-  },
-  {
-   "id": "2330431",
-   "ilanNo": "YOK853851",
-   "baslik": "Erzincan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "sehir": "ERZİNCAN",
-   "kategori": "Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)",
-   "yayin": "2026-12-17T21:00:01Z",
-   "resmiGazete": "18.12.2026",
-   "link": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
-   "kpss": false,
-   "puanTurleri": [],
-   "lisans": true,
-   "genel": false,
-   "akademik": true,
-   "bolumler": [
-    "gida",
-    "mimarlik",
-    "fizik",
-    "psikoloji"
-   ],
-   "alintilar": {
-    "gida": "GIDA MÜHENDİSLİĞİ",
-    "mimarlik": "MÜHENDİSLİK-MİMARLIK FAKÜLTESİ",
-    "fizik": "Fizik Bilim alanında doçent ünvanı almış olmak. Hidrojen Yakıt Hücreleri, Boya Duyarlı Güneş Pilleri ve Fotokataliz konularında çalışmalar yapmış olmak.",
-    "psikoloji": "REHBERLİK VE PSİKOLOJİK DANIŞMANLIK ANABİLİM DALI"
-   },
-   "sonBasvuru": "2027-01-04"
+   "sonBasvuru": "2027-01-04",
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
   },
   {
    "id": "2330430",
@@ -14802,7 +14807,7 @@
    "resmiGazete": "18.12.2026",
    "link": "https://www.ilan.gov.tr/ilan/2330430/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ilkGorulme": "2026-12-18T12:01:48.662Z",
-   "aktif": true,
+   "aktif": false,
    "kpss": false,
    "puanTurleri": [],
    "lisans": true,
@@ -14814,7 +14819,8 @@
    "alintilar": {
     "uluslararasi-iliskiler": "Uluslararası İlişkiler"
    },
-   "sonBasvuru": "2027-01-01"
+   "sonBasvuru": "2027-01-01",
+   "kaldirilma": "2027-01-01T23:57:33.532Z"
   },
   {
    "id": "2329129",
